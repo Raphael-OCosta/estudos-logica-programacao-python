@@ -21,7 +21,16 @@ th {{ background: #eef3fb; }} code {{ background: #f1f3f7; padding: 1px 4px; bor
 <h1>Desafios de Lógica em Python</h1>
 <p class="lema">Você não fica bom em lógica de programação só estudando: o que conta é praticar. Este curso segue o método
 do vídeo: um site simples de desafios, com dica, solução e um modo de lacunas para completar o código.
-Aqui são {len(dados)} desafios em três níveis, todos com a solução testada.</p>
+Aqui são {len(dados)} desafios em quatro níveis, do iniciante ao profissional, todos com a solução testada.</p>
+<p><b>Link do site:</b> https://raphael-ocosta.github.io/estudos-logica-programacao-python/ (ou abra <code>site/index.html</code> no computador).</p>
+
+<h2>O caminho até o nível profissional</h2>
+<ol>
+<li><b>Iniciante:</b> traduzir um problema em entrada, processamento e saída; decisões e laços sem travar.</li>
+<li><b>Intermediário:</b> organizar dados (listas, dicionários, matrizes) e quebrar o problema em funções.</li>
+<li><b>Avançado:</b> pensar recursivamente e dominar os algoritmos clássicos (busca, ordenação, pilha, BFS, DP simples).</li>
+<li><b>Profissional:</b> escolher a técnica pelo custo (O(n) em vez de O(n²)), usar a estrutura de dados certa e resolver problemas de entrevista técnica.</li>
+</ol>
 
 <h2>Como estudar</h2>
 <ol>

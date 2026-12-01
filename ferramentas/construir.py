@@ -13,15 +13,25 @@ import sys
 from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parent.parent
-NIVEIS = [("iniciante", "Iniciante"), ("intermediario", "Intermediário"), ("avancado", "Avançado")]
+NIVEIS = [("iniciante", "Iniciante"), ("intermediario", "Intermediário"), ("avancado", "Avançado"), ("profissional", "Profissional")]
 LACUNA = re.compile(r"⟦(.*?)⟧", re.S)
 
 
-def carregar(nome):
-    spec = importlib.util.spec_from_file_location(nome, RAIZ / "exercicios" / f"{nome}.py")
-    m = importlib.util.module_from_spec(spec)
-    spec.loader.exec_module(m)
-    return m.EXERCICIOS
+def carregar(nivel):
+    """Junta os exercícios de exercicios/<nivel>.py e das partes exercicios/<nivel>_2.py, _3.py... (nessa ordem).
+
+    Os ids seguem a ordem; por isso exercícios novos sempre entram no fim da última parte.
+    """
+    arquivos = [RAIZ / "exercicios" / f"{nivel}.py"] + sorted((RAIZ / "exercicios").glob(f"{nivel}_*.py"))
+    lista = []
+    for arq in arquivos:
+        if not arq.exists():
+            continue
+        spec = importlib.util.spec_from_file_location(arq.stem, arq)
+        m = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(m)
+        lista += m.EXERCICIOS
+    return lista
 
 
 def normalizar(s):
@@ -59,6 +69,9 @@ for chave, rotulo in NIVEIS:
                       "enunciado": enunciado, "entrada": testes[0][0], "saida": testes[0][1],
                       "testes": len(testes), "dica": dica, "solucao": codigo, "partes": partes(sol)})
 
+titulos = [e["titulo"] for e in todos]
+erros += [f"título repetido: {t}" for t in sorted({t for t in titulos if titulos.count(t) > 1})]
+
 if erros:
     print(f"{len(erros)} problema(s):")
     print("\n".join(erros))
@@ -87,7 +100,7 @@ def slug(t):
 
 novos = 0
 for e in todos:
-    pasta = RAIZ / "praticar" / {"Iniciante": "1_iniciante", "Intermediário": "2_intermediario", "Avançado": "3_avancado"}[e["nivel"]]
+    pasta = RAIZ / "praticar" / {"Iniciante": "1_iniciante", "Intermediário": "2_intermediario", "Avançado": "3_avancado", "Profissional": "4_profissional"}[e["nivel"]]
     pasta.mkdir(parents=True, exist_ok=True)
     arq = pasta / f"{e['id']}_{slug(e['titulo'])}.py"
     if arq.exists():

@@ -2,13 +2,25 @@
 
 > Você não fica bom em lógica de programação só estudando: o que conta é **praticar**.
 
-Curso prático no formato de um site simples de desafios. Cada cartão tem o enunciado, um exemplo de entrada e saída e os botões **Dica** e **Ver solução**. O modo **Complete o código** transforma as partes-chave da solução em lacunas para você completar e verificar. Em vez de 10 exercícios, são **162**, em três níveis, todos com a solução **testada automaticamente** (357 testes).
+Curso prático no formato de um site simples de desafios. Cada cartão tem o enunciado, um exemplo de entrada e saída e os botões **Dica** e **Ver solução**. O modo **Complete o código** transforma as partes-chave da solução em lacunas para você completar e verificar. Em vez de 10 exercícios, são **305**, em quatro níveis, todos com a solução **testada automaticamente** (649 testes).
+
+**Abra no navegador:** https://raphael-ocosta.github.io/estudos-logica-programacao-python/
 
 | Nível | Temas | Desafios |
 |---|---|---|
-| Iniciante | entrada e contas, decisões, laços, textos | 62 |
-| Intermediário | listas, funções, dicionários e conjuntos, textos, matrizes | 55 |
-| Avançado | recursão, algoritmos clássicos, simulações, classes, problemas de entrevista | 45 |
+| Iniciante | entrada e contas, decisões, laços, textos | 93 |
+| Intermediário | listas, funções, dicionários e conjuntos, textos, matrizes | 94 |
+| Avançado | recursão, algoritmos clássicos, simulações, classes, problemas de entrevista | 69 |
+| Profissional | técnicas (dois ponteiros, janela deslizante, prefixos, hash), estruturas de dados, grafos, programação dinâmica, backtracking, bits, parsing | 49 |
+
+## O caminho até o nível profissional
+
+1. **Iniciante:** traduzir um problema em entrada → processamento → saída; decisões e laços sem travar.
+2. **Intermediário:** organizar dados (listas, dicionários, matrizes) e quebrar o problema em funções.
+3. **Avançado:** pensar recursivamente e conhecer os algoritmos clássicos (busca, ordenação, pilha, BFS, DP simples).
+4. **Profissional:** escolher a técnica certa pelo custo (O(n) em vez de O(n²)), usar a estrutura de dados certa e resolver problemas de entrevista técnica.
+
+Suba de nível quando resolver cerca de 80% dos desafios do nível atual **sem olhar a solução**.
 
 ## Como usar
 

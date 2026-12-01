@@ -937,6 +937,457 @@
    ]
   ]
  },
+ "ini63": {
+  "titulo": "Antecessor e sucessor",
+  "testes": [
+   [
+    "10",
+    "9\n11"
+   ],
+   [
+    "0",
+    "-1\n1"
+   ]
+  ]
+ },
+ "ini64": {
+  "titulo": "Desconto na compra",
+  "testes": [
+   [
+    "200\n15",
+    "170.00"
+   ],
+   [
+    "49.9\n0",
+    "49.90"
+   ]
+  ]
+ },
+ "ini65": {
+  "titulo": "Consumo do carro",
+  "testes": [
+   [
+    "300\n25",
+    "12.0"
+   ],
+   [
+    "120\n9",
+    "13.3"
+   ]
+  ]
+ },
+ "ini66": {
+  "titulo": "Dividir a conta",
+  "testes": [
+   [
+    "100\n4",
+    "27.50"
+   ],
+   [
+    "87.6\n3",
+    "32.12"
+   ]
+  ]
+ },
+ "ini67": {
+  "titulo": "Idade em dias",
+  "testes": [
+   [
+    "1\n2\n3",
+    "428"
+   ],
+   [
+    "0\n0\n10",
+    "10"
+   ]
+  ]
+ },
+ "ini68": {
+  "titulo": "Hipotenusa",
+  "testes": [
+   [
+    "3\n4",
+    "5.00"
+   ],
+   [
+    "1\n1",
+    "1.41"
+   ]
+  ]
+ },
+ "ini69": {
+  "titulo": "Trocar valores",
+  "testes": [
+   [
+    "1\n2",
+    "2\n1"
+   ],
+   [
+    "x\ny",
+    "y\nx"
+   ]
+  ]
+ },
+ "ini70": {
+  "titulo": "Salário com aumento",
+  "testes": [
+   [
+    "1500",
+    "1650.00"
+   ],
+   [
+    "3000",
+    "3150.00"
+   ],
+   [
+    "2000",
+    "2200.00"
+   ]
+  ]
+ },
+ "ini71": {
+  "titulo": "Número entre limites",
+  "testes": [
+   [
+    "15",
+    "dentro"
+   ],
+   [
+    "10",
+    "dentro"
+   ],
+   [
+    "21",
+    "fora"
+   ]
+  ]
+ },
+ "ini72": {
+  "titulo": "Dia da semana",
+  "testes": [
+   [
+    "1",
+    "domingo"
+   ],
+   [
+    "7",
+    "sabado"
+   ],
+   [
+    "9",
+    "invalido"
+   ]
+  ]
+ },
+ "ini73": {
+  "titulo": "Login simples",
+  "testes": [
+   [
+    "admin\n1234",
+    "bem-vindo"
+   ],
+   [
+    "admin\n0000",
+    "senha incorreta"
+   ],
+   [
+    "ana\n1234",
+    "usuario inexistente"
+   ]
+  ]
+ },
+ "ini74": {
+  "titulo": "Conceito da nota",
+  "testes": [
+   [
+    "95",
+    "A"
+   ],
+   [
+    "80",
+    "B"
+   ],
+   [
+    "61",
+    "D"
+   ],
+   [
+    "10",
+    "F"
+   ]
+  ]
+ },
+ "ini75": {
+  "titulo": "Quadrante do ponto",
+  "testes": [
+   [
+    "1\n1",
+    "1"
+   ],
+   [
+    "-2\n3",
+    "2"
+   ],
+   [
+    "-1\n-1",
+    "3"
+   ],
+   [
+    "5\n-5",
+    "4"
+   ],
+   [
+    "0\n4",
+    "eixo"
+   ]
+  ]
+ },
+ "ini76": {
+  "titulo": "Tarifa de energia",
+  "testes": [
+   [
+    "80",
+    "40.00"
+   ],
+   [
+    "150",
+    "85.00"
+   ],
+   [
+    "250",
+    "165.00"
+   ]
+  ]
+ },
+ "ini77": {
+  "titulo": "Maior de quatro",
+  "testes": [
+   [
+    "3\n8\n1\n5",
+    "8"
+   ],
+   [
+    "-1\n-7\n-3\n-2",
+    "-1"
+   ]
+  ]
+ },
+ "ini78": {
+  "titulo": "Pedra, papel e tesoura",
+  "testes": [
+   [
+    "pedra\ntesoura",
+    "jogador 1"
+   ],
+   [
+    "pedra\npapel",
+    "jogador 2"
+   ],
+   [
+    "papel\npapel",
+    "empate"
+   ]
+  ]
+ },
+ "ini79": {
+  "titulo": "Equação do 2º grau",
+  "testes": [
+   [
+    "1\n-3\n2",
+    "1.00 2.00"
+   ],
+   [
+    "1\n2\n1",
+    "-1.00"
+   ],
+   [
+    "1\n0\n1",
+    "sem raizes reais"
+   ]
+  ]
+ },
+ "ini80": {
+  "titulo": "Soma dos ímpares",
+  "testes": [
+   [
+    "10",
+    "25"
+   ],
+   [
+    "1",
+    "1"
+   ]
+  ]
+ },
+ "ini81": {
+  "titulo": "Múltiplos de K",
+  "testes": [
+   [
+    "20\n6",
+    "6 12 18"
+   ],
+   [
+    "5\n7",
+    ""
+   ]
+  ]
+ },
+ "ini82": {
+  "titulo": "Quadrados perfeitos",
+  "testes": [
+   [
+    "30",
+    "1 4 9 16 25"
+   ],
+   [
+    "1",
+    "1"
+   ]
+  ]
+ },
+ "ini83": {
+  "titulo": "Média até -1",
+  "testes": [
+   [
+    "8\n6\n7\n-1",
+    "7.0"
+   ],
+   [
+    "-1",
+    "sem notas"
+   ]
+  ]
+ },
+ "ini84": {
+  "titulo": "Número perfeito",
+  "testes": [
+   [
+    "6",
+    "perfeito"
+   ],
+   [
+    "28",
+    "perfeito"
+   ],
+   [
+    "12",
+    "nao"
+   ]
+  ]
+ },
+ "ini85": {
+  "titulo": "Tabuada completa",
+  "testes": [
+   [
+    "2",
+    "1 2 3 4 5 6 7 8 9 10\n2 4 6 8 10 12 14 16 18 20"
+   ]
+  ]
+ },
+ "ini86": {
+  "titulo": "Adivinhe o número",
+  "testes": [
+   [
+    "50\n30\n42",
+    "menor\nmaior\nacertou em 3 tentativas"
+   ],
+   [
+    "42",
+    "acertou em 1 tentativas"
+   ]
+  ]
+ },
+ "ini87": {
+  "titulo": "Retângulo vazado",
+  "testes": [
+   [
+    "3\n4",
+    "####\n#  #\n####"
+   ],
+   [
+    "2\n2",
+    "##\n##"
+   ]
+  ]
+ },
+ "ini88": {
+  "titulo": "Progressão aritmética",
+  "testes": [
+   [
+    "2\n3\n5",
+    "2 5 8 11 14\n40"
+   ]
+  ]
+ },
+ "ini89": {
+  "titulo": "Começa e termina",
+  "testes": [
+   [
+    "Arara",
+    "sim"
+   ],
+   [
+    "python",
+    "nao"
+   ]
+  ]
+ },
+ "ini90": {
+  "titulo": "Contar espaços",
+  "testes": [
+   [
+    "eu gosto de python",
+    "3"
+   ],
+   [
+    "ola",
+    "0"
+   ]
+  ]
+ },
+ "ini91": {
+  "titulo": "Placa de carro",
+  "testes": [
+   [
+    "BRA2E19",
+    "valida"
+   ],
+   [
+    "BRA2019",
+    "invalida"
+   ],
+   [
+    "BR2E19",
+    "invalida"
+   ]
+  ]
+ },
+ "ini92": {
+  "titulo": "Repetir palavra",
+  "testes": [
+   [
+    "oi\n3",
+    "oi-oi-oi"
+   ],
+   [
+    "ok\n1",
+    "ok"
+   ]
+  ]
+ },
+ "ini93": {
+  "titulo": "Alternar maiúsculas",
+  "testes": [
+   [
+    "python",
+    "PyThOn"
+   ],
+   [
+    "ab",
+    "Ab"
+   ]
+  ]
+ },
  "int01": {
   "titulo": "Ler uma lista",
   "testes": [
@@ -1640,6 +2091,485 @@
    ]
   ]
  },
+ "int56": {
+  "titulo": "Contar maiores que K",
+  "testes": [
+   [
+    "1 5 8 3 10\n4",
+    "3"
+   ],
+   [
+    "1 2\n5",
+    "0"
+   ]
+  ]
+ },
+ "int57": {
+  "titulo": "Produto dos elementos",
+  "testes": [
+   [
+    "2 3 4",
+    "24"
+   ],
+   [
+    "5 0 9",
+    "0"
+   ]
+  ]
+ },
+ "int58": {
+  "titulo": "Lista sem o maior e o menor",
+  "testes": [
+   [
+    "9 7 8 10 6",
+    "8.00"
+   ],
+   [
+    "5 5 5",
+    "5.00"
+   ]
+  ]
+ },
+ "int59": {
+  "titulo": "Diferença entre vizinhos",
+  "testes": [
+   [
+    "1 4 9 16",
+    "3 5 7"
+   ],
+   [
+    "5 5",
+    "0"
+   ]
+  ]
+ },
+ "int60": {
+  "titulo": "Está ordenada?",
+  "testes": [
+   [
+    "1 2 2 5",
+    "sim"
+   ],
+   [
+    "3 1 2",
+    "nao"
+   ],
+   [
+    "7",
+    "sim"
+   ]
+  ]
+ },
+ "int61": {
+  "titulo": "Remover um valor",
+  "testes": [
+   [
+    "1 2 3 2 4\n2",
+    "1 3 4"
+   ],
+   [
+    "5 5\n5",
+    ""
+   ]
+  ]
+ },
+ "int62": {
+  "titulo": "Dividir em blocos",
+  "testes": [
+   [
+    "1 2 3 4 5 6 7\n3",
+    "1 2 3\n4 5 6\n7"
+   ]
+  ]
+ },
+ "int63": {
+  "titulo": "Intercalar listas",
+  "testes": [
+   [
+    "1 3 5\n2 4 6",
+    "1 2 3 4 5 6"
+   ]
+  ]
+ },
+ "int64": {
+  "titulo": "Moda",
+  "testes": [
+   [
+    "3 1 3 2 1 3",
+    "3"
+   ],
+   [
+    "4 2 4 2",
+    "2"
+   ]
+  ]
+ },
+ "int65": {
+  "titulo": "Mediana",
+  "testes": [
+   [
+    "3 1 2",
+    "2.0"
+   ],
+   [
+    "4 1 3 2",
+    "2.5"
+   ]
+  ]
+ },
+ "int66": {
+  "titulo": "Função fatorial",
+  "testes": [
+   [
+    "4",
+    "1\n1\n2\n6\n24"
+   ]
+  ]
+ },
+ "int67": {
+  "titulo": "Função contar vogais",
+  "testes": [
+   [
+    "ola mundo bonito",
+    "ola: 2\nmundo: 2\nbonito: 3"
+   ]
+  ]
+ },
+ "int68": {
+  "titulo": "Função é_palíndromo",
+  "testes": [
+   [
+    "ana viu o radar e a arara",
+    "6"
+   ],
+   [
+    "python java",
+    "0"
+   ]
+  ]
+ },
+ "int69": {
+  "titulo": "Função com *args",
+  "testes": [
+   [
+    "1 2 3 4",
+    "2.50"
+   ],
+   [
+    "10",
+    "10.00"
+   ]
+  ]
+ },
+ "int70": {
+  "titulo": "Função que recebe função",
+  "testes": [
+   [
+    "1 2 3",
+    "1 4 9"
+   ]
+  ]
+ },
+ "int71": {
+  "titulo": "Validar data",
+  "testes": [
+   [
+    "29/02/2024",
+    "valida"
+   ],
+   [
+    "29/02/2023",
+    "invalida"
+   ],
+   [
+    "31/04/2020",
+    "invalida"
+   ],
+   [
+    "31/12/1999",
+    "valida"
+   ]
+  ]
+ },
+ "int72": {
+  "titulo": "Função recursiva de soma",
+  "testes": [
+   [
+    "1 2 3 4",
+    "10"
+   ],
+   [
+    "7",
+    "7"
+   ]
+  ]
+ },
+ "int73": {
+  "titulo": "Decimal para qualquer base",
+  "testes": [
+   [
+    "255\n16",
+    "FF"
+   ],
+   [
+    "10\n2",
+    "1010"
+   ],
+   [
+    "0\n8",
+    "0"
+   ]
+  ]
+ },
+ "int74": {
+  "titulo": "Letras em comum",
+  "testes": [
+   [
+    "banana\ncabana",
+    "abn"
+   ],
+   [
+    "sol\nmar",
+    ""
+   ]
+  ]
+ },
+ "int75": {
+  "titulo": "Todas as letras",
+  "testes": [
+   [
+    "the quick brown fox jumps over the lazy dog",
+    "sim"
+   ],
+   [
+    "ola mundo",
+    "nao"
+   ]
+  ]
+ },
+ "int76": {
+  "titulo": "Inverter dicionário",
+  "testes": [
+   [
+    "a 1\nb 2\nc 3\nfim",
+    "1 a\n2 b\n3 c"
+   ]
+  ]
+ },
+ "int77": {
+  "titulo": "Contagem de votos",
+  "testes": [
+   [
+    "ana\nbia\nana\nfim",
+    "ana 2"
+   ],
+   [
+    "ana\nbia\nfim",
+    "empate"
+   ]
+  ]
+ },
+ "int78": {
+  "titulo": "Tradutor simples",
+  "testes": [
+   [
+    "hello world",
+    "ola mundo"
+   ],
+   [
+    "good night",
+    "bom [night]"
+   ]
+  ]
+ },
+ "int79": {
+  "titulo": "Elementos únicos",
+  "testes": [
+   [
+    "4 5 4 6 7 5",
+    "6 7"
+   ],
+   [
+    "1 1",
+    ""
+   ]
+  ]
+ },
+ "int80": {
+  "titulo": "Duplicata mais próxima",
+  "testes": [
+   [
+    "2 5 1 2 3 5 1",
+    "2"
+   ],
+   [
+    "1 2 3",
+    "nenhum"
+   ]
+  ]
+ },
+ "int81": {
+  "titulo": "Índice de palavras",
+  "testes": [
+   [
+    "o gato\no rato\ngato preto\nfim",
+    "gato: 1 3\no: 1 2\npreto: 3\nrato: 2"
+   ]
+  ]
+ },
+ "int82": {
+  "titulo": "Contar frases",
+  "testes": [
+   [
+    "Oi. Tudo bem? Que bom!",
+    "3"
+   ],
+   [
+    "sem ponto",
+    "0"
+   ]
+  ]
+ },
+ "int83": {
+  "titulo": "Camel case para snake case",
+  "testes": [
+   [
+    "nomeDoCliente",
+    "nome_do_cliente"
+   ],
+   [
+    "total",
+    "total"
+   ]
+  ]
+ },
+ "int84": {
+  "titulo": "Snake case para camel case",
+  "testes": [
+   [
+    "nome_do_cliente",
+    "nomeDoCliente"
+   ],
+   [
+    "total",
+    "total"
+   ]
+  ]
+ },
+ "int85": {
+  "titulo": "Justificar à direita",
+  "testes": [
+   [
+    "3\nsol\nmarte\nlua",
+    "  sol\nmarte\n  lua"
+   ]
+  ]
+ },
+ "int86": {
+  "titulo": "Frequência de palavras top 3",
+  "testes": [
+   [
+    "a b c a b a d d d d",
+    "d 4\na 3\nb 2"
+   ]
+  ]
+ },
+ "int87": {
+  "titulo": "Ocultar e-mail",
+  "testes": [
+   [
+    "ana.souza@x.com",
+    "a***a@x.com"
+   ],
+   [
+    "bo@site.com.br",
+    "b***o@site.com.br"
+   ]
+  ]
+ },
+ "int88": {
+  "titulo": "Isograma",
+  "testes": [
+   [
+    "python",
+    "sim"
+   ],
+   [
+    "banana",
+    "nao"
+   ],
+   [
+    "Ab",
+    "sim"
+   ]
+  ]
+ },
+ "int89": {
+  "titulo": "Somar números do texto",
+  "testes": [
+   [
+    "tenho 3 gatos e 12 peixes",
+    "15"
+   ],
+   [
+    "nenhum aqui",
+    "0"
+   ],
+   [
+    "a10b20c",
+    "30"
+   ]
+  ]
+ },
+ "int90": {
+  "titulo": "Maior da matriz e posição",
+  "testes": [
+   [
+    "2 3\n1 9 3\n9 5 6",
+    "9 0 1"
+   ]
+  ]
+ },
+ "int91": {
+  "titulo": "Somar duas matrizes",
+  "testes": [
+   [
+    "2 2\n1 2\n3 4\n5 6\n7 8",
+    "6 8\n10 12"
+   ]
+  ]
+ },
+ "int92": {
+  "titulo": "Girar 90 graus",
+  "testes": [
+   [
+    "3\n1 2 3\n4 5 6\n7 8 9",
+    "7 4 1\n8 5 2\n9 6 3"
+   ]
+  ]
+ },
+ "int93": {
+  "titulo": "Triângulo de Pascal",
+  "testes": [
+   [
+    "5",
+    "1\n1 1\n1 2 1\n1 3 3 1\n1 4 6 4 1"
+   ]
+  ]
+ },
+ "int94": {
+  "titulo": "Quadrado mágico",
+  "testes": [
+   [
+    "3\n2 7 6\n9 5 1\n4 3 8",
+    "sim"
+   ],
+   [
+    "2\n1 2\n3 4",
+    "nao"
+   ]
+  ]
+ },
  "ava01": {
   "titulo": "Fatorial recursivo",
   "testes": [
@@ -2234,6 +3164,959 @@
    [
     "2\n1 4\n4 5",
     "1 5"
+   ]
+  ]
+ },
+ "ava46": {
+  "titulo": "Maior elemento recursivo",
+  "testes": [
+   [
+    "3 9 2 7",
+    "9"
+   ],
+   [
+    "-5",
+    "-5"
+   ]
+  ]
+ },
+ "ava47": {
+  "titulo": "Inverter texto recursivo",
+  "testes": [
+   [
+    "python",
+    "nohtyp"
+   ],
+   [
+    "a",
+    "a"
+   ]
+  ]
+ },
+ "ava48": {
+  "titulo": "Busca binária recursiva",
+  "testes": [
+   [
+    "2 4 6 8 10 12\n10",
+    "4"
+   ],
+   [
+    "1 2 3\n0",
+    "-1"
+   ]
+  ]
+ },
+ "ava49": {
+  "titulo": "Todos os subconjuntos",
+  "testes": [
+   [
+    "ab",
+    "-\na\nab\nb"
+   ],
+   [
+    "abc",
+    "-\na\nab\nabc\nac\nb\nbc\nc"
+   ]
+  ]
+ },
+ "ava50": {
+  "titulo": "N-rainhas (contagem)",
+  "testes": [
+   [
+    "4",
+    "2"
+   ],
+   [
+    "6",
+    "4"
+   ],
+   [
+    "8",
+    "92"
+   ]
+  ]
+ },
+ "ava51": {
+  "titulo": "Caminhos na grade",
+  "testes": [
+   [
+    "2 2",
+    "2"
+   ],
+   [
+    "3 7",
+    "28"
+   ],
+   [
+    "18 18",
+    "2333606220"
+   ]
+  ]
+ },
+ "ava52": {
+  "titulo": "Selection sort",
+  "testes": [
+   [
+    "64 25 12 22 11",
+    "11 12 22 25 64"
+   ]
+  ]
+ },
+ "ava53": {
+  "titulo": "Quick sort",
+  "testes": [
+   [
+    "3 6 1 8 2 9 2",
+    "1 2 2 3 6 8 9"
+   ]
+  ]
+ },
+ "ava54": {
+  "titulo": "Counting sort",
+  "testes": [
+   [
+    "50 10 100 10 0",
+    "0 10 10 50 100"
+   ]
+  ]
+ },
+ "ava55": {
+  "titulo": "Troco mínimo (programação dinâmica)",
+  "testes": [
+   [
+    "1 5 10 25\n63",
+    "6"
+   ],
+   [
+    "2\n3",
+    "-1"
+   ],
+   [
+    "1 3 4\n6",
+    "2"
+   ]
+  ]
+ },
+ "ava56": {
+  "titulo": "Maior subsequência comum",
+  "testes": [
+   [
+    "abcde\nace",
+    "3"
+   ],
+   [
+    "abc\ndef",
+    "0"
+   ]
+  ]
+ },
+ "ava57": {
+  "titulo": "Escada (1 ou 2 degraus)",
+  "testes": [
+   [
+    "3",
+    "3"
+   ],
+   [
+    "5",
+    "8"
+   ],
+   [
+    "40",
+    "165580141"
+   ]
+  ]
+ },
+ "ava58": {
+  "titulo": "Fila circular de Josefo",
+  "testes": [
+   [
+    "7\n3",
+    "4"
+   ],
+   [
+    "5\n2",
+    "3"
+   ],
+   [
+    "1\n4",
+    "1"
+   ]
+  ]
+ },
+ "ava59": {
+  "titulo": "Estacionamento",
+  "testes": [
+   [
+    "08:00 09:00\n08:00 09:01\n10:00 12:30\nfim",
+    "33.00"
+   ]
+  ]
+ },
+ "ava60": {
+  "titulo": "Batalha naval (tiros)",
+  "testes": [
+   [
+    "N...\n.N..\n....\n...N\n0 0\n2 2\n3 3\nfim",
+    "acertou\nagua\nacertou\n1"
+   ]
+  ]
+ },
+ "ava61": {
+  "titulo": "Saldo com extrato",
+  "testes": [
+   [
+    "100\n01/03 -30\n02/03 50\n03/03 -150\nfim",
+    "01/03 70.00\n02/03 120.00\n03/03 -30.00\nmenor: -30.00"
+   ]
+  ]
+ },
+ "ava62": {
+  "titulo": "Ponto e distância",
+  "testes": [
+   [
+    "0 0\n3 4",
+    "5.00"
+   ],
+   [
+    "1 1\n1 1",
+    "0.00"
+   ]
+  ]
+ },
+ "ava63": {
+  "titulo": "Fila com prioridade simples",
+  "testes": [
+   [
+    "chega ana 1\nchega bia 3\nchega caio 3\nproximo\nproximo\nproximo\nproximo\nfim",
+    "bia\ncaio\nana\nninguem"
+   ]
+  ]
+ },
+ "ava64": {
+  "titulo": "Contador de instâncias",
+  "testes": [
+   [
+    "3\narroz\nfeijao\nmilho",
+    "total: 3\nmilho"
+   ]
+  ]
+ },
+ "ava65": {
+  "titulo": "Duas strings rotacionadas",
+  "testes": [
+   [
+    "waterbottle\nerbottlewat",
+    "sim"
+   ],
+   [
+    "abc\nacb",
+    "nao"
+   ]
+  ]
+ },
+ "ava66": {
+  "titulo": "Escadinha de produtos",
+  "testes": [
+   [
+    "1 2 3 4",
+    "24 12 8 6"
+   ],
+   [
+    "2 3",
+    "3 2"
+   ]
+  ]
+ },
+ "ava67": {
+  "titulo": "Elemento majoritário",
+  "testes": [
+   [
+    "3 3 4 2 3 3 3",
+    "3"
+   ],
+   [
+    "1",
+    "1"
+   ]
+  ]
+ },
+ "ava68": {
+  "titulo": "Chuva presa",
+  "testes": [
+   [
+    "0 1 0 2 1 0 1 3 2 1 2 1",
+    "6"
+   ],
+   [
+    "4 2 0 3 2 5",
+    "9"
+   ]
+  ]
+ },
+ "ava69": {
+  "titulo": "Validar Sudoku (linha, coluna e bloco)",
+  "testes": [
+   [
+    "534678912\n672195348\n198342567\n859761423\n426853791\n713924856\n961537284\n287419635\n345286179",
+    "valido"
+   ],
+   [
+    "534678912\n672195348\n198342567\n859761423\n426853791\n713924856\n961537284\n287419635\n345286177",
+    "invalido"
+   ]
+  ]
+ },
+ "pro01": {
+  "titulo": "Dois ponteiros: par com soma",
+  "testes": [
+   [
+    "1 2 4 7 11 15\n15",
+    "4 11"
+   ],
+   [
+    "1 2 3\n10",
+    "nenhum"
+   ]
+  ]
+ },
+ "pro02": {
+  "titulo": "Dois ponteiros: remover duplicados no lugar",
+  "testes": [
+   [
+    "1 1 2 3 3 3 4",
+    "4\n1 2 3 4"
+   ],
+   [
+    "5",
+    "1\n5"
+   ]
+  ]
+ },
+ "pro03": {
+  "titulo": "Janela deslizante: maior soma de K seguidos",
+  "testes": [
+   [
+    "2 1 5 1 3 2\n3",
+    "9"
+   ],
+   [
+    "5 -1 3\n1",
+    "5"
+   ]
+  ]
+ },
+ "pro04": {
+  "titulo": "Janela deslizante: menor trecho com soma ≥ S",
+  "testes": [
+   [
+    "2 3 1 2 4 3\n7",
+    "2"
+   ],
+   [
+    "1 1 1\n10",
+    "0"
+   ]
+  ]
+ },
+ "pro05": {
+  "titulo": "Somas de prefixo: consultas de intervalo",
+  "testes": [
+   [
+    "3 1 4 1 5 9\n3\n0 2\n2 5\n4 4",
+    "8\n19\n5"
+   ]
+  ]
+ },
+ "pro06": {
+  "titulo": "Subarrays com soma K",
+  "testes": [
+   [
+    "1 1 1\n2",
+    "2"
+   ],
+   [
+    "1 2 3\n3",
+    "2"
+   ],
+   [
+    "1 -1 0\n0",
+    "3"
+   ]
+  ]
+ },
+ "pro07": {
+  "titulo": "Maior sequência de consecutivos",
+  "testes": [
+   [
+    "100 4 200 1 3 2",
+    "4"
+   ],
+   [
+    "0 3 7 2 5 8 4 6 0 1",
+    "9"
+   ],
+   [
+    "5",
+    "1"
+   ]
+  ]
+ },
+ "pro08": {
+  "titulo": "Contagem de pares com diferença K",
+  "testes": [
+   [
+    "1 5 3 4 2\n2",
+    "3"
+   ],
+   [
+    "1 2 3\n5",
+    "0"
+   ]
+  ]
+ },
+ "pro09": {
+  "titulo": "Três números que somam zero",
+  "testes": [
+   [
+    "-1 0 1 2 -1 -4",
+    "2"
+   ],
+   [
+    "0 0 0 0",
+    "1"
+   ],
+   [
+    "1 2 3",
+    "0"
+   ]
+  ]
+ },
+ "pro10": {
+  "titulo": "Anagrama dentro do texto",
+  "testes": [
+   [
+    "cbaebabacd\nabc",
+    "0 6"
+   ],
+   [
+    "abab\nab",
+    "0 1 2"
+   ]
+  ]
+ },
+ "pro11": {
+  "titulo": "Próximo maior (pilha monotônica)",
+  "testes": [
+   [
+    "4 5 2 25",
+    "5 25 25 -1"
+   ],
+   [
+    "13 7 6 12",
+    "-1 12 12 -1"
+   ]
+  ]
+ },
+ "pro12": {
+  "titulo": "Temperaturas: dias até esquentar",
+  "testes": [
+   [
+    "73 74 75 71 69 72 76 73",
+    "1 1 4 2 1 1 0 0"
+   ]
+  ]
+ },
+ "pro13": {
+  "titulo": "K maiores com heap",
+  "testes": [
+   [
+    "3 1 5 12 2 11\n3",
+    "12 11 5"
+   ],
+   [
+    "4 4 1\n2",
+    "4 4"
+   ]
+  ]
+ },
+ "pro14": {
+  "titulo": "Mediana em fluxo",
+  "testes": [
+   [
+    "5 15 1 3",
+    "5.0 10.0 5.0 4.0"
+   ]
+  ]
+ },
+ "pro15": {
+  "titulo": "Máximo de cada janela (deque)",
+  "testes": [
+   [
+    "1 3 -1 -3 5 3 6 7\n3",
+    "3 3 5 5 6 7"
+   ]
+  ]
+ },
+ "pro16": {
+  "titulo": "Cache LRU",
+  "testes": [
+   [
+    "2\nput 1 1\nput 2 2\nget 1\nput 3 3\nget 2\nput 4 4\nget 1\nget 3\nget 4\nfim",
+    "1\n-1\n-1\n3\n4"
+   ]
+  ]
+ },
+ "pro17": {
+  "titulo": "Union-Find: grupos de amigos",
+  "testes": [
+   [
+    "5\n3\n0 1\n1 2\n3 4",
+    "2"
+   ],
+   [
+    "3\n0",
+    "3"
+   ]
+  ]
+ },
+ "pro18": {
+  "titulo": "Pilha com mínimo em O(1)",
+  "testes": [
+   [
+    "push 5\npush 3\nmin\npush 7\nmin\npop\npop\nmin\nfim",
+    "3\n3\n5"
+   ]
+  ]
+ },
+ "pro19": {
+  "titulo": "Fila com duas pilhas",
+  "testes": [
+   [
+    "entra 1\nentra 2\nsai\nentra 3\nsai\nsai\nfim",
+    "1\n2\n3"
+   ]
+  ]
+ },
+ "pro20": {
+  "titulo": "Componentes conectados (DFS)",
+  "testes": [
+   [
+    "6\n4\n0 1\n1 2\n3 4\n4 5",
+    "2"
+   ],
+   [
+    "4\n0",
+    "4"
+   ]
+  ]
+ },
+ "pro21": {
+  "titulo": "Número de ilhas",
+  "testes": [
+   [
+    "4 5\n11000\n11000\n00100\n00011",
+    "3"
+   ],
+   [
+    "1 1\n0",
+    "0"
+   ]
+  ]
+ },
+ "pro22": {
+  "titulo": "Menor caminho em grafo (BFS)",
+  "testes": [
+   [
+    "5\n5\n0 1\n1 2\n2 3\n0 4\n4 3\n0 3",
+    "2"
+   ],
+   [
+    "3\n1\n0 1\n0 2",
+    "-1"
+   ]
+  ]
+ },
+ "pro23": {
+  "titulo": "Ordem das disciplinas (ordenação topológica)",
+  "testes": [
+   [
+    "4\n3\n0 1\n1 2\n0 3",
+    "0 1 2 3"
+   ],
+   [
+    "2\n2\n0 1\n1 0",
+    "impossivel"
+   ]
+  ]
+ },
+ "pro24": {
+  "titulo": "Dijkstra: menor custo de entrega",
+  "testes": [
+   [
+    "4\n5\n0 1 4\n0 2 1\n2 1 2\n1 3 1\n2 3 5\n0",
+    "0 3 1 4"
+   ],
+   [
+    "3\n1\n0 1 7\n0",
+    "0 7 inf"
+   ]
+  ]
+ },
+ "pro25": {
+  "titulo": "Detectar ciclo em grafo direcionado",
+  "testes": [
+   [
+    "3\n3\n0 1\n1 2\n2 0",
+    "sim"
+   ],
+   [
+    "3\n2\n0 1\n1 2",
+    "nao"
+   ]
+  ]
+ },
+ "pro26": {
+  "titulo": "Grafo bipartido",
+  "testes": [
+   [
+    "4\n4\n0 1\n1 2\n2 3\n3 0",
+    "sim"
+   ],
+   [
+    "3\n3\n0 1\n1 2\n2 0",
+    "nao"
+   ]
+  ]
+ },
+ "pro27": {
+  "titulo": "Árvore geradora mínima (Kruskal)",
+  "testes": [
+   [
+    "4\n5\n0 1 1\n1 2 2\n0 2 3\n2 3 4\n1 3 5",
+    "7"
+   ]
+  ]
+ },
+ "pro28": {
+  "titulo": "Maior subsequência crescente",
+  "testes": [
+   [
+    "10 9 2 5 3 7 101 18",
+    "4"
+   ],
+   [
+    "0 1 0 3 2 3",
+    "4"
+   ],
+   [
+    "7 7 7",
+    "1"
+   ]
+  ]
+ },
+ "pro29": {
+  "titulo": "Ladrão de casas",
+  "testes": [
+   [
+    "2 7 9 3 1",
+    "12"
+   ],
+   [
+    "1 2 3 1",
+    "4"
+   ],
+   [
+    "5",
+    "5"
+   ]
+  ]
+ },
+ "pro30": {
+  "titulo": "Partição em duas metades iguais",
+  "testes": [
+   [
+    "1 5 11 5",
+    "sim"
+   ],
+   [
+    "1 2 3 5",
+    "nao"
+   ]
+  ]
+ },
+ "pro31": {
+  "titulo": "Formas de dar troco",
+  "testes": [
+   [
+    "1 2 5\n5",
+    "4"
+   ],
+   [
+    "2\n3",
+    "0"
+   ],
+   [
+    "1 5 10 25 50\n100",
+    "292"
+   ]
+  ]
+ },
+ "pro32": {
+  "titulo": "Decodificar mensagem",
+  "testes": [
+   [
+    "12",
+    "2"
+   ],
+   [
+    "226",
+    "3"
+   ],
+   [
+    "06",
+    "0"
+   ],
+   [
+    "11106",
+    "2"
+   ]
+  ]
+ },
+ "pro33": {
+  "titulo": "Maior quadrado de 1s",
+  "testes": [
+   [
+    "4 5\n10100\n10111\n11111\n10010",
+    "4"
+   ],
+   [
+    "1 1\n0",
+    "0"
+   ]
+  ]
+ },
+ "pro34": {
+  "titulo": "Corte de barra",
+  "testes": [
+   [
+    "1 5 8 9 10 17 17 20",
+    "22"
+   ],
+   [
+    "3 5 8 9 10 17 17 20",
+    "24"
+   ]
+  ]
+ },
+ "pro35": {
+  "titulo": "Menor custo na grade",
+  "testes": [
+   [
+    "3 3\n1 3 1\n1 5 1\n4 2 1",
+    "7"
+   ]
+  ]
+ },
+ "pro36": {
+  "titulo": "Combinações que somam o alvo",
+  "testes": [
+   [
+    "2 3 6 7\n7",
+    "2 2 3\n7"
+   ],
+   [
+    "2 3 5\n8",
+    "2 2 2 2\n2 3 3\n3 5"
+   ]
+  ]
+ },
+ "pro37": {
+  "titulo": "Palavra no caça-palavras",
+  "testes": [
+   [
+    "3 4\nABCE\nSFCS\nADEE\nABCCED",
+    "sim"
+   ],
+   [
+    "3 4\nABCE\nSFCS\nADEE\nABCB",
+    "nao"
+   ]
+  ]
+ },
+ "pro38": {
+  "titulo": "Resolver Sudoku 4 × 4",
+  "testes": [
+   [
+    "1000\n0003\n0400\n2000",
+    "1342\n4213\n3421\n2134"
+   ]
+  ]
+ },
+ "pro39": {
+  "titulo": "Contar bits 1",
+  "testes": [
+   [
+    "11",
+    "3"
+   ],
+   [
+    "0",
+    "0"
+   ],
+   [
+    "255",
+    "8"
+   ]
+  ]
+ },
+ "pro40": {
+  "titulo": "Potência de 2",
+  "testes": [
+   [
+    "64",
+    "sim"
+   ],
+   [
+    "6",
+    "nao"
+   ],
+   [
+    "1",
+    "sim"
+   ],
+   [
+    "0",
+    "nao"
+   ]
+  ]
+ },
+ "pro41": {
+  "titulo": "O único sem par (XOR)",
+  "testes": [
+   [
+    "4 1 2 1 2",
+    "4"
+   ],
+   [
+    "7",
+    "7"
+   ]
+  ]
+ },
+ "pro42": {
+  "titulo": "Potência modular",
+  "testes": [
+   [
+    "2\n10\n1000",
+    "24"
+   ],
+   [
+    "3\n200\n13",
+    "9"
+   ],
+   [
+    "7\n0\n5",
+    "1"
+   ]
+  ]
+ },
+ "pro43": {
+  "titulo": "Fatoração em primos",
+  "testes": [
+   [
+    "600",
+    "2^3 * 3 * 5^2"
+   ],
+   [
+    "13",
+    "13"
+   ],
+   [
+    "1024",
+    "2^10"
+   ]
+  ]
+ },
+ "pro44": {
+  "titulo": "Todos os subconjuntos por bits",
+  "testes": [
+   [
+    "1 2 4",
+    "0 1 2 3 4 5 6 7"
+   ],
+   [
+    "5 5",
+    "0 5 5 10"
+   ]
+  ]
+ },
+ "pro45": {
+  "titulo": "Calculadora com precedência",
+  "testes": [
+   [
+    "2 + 3 * 4",
+    "14"
+   ],
+   [
+    "(2 + 3) * 4",
+    "20"
+   ],
+   [
+    "10 / 3 - 1",
+    "2"
+   ],
+   [
+    "2 * (3 + 4) * 5",
+    "70"
+   ]
+  ]
+ },
+ "pro46": {
+  "titulo": "Relatório de vendas em CSV",
+  "testes": [
+   [
+    "data,vendedor,valor\n01/03,ana,100.5\n01/03,rui,50\n02/03,ana,30\n02/03,rui,200\nfim",
+    "rui 250.00\nana 130.50\ndia: 02/03"
+   ]
+  ]
+ },
+ "pro47": {
+  "titulo": "Validar JSON de colchetes e aspas",
+  "testes": [
+   [
+    "{\"a\": [1, 2, {\"b\": \"x]\"}]}",
+    "sim"
+   ],
+   [
+    "{\"a\": [1, 2}",
+    "nao"
+   ],
+   [
+    "{\"a\": \"sem fim}",
+    "nao"
+   ]
+  ]
+ },
+ "pro48": {
+  "titulo": "Agenda sem conflito",
+  "testes": [
+   [
+    "3\n09:00 10:00\n10:00 11:00\n13:00 14:00",
+    "ok"
+   ],
+   [
+    "3\n09:00 10:30\n10:00 11:00\n13:00 14:00",
+    "conflito: 09:00-10:30 e 10:00-11:00"
+   ]
+  ]
+ },
+ "pro49": {
+  "titulo": "Encurtador de URL",
+  "testes": [
+   [
+    "curto https://a.com\ncurto https://b.com\ncurto https://a.com\nlongo g9\nlongo zz\nfim",
+    "g8\ng9\ng8\nhttps://b.com\nnao existe"
    ]
   ]
  }

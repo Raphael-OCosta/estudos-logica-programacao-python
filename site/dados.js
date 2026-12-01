@@ -1170,6 +1170,585 @@ window.EXERCICIOS = [
   ]
  },
  {
+  "id": "ini63",
+  "nivel": "Iniciante",
+  "tema": "Entrada e contas",
+  "titulo": "Antecessor e sucessor",
+  "enunciado": "Leia um inteiro e mostre o antecessor e o sucessor, um por linha.",
+  "entrada": "10",
+  "saida": "9\n11",
+  "testes": 2,
+  "dica": "n - 1 e n + 1.",
+  "solucao": "n = int(input())\nprint(n - 1)\nprint(n + 1)",
+  "partes": [
+   "n = int(input())\nprint(",
+   "n - 1",
+   ")\nprint(",
+   "n + 1",
+   ")"
+  ]
+ },
+ {
+  "id": "ini64",
+  "nivel": "Iniciante",
+  "tema": "Entrada e contas",
+  "titulo": "Desconto na compra",
+  "enunciado": "Leia o preço e o percentual de desconto e mostre o preço final com 2 casas.",
+  "entrada": "200\n15",
+  "saida": "170.00",
+  "testes": 2,
+  "dica": "preço × (1 - desconto / 100).",
+  "solucao": "preco = float(input())\nd = float(input())\nfinal = preco * (1 - d / 100)\nprint(f\"{final:.2f}\")",
+  "partes": [
+   "preco = float(input())\nd = float(input())\nfinal = preco * ",
+   "(1 - d / 100)",
+   "\nprint(f\"{final:",
+   ".2f",
+   "}\")"
+  ]
+ },
+ {
+  "id": "ini65",
+  "nivel": "Iniciante",
+  "tema": "Entrada e contas",
+  "titulo": "Consumo do carro",
+  "enunciado": "Leia a distância (km) e os litros gastos e mostre o consumo em km/l com 1 casa.",
+  "entrada": "300\n25",
+  "saida": "12.0",
+  "testes": 2,
+  "dica": "Consumo = distância / litros.",
+  "solucao": "km = float(input())\nlitros = float(input())\nprint(f\"{km / litros:.1f}\")",
+  "partes": [
+   "km = float(input())\nlitros = float(input())\nprint(f\"{",
+   "km / litros",
+   ":.1f}\")"
+  ]
+ },
+ {
+  "id": "ini66",
+  "nivel": "Iniciante",
+  "tema": "Entrada e contas",
+  "titulo": "Dividir a conta",
+  "enunciado": "Leia o valor da conta e o número de pessoas e mostre quanto cada uma paga, com 10% de serviço, com 2 casas.",
+  "entrada": "100\n4",
+  "saida": "27.50",
+  "testes": 2,
+  "dica": "Total com serviço = conta × 1.1; depois divida.",
+  "solucao": "conta = float(input())\npessoas = int(input())\ncada = conta * 1.1 / pessoas\nprint(f\"{cada:.2f}\")",
+  "partes": [
+   "conta = float(input())\npessoas = int(input())\ncada = conta * ",
+   "1.1",
+   " / ",
+   "pessoas",
+   "\nprint(f\"{cada:.2f}\")"
+  ]
+ },
+ {
+  "id": "ini67",
+  "nivel": "Iniciante",
+  "tema": "Entrada e contas",
+  "titulo": "Idade em dias",
+  "enunciado": "Leia uma idade em anos, meses e dias (uma linha cada) e mostre o total em dias (ano = 365, mês = 30).",
+  "entrada": "1\n2\n3",
+  "saida": "428",
+  "testes": 2,
+  "dica": "anos × 365 + meses × 30 + dias.",
+  "solucao": "a = int(input())\nm = int(input())\nd = int(input())\nprint(a * 365 + m * 30 + d)",
+  "partes": [
+   "a = int(input())\nm = int(input())\nd = int(input())\nprint(",
+   "a * 365",
+   " + m * 30 + ",
+   "d",
+   ")"
+  ]
+ },
+ {
+  "id": "ini68",
+  "nivel": "Iniciante",
+  "tema": "Entrada e contas",
+  "titulo": "Hipotenusa",
+  "enunciado": "Leia os dois catetos e mostre a hipotenusa com 2 casas.",
+  "entrada": "3\n4",
+  "saida": "5.00",
+  "testes": 2,
+  "dica": "Teorema de Pitágoras: (a² + b²) ** 0.5.",
+  "solucao": "a = float(input())\nb = float(input())\nh = (a ** 2 + b ** 2) ** 0.5\nprint(f\"{h:.2f}\")",
+  "partes": [
+   "a = float(input())\nb = float(input())\nh = ",
+   "(a ** 2 + b ** 2) ** 0.5",
+   "\nprint(f\"{h:.2f}\")"
+  ]
+ },
+ {
+  "id": "ini69",
+  "nivel": "Iniciante",
+  "tema": "Entrada e contas",
+  "titulo": "Trocar valores",
+  "enunciado": "Leia dois valores a e b e mostre-os trocados (b depois a), uma linha cada, trocando as variáveis.",
+  "entrada": "1\n2",
+  "saida": "2\n1",
+  "testes": 2,
+  "dica": "Em Python: a, b = b, a.",
+  "solucao": "a = input()\nb = input()\na, b = b, a\nprint(a)\nprint(b)",
+  "partes": [
+   "a = input()\nb = input()\na, b = ",
+   "b, a",
+   "\nprint(a)\nprint(",
+   "b",
+   ")"
+  ]
+ },
+ {
+  "id": "ini70",
+  "nivel": "Iniciante",
+  "tema": "Entrada e contas",
+  "titulo": "Salário com aumento",
+  "enunciado": "Leia o salário. Até R$ 2.000 o aumento é de 10%; acima, de 5%. Mostre o novo salário com 2 casas.",
+  "entrada": "1500",
+  "saida": "1650.00",
+  "testes": 3,
+  "dica": "Escolha o percentual com if e aplique.",
+  "solucao": "s = float(input())\npct = 0.10 if s <= 2000 else 0.05\nprint(f\"{s * (1 + pct):.2f}\")",
+  "partes": [
+   "s = float(input())\npct = 0.10 if s ",
+   "<= 2000",
+   " else 0.05\nprint(f\"{",
+   "s * (1 + pct)",
+   ":.2f}\")"
+  ]
+ },
+ {
+  "id": "ini71",
+  "nivel": "Iniciante",
+  "tema": "Decisões",
+  "titulo": "Número entre limites",
+  "enunciado": "Leia um número e diga `dentro` se estiver entre 10 e 20 (inclusive), senão `fora`.",
+  "entrada": "15",
+  "saida": "dentro",
+  "testes": 3,
+  "dica": "Python permite 10 <= n <= 20.",
+  "solucao": "n = float(input())\nprint(\"dentro\" if 10 <= n <= 20 else \"fora\")",
+  "partes": [
+   "n = float(input())\nprint(\"dentro\" if ",
+   "10 <= n <= 20",
+   " else \"fora\")"
+  ]
+ },
+ {
+  "id": "ini72",
+  "nivel": "Iniciante",
+  "tema": "Decisões",
+  "titulo": "Dia da semana",
+  "enunciado": "Leia um número de 1 a 7 e mostre o dia (1 = domingo). Fora disso, `invalido`.",
+  "entrada": "1",
+  "saida": "domingo",
+  "testes": 3,
+  "dica": "Uma lista com os nomes e um teste de faixa.",
+  "solucao": "dias = [\"domingo\", \"segunda\", \"terca\", \"quarta\", \"quinta\", \"sexta\", \"sabado\"]\nn = int(input())\nprint(dias[n - 1] if 1 <= n <= 7 else \"invalido\")",
+  "partes": [
+   "dias = [\"domingo\", \"segunda\", \"terca\", \"quarta\", \"quinta\", \"sexta\", \"sabado\"]\nn = int(input())\nprint(dias[",
+   "n - 1",
+   "] if ",
+   "1 <= n <= 7",
+   " else \"invalido\")"
+  ]
+ },
+ {
+  "id": "ini73",
+  "nivel": "Iniciante",
+  "tema": "Decisões",
+  "titulo": "Login simples",
+  "enunciado": "O usuário certo é `admin` e a senha `1234`. Leia os dois e mostre `bem-vindo`, `senha incorreta` ou `usuario inexistente`.",
+  "entrada": "admin\n1234",
+  "saida": "bem-vindo",
+  "testes": 3,
+  "dica": "Primeiro teste o usuário; depois a senha.",
+  "solucao": "u = input()\ns = input()\nif u != \"admin\":\n    print(\"usuario inexistente\")\nelif s == \"1234\":\n    print(\"bem-vindo\")\nelse:\n    print(\"senha incorreta\")",
+  "partes": [
+   "u = input()\ns = input()\nif u != \"admin\":\n    print(",
+   "\"usuario inexistente\"",
+   ")\nelif s == ",
+   "\"1234\"",
+   ":\n    print(\"bem-vindo\")\nelse:\n    print(\"senha incorreta\")"
+  ]
+ },
+ {
+  "id": "ini74",
+  "nivel": "Iniciante",
+  "tema": "Decisões",
+  "titulo": "Conceito da nota",
+  "enunciado": "Leia uma nota de 0 a 100 e mostre o conceito: A (90+), B (80+), C (70+), D (60+) ou F.",
+  "entrada": "95",
+  "saida": "A",
+  "testes": 4,
+  "dica": "Teste do maior para o menor.",
+  "solucao": "n = int(input())\nif n >= 90:\n    c = \"A\"\nelif n >= 80:\n    c = \"B\"\nelif n >= 70:\n    c = \"C\"\nelif n >= 60:\n    c = \"D\"\nelse:\n    c = \"F\"\nprint(c)",
+  "partes": [
+   "n = int(input())\nif n >= 90:\n    c = \"A\"\nelif n >= ",
+   "80",
+   ":\n    c = \"B\"\nelif n >= 70:\n    c = \"C\"\nelif ",
+   "n >= 60",
+   ":\n    c = \"D\"\nelse:\n    c = \"F\"\nprint(c)"
+  ]
+ },
+ {
+  "id": "ini75",
+  "nivel": "Iniciante",
+  "tema": "Decisões",
+  "titulo": "Quadrante do ponto",
+  "enunciado": "Leia x e y e mostre o quadrante (`1`, `2`, `3`, `4`) ou `eixo` se algum for zero.",
+  "entrada": "1\n1",
+  "saida": "1",
+  "testes": 5,
+  "dica": "Trate o eixo primeiro.",
+  "solucao": "x = int(input())\ny = int(input())\nif x == 0 or y == 0:\n    print(\"eixo\")\nelif x > 0 and y > 0:\n    print(1)\nelif x < 0 and y > 0:\n    print(2)\nelif x < 0:\n    print(3)\nelse:\n    print(4)",
+  "partes": [
+   "x = int(input())\ny = int(input())\nif x == 0 ",
+   "or",
+   " y == 0:\n    print(\"eixo\")\nelif x > 0 and y > 0:\n    print(1)\nelif x < 0 and ",
+   "y > 0",
+   ":\n    print(2)\nelif x < 0:\n    print(3)\nelse:\n    print(4)"
+  ]
+ },
+ {
+  "id": "ini76",
+  "nivel": "Iniciante",
+  "tema": "Decisões",
+  "titulo": "Tarifa de energia",
+  "enunciado": "Leia o consumo em kWh: até 100 custa R$ 0,50 por kWh; de 101 a 200, R$ 0,70 por kWh no excedente; acima de 200, R$ 0,90 no excedente. Mostre o total com 2 casas.",
+  "entrada": "80",
+  "saida": "40.00",
+  "testes": 3,
+  "dica": "Faixas progressivas: some cada parte separadamente.",
+  "solucao": "k = float(input())\nif k <= 100:\n    t = k * 0.5\nelif k <= 200:\n    t = 50 + (k - 100) * 0.7\nelse:\n    t = 50 + 70 + (k - 200) * 0.9\nprint(f\"{t:.2f}\")",
+  "partes": [
+   "k = float(input())\nif k <= 100:\n    t = k * 0.5\nelif k <= 200:\n    t = 50 + (k - 100) * ",
+   "0.7",
+   "\nelse:\n    t = 50 + 70 + ",
+   "(k - 200) * 0.9",
+   "\nprint(f\"{t:.2f}\")"
+  ]
+ },
+ {
+  "id": "ini77",
+  "nivel": "Iniciante",
+  "tema": "Decisões",
+  "titulo": "Maior de quatro",
+  "enunciado": "Leia quatro números e mostre o maior, sem max.",
+  "entrada": "3\n8\n1\n5",
+  "saida": "8",
+  "testes": 2,
+  "dica": "Mesma ideia do maior de três: vá comparando com o maior até agora.",
+  "solucao": "maior = int(input())\nfor _ in range(3):\n    x = int(input())\n    if x > maior:\n        maior = x\nprint(maior)",
+  "partes": [
+   "maior = int(input())\nfor _ in range(",
+   "3",
+   "):\n    x = int(input())\n    if x > maior:\n        maior = ",
+   "x",
+   "\nprint(maior)"
+  ]
+ },
+ {
+  "id": "ini78",
+  "nivel": "Iniciante",
+  "tema": "Decisões",
+  "titulo": "Pedra, papel e tesoura",
+  "enunciado": "Leia as jogadas de dois jogadores (`pedra`, `papel`, `tesoura`) e mostre `jogador 1`, `jogador 2` ou `empate`.",
+  "entrada": "pedra\ntesoura",
+  "saida": "jogador 1",
+  "testes": 3,
+  "dica": "Um dicionário de quem vence quem: {\"pedra\": \"tesoura\", ...}.",
+  "solucao": "vence = {\"pedra\": \"tesoura\", \"tesoura\": \"papel\", \"papel\": \"pedra\"}\na = input()\nb = input()\nif a == b:\n    print(\"empate\")\nelif vence[a] == b:\n    print(\"jogador 1\")\nelse:\n    print(\"jogador 2\")",
+  "partes": [
+   "vence = {\"pedra\": \"tesoura\", \"tesoura\": \"papel\", \"papel\": \"pedra\"}\na = input()\nb = input()\nif a == b:\n    print(\"empate\")\nelif vence[a] == ",
+   "b",
+   ":\n    print(\"jogador 1\")\nelse:\n    print(",
+   "\"jogador 2\"",
+   ")"
+  ]
+ },
+ {
+  "id": "ini79",
+  "nivel": "Iniciante",
+  "tema": "Decisões",
+  "titulo": "Equação do 2º grau",
+  "enunciado": "Leia a, b e c e mostre as raízes reais em ordem crescente (2 casas, separadas por espaço), uma só se forem iguais, ou `sem raizes reais`.",
+  "entrada": "1\n-3\n2",
+  "saida": "1.00 2.00",
+  "testes": 3,
+  "dica": "Delta = b² - 4ac; raízes = (-b ± √delta) / 2a.",
+  "solucao": "a, b, c = (float(input()) for _ in range(3))\ndelta = b ** 2 - 4 * a * c\nif delta < 0:\n    print(\"sem raizes reais\")\nelif delta == 0:\n    print(f\"{-b / (2 * a):.2f}\")\nelse:\n    r1 = (-b - delta ** 0.5) / (2 * a)\n    r2 = (-b + delta ** 0.5) / (2 * a)\n    print(f\"{min(r1, r2):.2f} {max(r1, r2):.2f}\")",
+  "partes": [
+   "a, b, c = (float(input()) for _ in range(3))\ndelta = ",
+   "b ** 2 - 4 * a * c",
+   "\nif delta < 0:\n    print(\"sem raizes reais\")\nelif delta == 0:\n    print(f\"{-b / (2 * a):.2f}\")\nelse:\n    r1 = (-b - delta ** 0.5) / (2 * a)\n    r2 = (-b + ",
+   "delta ** 0.5",
+   ") / (2 * a)\n    print(f\"{min(r1, r2):.2f} {max(r1, r2):.2f}\")"
+  ]
+ },
+ {
+  "id": "ini80",
+  "nivel": "Iniciante",
+  "tema": "Laços",
+  "titulo": "Soma dos ímpares",
+  "enunciado": "Leia N e mostre a soma dos ímpares de 1 até N.",
+  "entrada": "10",
+  "saida": "25",
+  "testes": 2,
+  "dica": "range(1, n + 1, 2).",
+  "solucao": "n = int(input())\nprint(sum(range(1, n + 1, 2)))",
+  "partes": [
+   "n = int(input())\nprint(sum(range(1, ",
+   "n + 1",
+   ", ",
+   "2",
+   ")))"
+  ]
+ },
+ {
+  "id": "ini81",
+  "nivel": "Iniciante",
+  "tema": "Laços",
+  "titulo": "Múltiplos de K",
+  "enunciado": "Leia N e K e mostre os múltiplos de K entre 1 e N, separados por espaço.",
+  "entrada": "20\n6",
+  "saida": "6 12 18",
+  "testes": 2,
+  "dica": "Comece em K e ande de K em K.",
+  "solucao": "n = int(input())\nk = int(input())\nprint(\" \".join(str(x) for x in range(k, n + 1, k)))",
+  "partes": [
+   "n = int(input())\nk = int(input())\nprint(\" \".join(str(x) for x in range(",
+   "k",
+   ", n + 1, ",
+   "k",
+   ")))"
+  ]
+ },
+ {
+  "id": "ini82",
+  "nivel": "Iniciante",
+  "tema": "Laços",
+  "titulo": "Quadrados perfeitos",
+  "enunciado": "Leia N e mostre os quadrados perfeitos até N, separados por espaço.",
+  "entrada": "30",
+  "saida": "1 4 9 16 25",
+  "testes": 2,
+  "dica": "Enquanto i * i <= n.",
+  "solucao": "n = int(input())\ni = 1\nr = []\nwhile i * i <= n:\n    r.append(str(i * i))\n    i += 1\nprint(\" \".join(r))",
+  "partes": [
+   "n = int(input())\ni = 1\nr = []\nwhile ",
+   "i * i <= n",
+   ":\n    r.append(str(i * i))\n    i ",
+   "+= 1",
+   "\nprint(\" \".join(r))"
+  ]
+ },
+ {
+  "id": "ini83",
+  "nivel": "Iniciante",
+  "tema": "Laços",
+  "titulo": "Média até -1",
+  "enunciado": "Leia notas até aparecer -1 e mostre a média com 1 casa (ou `sem notas`).",
+  "entrada": "8\n6\n7\n-1",
+  "saida": "7.0",
+  "testes": 2,
+  "dica": "Some e conte dentro de um while; cuidado com a divisão por zero.",
+  "solucao": "soma = cont = 0\nwhile (x := float(input())) != -1:\n    soma += x\n    cont += 1\nprint(f\"{soma / cont:.1f}\" if cont else \"sem notas\")",
+  "partes": [
+   "soma = cont = 0\nwhile (x := float(input())) != ",
+   "-1",
+   ":\n    soma += x\n    cont += 1\nprint(f\"{soma / cont:.1f}\" if ",
+   "cont",
+   " else \"sem notas\")"
+  ]
+ },
+ {
+  "id": "ini84",
+  "nivel": "Iniciante",
+  "tema": "Laços",
+  "titulo": "Número perfeito",
+  "enunciado": "Diga `perfeito` se N for igual à soma dos seus divisores próprios (ex.: 6 = 1 + 2 + 3), senão `nao`.",
+  "entrada": "6",
+  "saida": "perfeito",
+  "testes": 3,
+  "dica": "Some os divisores de 1 até n - 1.",
+  "solucao": "n = int(input())\nsoma = sum(d for d in range(1, n) if n % d == 0)\nprint(\"perfeito\" if soma == n else \"nao\")",
+  "partes": [
+   "n = int(input())\nsoma = sum(d for d in range(1, ",
+   "n",
+   ") if n % d == 0)\nprint(\"perfeito\" if ",
+   "soma == n",
+   " else \"nao\")"
+  ]
+ },
+ {
+  "id": "ini85",
+  "nivel": "Iniciante",
+  "tema": "Laços",
+  "titulo": "Tabuada completa",
+  "enunciado": "Mostre as tabuadas de 1 a N, uma linha por número, com os 10 produtos separados por espaço.",
+  "entrada": "2",
+  "saida": "1 2 3 4 5 6 7 8 9 10\n2 4 6 8 10 12 14 16 18 20",
+  "testes": 1,
+  "dica": "Dois laços aninhados: um para o número e outro para o multiplicador.",
+  "solucao": "n = int(input())\nfor i in range(1, n + 1):\n    print(\" \".join(str(i * j) for j in range(1, 11)))",
+  "partes": [
+   "n = int(input())\nfor i in range(1, n + 1):\n    print(\" \".join(str(",
+   "i * j",
+   ") for j in range(1, ",
+   "11",
+   ")))"
+  ]
+ },
+ {
+  "id": "ini86",
+  "nivel": "Iniciante",
+  "tema": "Laços",
+  "titulo": "Adivinhe o número",
+  "enunciado": "O número secreto é 42. Leia palpites até acertar, mostrando `maior` ou `menor` a cada erro e, no fim, `acertou em N tentativas`.",
+  "entrada": "50\n30\n42",
+  "saida": "menor\nmaior\nacertou em 3 tentativas",
+  "testes": 2,
+  "dica": "while True, um contador e break no acerto.",
+  "solucao": "tentativas = 0\nwhile True:\n    p = int(input())\n    tentativas += 1\n    if p == 42:\n        print(f\"acertou em {tentativas} tentativas\")\n        break\n    print(\"maior\" if p < 42 else \"menor\")",
+  "partes": [
+   "tentativas = 0\nwhile True:\n    p = int(input())\n    tentativas += 1\n    if p == 42:\n        print(f\"acertou em {tentativas} tentativas\")\n        ",
+   "break",
+   "\n    print(\"maior\" if ",
+   "p < 42",
+   " else \"menor\")"
+  ]
+ },
+ {
+  "id": "ini87",
+  "nivel": "Iniciante",
+  "tema": "Laços",
+  "titulo": "Retângulo vazado",
+  "enunciado": "Leia L e C e desenhe um retângulo de `#` só com a borda.",
+  "entrada": "3\n4",
+  "saida": "####\n#  #\n####",
+  "testes": 2,
+  "dica": "Primeira e última linhas cheias; no meio, # + espaços + #.",
+  "solucao": "l = int(input())\nc = int(input())\nfor i in range(l):\n    if i == 0 or i == l - 1:\n        print(\"#\" * c)\n    else:\n        print(\"#\" + \" \" * (c - 2) + \"#\")",
+  "partes": [
+   "l = int(input())\nc = int(input())\nfor i in range(l):\n    if i == 0 or i == ",
+   "l - 1",
+   ":\n        print(\"#\" * c)\n    else:\n        print(\"#\" + \" \" * ",
+   "(c - 2)",
+   " + \"#\")"
+  ]
+ },
+ {
+  "id": "ini88",
+  "nivel": "Iniciante",
+  "tema": "Laços",
+  "titulo": "Progressão aritmética",
+  "enunciado": "Leia o primeiro termo, a razão e N; mostre os N termos e a soma (última linha).",
+  "entrada": "2\n3\n5",
+  "saida": "2 5 8 11 14\n40",
+  "testes": 1,
+  "dica": "Termo i = a1 + i × r.",
+  "solucao": "a1 = int(input())\nr = int(input())\nn = int(input())\ntermos = [a1 + i * r for i in range(n)]\nprint(\" \".join(map(str, termos)))\nprint(sum(termos))",
+  "partes": [
+   "a1 = int(input())\nr = int(input())\nn = int(input())\ntermos = [a1 + i * ",
+   "r",
+   " for i in range(n)]\nprint(\" \".join(map(str, termos)))\nprint(",
+   "sum(termos)",
+   ")"
+  ]
+ },
+ {
+  "id": "ini89",
+  "nivel": "Iniciante",
+  "tema": "Textos",
+  "titulo": "Começa e termina",
+  "enunciado": "Leia uma palavra e diga `sim` se começa e termina com a mesma letra (sem diferenciar maiúsculas).",
+  "entrada": "Arara",
+  "saida": "sim",
+  "testes": 2,
+  "dica": "p[0] e p[-1] depois de lower().",
+  "solucao": "p = input().lower()\nprint(\"sim\" if p[0] == p[-1] else \"nao\")",
+  "partes": [
+   "p = input().lower()\nprint(\"sim\" if p[",
+   "0",
+   "] == p[",
+   "-1",
+   "] else \"nao\")"
+  ]
+ },
+ {
+  "id": "ini90",
+  "nivel": "Iniciante",
+  "tema": "Textos",
+  "titulo": "Contar espaços",
+  "enunciado": "Leia uma frase e mostre quantos espaços ela tem.",
+  "entrada": "eu gosto de python",
+  "saida": "3",
+  "testes": 2,
+  "dica": "count(\" \").",
+  "solucao": "print(input().count(\" \"))",
+  "partes": [
+   "print(input().",
+   "count(\" \")",
+   ")"
+  ]
+ },
+ {
+  "id": "ini91",
+  "nivel": "Iniciante",
+  "tema": "Textos",
+  "titulo": "Placa de carro",
+  "enunciado": "Diga `valida` se a placa estiver no padrão Mercosul `AAA0A00` (3 letras, 1 dígito, 1 letra, 2 dígitos), senão `invalida`.",
+  "entrada": "BRA2E19",
+  "saida": "valida",
+  "testes": 3,
+  "dica": "Confira o tamanho e cada posição com isalpha / isdigit.",
+  "solucao": "p = input().upper()\nok = len(p) == 7 and p[:3].isalpha() and p[3].isdigit() and p[4].isalpha() and p[5:].isdigit()\nprint(\"valida\" if ok else \"invalida\")",
+  "partes": [
+   "p = input().upper()\nok = len(p) == 7 and p[:3].isalpha() and p[3].",
+   "isdigit()",
+   " and p[4].isalpha() and p[5:].",
+   "isdigit()",
+   "\nprint(\"valida\" if ok else \"invalida\")"
+  ]
+ },
+ {
+  "id": "ini92",
+  "nivel": "Iniciante",
+  "tema": "Textos",
+  "titulo": "Repetir palavra",
+  "enunciado": "Leia uma palavra e N e mostre a palavra repetida N vezes, separada por hífen.",
+  "entrada": "oi\n3",
+  "saida": "oi-oi-oi",
+  "testes": 2,
+  "dica": "\"-\".join([p] * n).",
+  "solucao": "p = input()\nn = int(input())\nprint(\"-\".join([p] * n))",
+  "partes": [
+   "p = input()\nn = int(input())\nprint(",
+   "\"-\".join([p] * n)",
+   ")"
+  ]
+ },
+ {
+  "id": "ini93",
+  "nivel": "Iniciante",
+  "tema": "Textos",
+  "titulo": "Alternar maiúsculas",
+  "enunciado": "Leia uma palavra e alterne maiúscula e minúscula letra a letra, começando por maiúscula.",
+  "entrada": "python",
+  "saida": "PyThOn",
+  "testes": 2,
+  "dica": "Posição par: upper; ímpar: lower.",
+  "solucao": "p = input()\nprint(\"\".join(c.upper() if i % 2 == 0 else c.lower() for i, c in enumerate(p)))",
+  "partes": [
+   "p = input()\nprint(\"\".join(c.upper() if i % 2 ",
+   "== 0",
+   " else c.lower() for i, c in ",
+   "enumerate(p)",
+   "))"
+  ]
+ },
+ {
   "id": "int01",
   "nivel": "Intermediário",
   "tema": "Listas",
@@ -2197,6 +2776,731 @@ window.EXERCICIOS = [
   ]
  },
  {
+  "id": "int56",
+  "nivel": "Intermediário",
+  "tema": "Listas",
+  "titulo": "Contar maiores que K",
+  "enunciado": "Leia uma lista e K; mostre quantos elementos são maiores que K.",
+  "entrada": "1 5 8 3 10\n4",
+  "saida": "3",
+  "testes": 2,
+  "dica": "sum(1 for x in v if x > k).",
+  "solucao": "v = list(map(int, input().split()))\nk = int(input())\nprint(sum(1 for x in v if x > k))",
+  "partes": [
+   "v = list(map(int, input().split()))\nk = int(input())\nprint(sum(1 for x in v if ",
+   "x > k",
+   "))"
+  ]
+ },
+ {
+  "id": "int57",
+  "nivel": "Intermediário",
+  "tema": "Listas",
+  "titulo": "Produto dos elementos",
+  "enunciado": "Leia uma lista de inteiros e mostre o produto de todos.",
+  "entrada": "2 3 4",
+  "saida": "24",
+  "testes": 2,
+  "dica": "Comece em 1 e multiplique.",
+  "solucao": "p = 1\nfor x in map(int, input().split()):\n    p *= x\nprint(p)",
+  "partes": [
+   "p = ",
+   "1",
+   "\nfor x in map(int, input().split()):\n    p ",
+   "*=",
+   " x\nprint(p)"
+  ]
+ },
+ {
+  "id": "int58",
+  "nivel": "Intermediário",
+  "tema": "Listas",
+  "titulo": "Lista sem o maior e o menor",
+  "enunciado": "Leia notas e mostre a média sem a maior e a menor (como em ginástica), com 2 casas.",
+  "entrada": "9 7 8 10 6",
+  "saida": "8.00",
+  "testes": 2,
+  "dica": "Ordene e corte as pontas: sorted(v)[1:-1].",
+  "solucao": "v = sorted(map(float, input().split()))\nmeio = v[1:-1]\nprint(f\"{sum(meio) / len(meio):.2f}\")",
+  "partes": [
+   "v = sorted(map(float, input().split()))\nmeio = v",
+   "[1:-1]",
+   "\nprint(f\"{sum(meio) / ",
+   "len(meio)",
+   ":.2f}\")"
+  ]
+ },
+ {
+  "id": "int59",
+  "nivel": "Intermediário",
+  "tema": "Listas",
+  "titulo": "Diferença entre vizinhos",
+  "enunciado": "Leia uma lista e mostre a diferença entre cada elemento e o anterior.",
+  "entrada": "1 4 9 16",
+  "saida": "3 5 7",
+  "testes": 2,
+  "dica": "zip(v, v[1:]) dá os pares de vizinhos.",
+  "solucao": "v = list(map(int, input().split()))\nprint(\" \".join(str(b - a) for a, b in zip(v, v[1:])))",
+  "partes": [
+   "v = list(map(int, input().split()))\nprint(\" \".join(str(",
+   "b - a",
+   ") for a, b in zip(v, ",
+   "v[1:]",
+   ")))"
+  ]
+ },
+ {
+  "id": "int60",
+  "nivel": "Intermediário",
+  "tema": "Listas",
+  "titulo": "Está ordenada?",
+  "enunciado": "Diga `sim` se a lista estiver em ordem crescente (aceita iguais), senão `nao`.",
+  "entrada": "1 2 2 5",
+  "saida": "sim",
+  "testes": 3,
+  "dica": "all(a <= b for a, b in zip(v, v[1:])).",
+  "solucao": "v = list(map(int, input().split()))\nprint(\"sim\" if all(a <= b for a, b in zip(v, v[1:])) else \"nao\")",
+  "partes": [
+   "v = list(map(int, input().split()))\nprint(\"sim\" if ",
+   "all(a <= b for a, b in zip(v, v[1:]))",
+   " else \"nao\")"
+  ]
+ },
+ {
+  "id": "int61",
+  "nivel": "Intermediário",
+  "tema": "Listas",
+  "titulo": "Remover um valor",
+  "enunciado": "Leia uma lista e um valor; mostre a lista sem nenhuma ocorrência dele.",
+  "entrada": "1 2 3 2 4\n2",
+  "saida": "1 3 4",
+  "testes": 2,
+  "dica": "Compreensão com if x != valor.",
+  "solucao": "v = input().split()\nalvo = input()\nprint(\" \".join(x for x in v if x != alvo))",
+  "partes": [
+   "v = input().split()\nalvo = input()\nprint(\" \".join(x for x in v if ",
+   "x != alvo",
+   "))"
+  ]
+ },
+ {
+  "id": "int62",
+  "nivel": "Intermediário",
+  "tema": "Listas",
+  "titulo": "Dividir em blocos",
+  "enunciado": "Leia uma lista e K; mostre a lista em blocos de K elementos, um bloco por linha.",
+  "entrada": "1 2 3 4 5 6 7\n3",
+  "saida": "1 2 3\n4 5 6\n7",
+  "testes": 1,
+  "dica": "range(0, len(v), k) e fatias v[i:i + k].",
+  "solucao": "v = input().split()\nk = int(input())\nfor i in range(0, len(v), k):\n    print(\" \".join(v[i:i + k]))",
+  "partes": [
+   "v = input().split()\nk = int(input())\nfor i in range(0, len(v), ",
+   "k",
+   "):\n    print(\" \".join(v[i:",
+   "i + k",
+   "]))"
+  ]
+ },
+ {
+  "id": "int63",
+  "nivel": "Intermediário",
+  "tema": "Listas",
+  "titulo": "Intercalar listas",
+  "enunciado": "Leia duas listas do mesmo tamanho e intercale-as (a1 b1 a2 b2 ...).",
+  "entrada": "1 3 5\n2 4 6",
+  "saida": "1 2 3 4 5 6",
+  "testes": 1,
+  "dica": "for x, y in zip(a, b): adicione os dois.",
+  "solucao": "a = input().split()\nb = input().split()\nr = []\nfor x, y in zip(a, b):\n    r += [x, y]\nprint(\" \".join(r))",
+  "partes": [
+   "a = input().split()\nb = input().split()\nr = []\nfor x, y in ",
+   "zip(a, b)",
+   ":\n    r += ",
+   "[x, y]",
+   "\nprint(\" \".join(r))"
+  ]
+ },
+ {
+  "id": "int64",
+  "nivel": "Intermediário",
+  "tema": "Listas",
+  "titulo": "Moda",
+  "enunciado": "Leia uma lista e mostre o valor mais frequente (no empate, o menor).",
+  "entrada": "3 1 3 2 1 3",
+  "saida": "3",
+  "testes": 2,
+  "dica": "Conte com um dicionário e escolha por (-contagem, valor).",
+  "solucao": "cont = {}\nfor x in map(int, input().split()):\n    cont[x] = cont.get(x, 0) + 1\nprint(min(cont, key=lambda x: (-cont[x], x)))",
+  "partes": [
+   "cont = {}\nfor x in map(int, input().split()):\n    cont[x] = cont.get(x, 0) + 1\nprint(min(cont, key=lambda x: (",
+   "-cont[x]",
+   ", ",
+   "x",
+   ")))"
+  ]
+ },
+ {
+  "id": "int65",
+  "nivel": "Intermediário",
+  "tema": "Listas",
+  "titulo": "Mediana",
+  "enunciado": "Leia uma lista de números e mostre a mediana com 1 casa.",
+  "entrada": "3 1 2",
+  "saida": "2.0",
+  "testes": 2,
+  "dica": "Ordene; com tamanho par, média dos dois do meio.",
+  "solucao": "v = sorted(map(float, input().split()))\nn = len(v)\nm = v[n // 2] if n % 2 == 1 else (v[n // 2 - 1] + v[n // 2]) / 2\nprint(f\"{m:.1f}\")",
+  "partes": [
+   "v = sorted(map(float, input().split()))\nn = len(v)\nm = v[n // 2] if n % 2 == ",
+   "1",
+   " else (v[n // 2 - 1] + ",
+   "v[n // 2]",
+   ") / 2\nprint(f\"{m:.1f}\")"
+  ]
+ },
+ {
+  "id": "int66",
+  "nivel": "Intermediário",
+  "tema": "Funções",
+  "titulo": "Função fatorial",
+  "enunciado": "Escreva `fatorial(n)` e mostre os fatoriais de 0 a N, um por linha.",
+  "entrada": "4",
+  "saida": "1\n1\n2\n6\n24",
+  "testes": 1,
+  "dica": "A função usa um laço; o programa chama para cada i.",
+  "solucao": "def fatorial(n):\n    r = 1\n    for i in range(2, n + 1):\n        r *= i\n    return r\n\nfor i in range(int(input()) + 1):\n    print(fatorial(i))",
+  "partes": [
+   "def fatorial(n):\n    r = 1\n    for i in range(2, n + 1):\n        r *= i\n    return ",
+   "r",
+   "\n\nfor i in range(int(input()) + 1):\n    print(",
+   "fatorial(i)",
+   ")"
+  ]
+ },
+ {
+  "id": "int67",
+  "nivel": "Intermediário",
+  "tema": "Funções",
+  "titulo": "Função contar vogais",
+  "enunciado": "Escreva `conta_vogais(s)` e mostre, para cada palavra da frase, `palavra: n`.",
+  "entrada": "ola mundo bonito",
+  "saida": "ola: 2\nmundo: 2\nbonito: 3",
+  "testes": 1,
+  "dica": "sum(1 for c in s.lower() if c in \"aeiou\").",
+  "solucao": "def conta_vogais(s):\n    return sum(1 for c in s.lower() if c in \"aeiou\")\n\nfor p in input().split():\n    print(f\"{p}: {conta_vogais(p)}\")",
+  "partes": [
+   "def conta_vogais(s):\n    return sum(1 for c in s.lower() if c ",
+   "in \"aeiou\"",
+   ")\n\nfor p in input().split():\n    print(f\"{p}: {",
+   "conta_vogais(p)",
+   "}\")"
+  ]
+ },
+ {
+  "id": "int68",
+  "nivel": "Intermediário",
+  "tema": "Funções",
+  "titulo": "Função é_palíndromo",
+  "enunciado": "Escreva `eh_palindromo(s)` e mostre quantas palavras palíndromas há na frase.",
+  "entrada": "ana viu o radar e a arara",
+  "saida": "6",
+  "testes": 2,
+  "dica": "return s == s[::-1].",
+  "solucao": "def eh_palindromo(s):\n    return s == s[::-1]\n\nprint(sum(1 for p in input().split() if eh_palindromo(p)))",
+  "partes": [
+   "def eh_palindromo(s):\n    return ",
+   "s == s[::-1]",
+   "\n\nprint(sum(1 for p in input().split() if ",
+   "eh_palindromo(p)",
+   "))"
+  ]
+ },
+ {
+  "id": "int69",
+  "nivel": "Intermediário",
+  "tema": "Funções",
+  "titulo": "Função com *args",
+  "enunciado": "Escreva `media(*valores)` que aceita qualquer quantidade de números. Leia uma linha de números e mostre a média com 2 casas.",
+  "entrada": "1 2 3 4",
+  "saida": "2.50",
+  "testes": 2,
+  "dica": "Chame com media(*lista) para espalhar a lista.",
+  "solucao": "def media(*valores):\n    return sum(valores) / len(valores)\n\nnums = list(map(float, input().split()))\nprint(f\"{media(*nums):.2f}\")",
+  "partes": [
+   "def media(",
+   "*valores",
+   "):\n    return sum(valores) / len(valores)\n\nnums = list(map(float, input().split()))\nprint(f\"{media(",
+   "*nums",
+   "):.2f}\")"
+  ]
+ },
+ {
+  "id": "int70",
+  "nivel": "Intermediário",
+  "tema": "Funções",
+  "titulo": "Função que recebe função",
+  "enunciado": "Escreva `aplicar(f, lista)` que devolve uma lista com f aplicada a cada item. Use-a para mostrar o quadrado de cada número lido.",
+  "entrada": "1 2 3",
+  "saida": "1 4 9",
+  "testes": 1,
+  "dica": "Passe uma lambda: aplicar(lambda x: x * x, nums).",
+  "solucao": "def aplicar(f, lista):\n    return [f(x) for x in lista]\n\nnums = list(map(int, input().split()))\nprint(\" \".join(map(str, aplicar(lambda x: x * x, nums))))",
+  "partes": [
+   "def aplicar(f, lista):\n    return [",
+   "f(x)",
+   " for x in lista]\n\nnums = list(map(int, input().split()))\nprint(\" \".join(map(str, aplicar(",
+   "lambda x: x * x",
+   ", nums))))"
+  ]
+ },
+ {
+  "id": "int71",
+  "nivel": "Intermediário",
+  "tema": "Funções",
+  "titulo": "Validar data",
+  "enunciado": "Escreva `data_valida(d, m, a)` (considere bissextos) e diga `valida` ou `invalida` para a data lida `dd/mm/aaaa`.",
+  "entrada": "29/02/2024",
+  "saida": "valida",
+  "testes": 4,
+  "dica": "Uma lista com os dias de cada mês; fevereiro ganha 29 no bissexto.",
+  "solucao": "def bissexto(a):\n    return a % 4 == 0 and a % 100 != 0 or a % 400 == 0\n\ndef data_valida(d, m, a):\n    dias = [31, 29 if bissexto(a) else 28, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31]\n    return 1 <= m <= 12 and 1 <= d <= dias[m - 1]\n\nd, m, a = map(int, input().split(\"/\"))\nprint(\"valida\" if data_valida(d, m, a) else \"invalida\")",
+  "partes": [
+   "def bissexto(a):\n    return a % 4 == 0 and a % 100 != 0 or a % 400 == 0\n\ndef data_valida(d, m, a):\n    dias = [31, 29 if ",
+   "bissexto(a)",
+   " else 28, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31]\n    return 1 <= m <= 12 and 1 <= d <= ",
+   "dias[m - 1]",
+   "\n\nd, m, a = map(int, input().split(\"/\"))\nprint(\"valida\" if data_valida(d, m, a) else \"invalida\")"
+  ]
+ },
+ {
+  "id": "int72",
+  "nivel": "Intermediário",
+  "tema": "Funções",
+  "titulo": "Função recursiva de soma",
+  "enunciado": "Escreva `soma_lista(v)` recursiva (sem sum) e mostre a soma da lista lida.",
+  "entrada": "1 2 3 4",
+  "saida": "10",
+  "testes": 2,
+  "dica": "Base: lista vazia soma 0; passo: v[0] + soma_lista(v[1:]).",
+  "solucao": "def soma_lista(v):\n    if not v:\n        return 0\n    return v[0] + soma_lista(v[1:])\n\nprint(soma_lista(list(map(int, input().split()))))",
+  "partes": [
+   "def soma_lista(v):\n    if not v:\n        return ",
+   "0",
+   "\n    return v[0] + ",
+   "soma_lista(v[1:])",
+   "\n\nprint(soma_lista(list(map(int, input().split()))))"
+  ]
+ },
+ {
+  "id": "int73",
+  "nivel": "Intermediário",
+  "tema": "Funções",
+  "titulo": "Decimal para qualquer base",
+  "enunciado": "Escreva `converter(n, base)` (base de 2 a 16, dígitos 0-9A-F) e mostre o resultado.",
+  "entrada": "255\n16",
+  "saida": "FF",
+  "testes": 3,
+  "dica": "Mesma ideia do binário, usando \"0123456789ABCDEF\"[n % base].",
+  "solucao": "def converter(n, base):\n    digitos = \"0123456789ABCDEF\"\n    if n == 0:\n        return \"0\"\n    r = \"\"\n    while n > 0:\n        r = digitos[n % base] + r\n        n //= base\n    return r\n\nprint(converter(int(input()), int(input())))",
+  "partes": [
+   "def converter(n, base):\n    digitos = \"0123456789ABCDEF\"\n    if n == 0:\n        return \"0\"\n    r = \"\"\n    while n > 0:\n        r = digitos[",
+   "n % base",
+   "] + r\n        n ",
+   "//= base",
+   "\n    return r\n\nprint(converter(int(input()), int(input())))"
+  ]
+ },
+ {
+  "id": "int74",
+  "nivel": "Intermediário",
+  "tema": "Dicionários e conjuntos",
+  "titulo": "Letras em comum",
+  "enunciado": "Leia duas palavras e mostre as letras que aparecem nas duas, em ordem alfabética, sem repetição.",
+  "entrada": "banana\ncabana",
+  "saida": "abn",
+  "testes": 2,
+  "dica": "set(a) & set(b).",
+  "solucao": "a = input()\nb = input()\nprint(\"\".join(sorted(set(a) & set(b))))",
+  "partes": [
+   "a = input()\nb = input()\nprint(\"\".join(sorted(",
+   "set(a) & set(b)",
+   ")))"
+  ]
+ },
+ {
+  "id": "int75",
+  "nivel": "Intermediário",
+  "tema": "Dicionários e conjuntos",
+  "titulo": "Todas as letras",
+  "enunciado": "Diga `sim` se a frase usar todas as letras de a a z (pangrama), senão `nao`.",
+  "entrada": "the quick brown fox jumps over the lazy dog",
+  "saida": "sim",
+  "testes": 2,
+  "dica": "O conjunto das letras da frase precisa conter string.ascii_lowercase.",
+  "solucao": "import string\nletras = set(input().lower())\nprint(\"sim\" if set(string.ascii_lowercase) <= letras else \"nao\")",
+  "partes": [
+   "import string\nletras = set(input().lower())\nprint(\"sim\" if set(string.ascii_lowercase) ",
+   "<=",
+   " ",
+   "letras",
+   " else \"nao\")"
+  ]
+ },
+ {
+  "id": "int76",
+  "nivel": "Intermediário",
+  "tema": "Dicionários e conjuntos",
+  "titulo": "Inverter dicionário",
+  "enunciado": "Leia pares `chave valor` até `fim` e mostre o dicionário invertido (valor → chave), ordenado pelo novo índice.",
+  "entrada": "a 1\nb 2\nc 3\nfim",
+  "saida": "1 a\n2 b\n3 c",
+  "testes": 1,
+  "dica": "{v: k for k, v in d.items()}.",
+  "solucao": "d = {}\nwhile (linha := input()) != \"fim\":\n    k, v = linha.split()\n    d[k] = v\ninv = {v: k for k, v in d.items()}\nfor v in sorted(inv):\n    print(v, inv[v])",
+  "partes": [
+   "d = {}\nwhile (linha := input()) != \"fim\":\n    k, v = linha.split()\n    d[k] = v\ninv = {",
+   "v: k",
+   " for k, v in d.items()}\nfor v in ",
+   "sorted(inv)",
+   ":\n    print(v, inv[v])"
+  ]
+ },
+ {
+  "id": "int77",
+  "nivel": "Intermediário",
+  "tema": "Dicionários e conjuntos",
+  "titulo": "Contagem de votos",
+  "enunciado": "Leia votos (nomes) até `fim` e mostre o vencedor e a quantidade de votos; empate: `empate`.",
+  "entrada": "ana\nbia\nana\nfim",
+  "saida": "ana 2",
+  "testes": 2,
+  "dica": "Conte e veja se o maior número aparece só uma vez.",
+  "solucao": "votos = {}\nwhile (v := input()) != \"fim\":\n    votos[v] = votos.get(v, 0) + 1\nmaior = max(votos.values())\nvencedores = [n for n, q in votos.items() if q == maior]\nprint(f\"{vencedores[0]} {maior}\" if len(vencedores) == 1 else \"empate\")",
+  "partes": [
+   "votos = {}\nwhile (v := input()) != \"fim\":\n    votos[v] = votos.get(v, 0) + 1\nmaior = max(votos.values())\nvencedores = [n for n, q in votos.items() if q == ",
+   "maior",
+   "]\nprint(f\"{vencedores[0]} {maior}\" if len(vencedores) == ",
+   "1",
+   " else \"empate\")"
+  ]
+ },
+ {
+  "id": "int78",
+  "nivel": "Intermediário",
+  "tema": "Dicionários e conjuntos",
+  "titulo": "Tradutor simples",
+  "enunciado": "Use o dicionário {\"hello\": \"ola\", \"world\": \"mundo\", \"good\": \"bom\", \"day\": \"dia\"}. Traduza a frase lida; palavra desconhecida fica entre colchetes.",
+  "entrada": "hello world",
+  "saida": "ola mundo",
+  "testes": 2,
+  "dica": "d.get(p, f\"[{p}]\").",
+  "solucao": "d = {\"hello\": \"ola\", \"world\": \"mundo\", \"good\": \"bom\", \"day\": \"dia\"}\nprint(\" \".join(d.get(p, f\"[{p}]\") for p in input().split()))",
+  "partes": [
+   "d = {\"hello\": \"ola\", \"world\": \"mundo\", \"good\": \"bom\", \"day\": \"dia\"}\nprint(\" \".join(d.",
+   "get(p, f\"[{p}]\")",
+   " for p in input().",
+   "split()",
+   "))"
+  ]
+ },
+ {
+  "id": "int79",
+  "nivel": "Intermediário",
+  "tema": "Dicionários e conjuntos",
+  "titulo": "Elementos únicos",
+  "enunciado": "Leia uma lista e mostre os valores que aparecem exatamente uma vez, na ordem original.",
+  "entrada": "4 5 4 6 7 5",
+  "saida": "6 7",
+  "testes": 2,
+  "dica": "Conte primeiro, depois filtre os de contagem 1.",
+  "solucao": "v = input().split()\ncont = {}\nfor x in v:\n    cont[x] = cont.get(x, 0) + 1\nprint(\" \".join(x for x in v if cont[x] == 1))",
+  "partes": [
+   "v = input().split()\ncont = {}\nfor x in v:\n    cont[x] = cont.get(x, 0) + 1\nprint(\" \".join(x for x in v if cont[x] == ",
+   "1",
+   "))"
+  ]
+ },
+ {
+  "id": "int80",
+  "nivel": "Intermediário",
+  "tema": "Dicionários e conjuntos",
+  "titulo": "Duplicata mais próxima",
+  "enunciado": "Leia uma lista e mostre o primeiro valor que se repete (aquele cuja segunda aparição vem antes), ou `nenhum`.",
+  "entrada": "2 5 1 2 3 5 1",
+  "saida": "2",
+  "testes": 2,
+  "dica": "Percorra guardando o que já viu num conjunto.",
+  "solucao": "vistos = set()\nfor x in input().split():\n    if x in vistos:\n        print(x)\n        break\n    vistos.add(x)\nelse:\n    print(\"nenhum\")",
+  "partes": [
+   "vistos = set()\nfor x in input().split():\n    if x ",
+   "in vistos",
+   ":\n        print(x)\n        break\n    vistos.add(x)\n",
+   "else",
+   ":\n    print(\"nenhum\")"
+  ]
+ },
+ {
+  "id": "int81",
+  "nivel": "Intermediário",
+  "tema": "Dicionários e conjuntos",
+  "titulo": "Índice de palavras",
+  "enunciado": "Leia linhas de texto até `fim` e mostre, para cada palavra (ordem alfabética), as linhas em que aparece (`palavra: 1 3`).",
+  "entrada": "o gato\no rato\ngato preto\nfim",
+  "saida": "gato: 1 3\no: 1 2\npreto: 3\nrato: 2",
+  "testes": 1,
+  "dica": "Dicionário palavra → lista de números de linha (sem repetir a mesma linha).",
+  "solucao": "indice = {}\nn = 0\nwhile (linha := input()) != \"fim\":\n    n += 1\n    for p in set(linha.split()):\n        indice.setdefault(p, []).append(n)\nfor p in sorted(indice):\n    print(f\"{p}: {\" \".join(map(str, indice[p]))}\")",
+  "partes": [
+   "indice = {}\nn = 0\nwhile (linha := input()) != \"fim\":\n    n += 1\n    for p in set(linha.split()):\n        indice.setdefault(p, []).append(",
+   "n",
+   ")\nfor p in sorted(indice):\n    print(f\"{p}: {",
+   "\" \".join(map(str, indice[p]))",
+   "}\")"
+  ]
+ },
+ {
+  "id": "int82",
+  "nivel": "Intermediário",
+  "tema": "Textos",
+  "titulo": "Contar frases",
+  "enunciado": "Leia um texto e mostre quantas frases ele tem (terminadas em `.`, `!` ou `?`).",
+  "entrada": "Oi. Tudo bem? Que bom!",
+  "saida": "3",
+  "testes": 2,
+  "dica": "Conte os caracteres que terminam frases.",
+  "solucao": "t = input()\nprint(sum(1 for c in t if c in \".!?\"))",
+  "partes": [
+   "t = input()\nprint(sum(1 for c in t if c ",
+   "in \".!?\"",
+   "))"
+  ]
+ },
+ {
+  "id": "int83",
+  "nivel": "Intermediário",
+  "tema": "Textos",
+  "titulo": "Camel case para snake case",
+  "enunciado": "Leia um nome em camelCase e converta para snake_case.",
+  "entrada": "nomeDoCliente",
+  "saida": "nome_do_cliente",
+  "testes": 2,
+  "dica": "Antes de cada maiúscula, coloque _ e passe a letra para minúscula.",
+  "solucao": "s = input()\nr = \"\"\nfor c in s:\n    r += \"_\" + c.lower() if c.isupper() else c\nprint(r)",
+  "partes": [
+   "s = input()\nr = \"\"\nfor c in s:\n    r += ",
+   "\"_\" + c.lower()",
+   " if c.isupper() else c\nprint(r)"
+  ]
+ },
+ {
+  "id": "int84",
+  "nivel": "Intermediário",
+  "tema": "Textos",
+  "titulo": "Snake case para camel case",
+  "enunciado": "Leia um nome em snake_case e converta para camelCase.",
+  "entrada": "nome_do_cliente",
+  "saida": "nomeDoCliente",
+  "testes": 2,
+  "dica": "Separe por _; a primeira parte fica igual, as outras ganham inicial maiúscula.",
+  "solucao": "partes = input().split(\"_\")\nprint(partes[0] + \"\".join(p.capitalize() for p in partes[1:]))",
+  "partes": [
+   "partes = input().split(\"_\")\nprint(partes[0] + \"\".join(",
+   "p.capitalize()",
+   " for p in ",
+   "partes[1:]",
+   "))"
+  ]
+ },
+ {
+  "id": "int85",
+  "nivel": "Intermediário",
+  "tema": "Textos",
+  "titulo": "Justificar à direita",
+  "enunciado": "Leia N e depois N palavras (uma por linha); mostre-as alinhadas à direita pelo tamanho da maior.",
+  "entrada": "3\nsol\nmarte\nlua",
+  "saida": "  sol\nmarte\n  lua",
+  "testes": 1,
+  "dica": "rjust(largura) completa com espaços à esquerda.",
+  "solucao": "palavras = [input() for _ in range(int(input()))]\nlarg = max(len(p) for p in palavras)\nfor p in palavras:\n    print(p.rjust(larg))",
+  "partes": [
+   "palavras = [input() for _ in range(int(input()))]\nlarg = max(",
+   "len(p) for p in palavras",
+   ")\nfor p in palavras:\n    print(p.",
+   "rjust(larg)",
+   ")"
+  ]
+ },
+ {
+  "id": "int86",
+  "nivel": "Intermediário",
+  "tema": "Textos",
+  "titulo": "Frequência de palavras top 3",
+  "enunciado": "Leia um texto e mostre as 3 palavras mais frequentes (empate: ordem alfabética), `palavra n`.",
+  "entrada": "a b c a b a d d d d",
+  "saida": "d 4\na 3\nb 2",
+  "testes": 1,
+  "dica": "Ordene os itens por (-contagem, palavra).",
+  "solucao": "cont = {}\nfor p in input().split():\n    cont[p] = cont.get(p, 0) + 1\nfor p, n in sorted(cont.items(), key=lambda t: (-t[1], t[0]))[:3]:\n    print(p, n)",
+  "partes": [
+   "cont = {}\nfor p in input().split():\n    cont[p] = cont.get(p, 0) + 1\nfor p, n in sorted(cont.items(), key=lambda t: (",
+   "-t[1]",
+   ", t[0]))",
+   "[:3]",
+   ":\n    print(p, n)"
+  ]
+ },
+ {
+  "id": "int87",
+  "nivel": "Intermediário",
+  "tema": "Textos",
+  "titulo": "Ocultar e-mail",
+  "enunciado": "Leia um e-mail e mostre o usuário só com a primeira e a última letra e `***` no meio (`ana.souza@x.com` vira `a***a@x.com`).",
+  "entrada": "ana.souza@x.com",
+  "saida": "a***a@x.com",
+  "testes": 2,
+  "dica": "Separe em usuário e domínio com split(\"@\").",
+  "solucao": "usuario, dominio = input().split(\"@\")\nprint(usuario[0] + \"***\" + usuario[-1] + \"@\" + dominio)",
+  "partes": [
+   "usuario, dominio = input().",
+   "split(\"@\")",
+   "\nprint(usuario[0] + \"***\" + ",
+   "usuario[-1]",
+   " + \"@\" + dominio)"
+  ]
+ },
+ {
+  "id": "int88",
+  "nivel": "Intermediário",
+  "tema": "Textos",
+  "titulo": "Isograma",
+  "enunciado": "Diga `sim` se a palavra não tiver letras repetidas (ignore maiúsculas), senão `nao`.",
+  "entrada": "python",
+  "saida": "sim",
+  "testes": 3,
+  "dica": "Compare len(set(p)) com len(p).",
+  "solucao": "p = input().lower()\nprint(\"sim\" if len(set(p)) == len(p) else \"nao\")",
+  "partes": [
+   "p = input().lower()\nprint(\"sim\" if ",
+   "len(set(p)) == len(p)",
+   " else \"nao\")"
+  ]
+ },
+ {
+  "id": "int89",
+  "nivel": "Intermediário",
+  "tema": "Textos",
+  "titulo": "Somar números do texto",
+  "enunciado": "Leia um texto e some todos os números inteiros que aparecem nele.",
+  "entrada": "tenho 3 gatos e 12 peixes",
+  "saida": "15",
+  "testes": 3,
+  "dica": "Percorra acumulando dígitos num número atual; ao achar um não dígito, some e zere.",
+  "solucao": "t = input() + \" \"\natual = \"\"\ntotal = 0\nfor c in t:\n    if c.isdigit():\n        atual += c\n    elif atual:\n        total += int(atual)\n        atual = \"\"\nprint(total)",
+  "partes": [
+   "t = input() + \" \"\natual = \"\"\ntotal = 0\nfor c in t:\n    if c.isdigit():\n        atual ",
+   "+= c",
+   "\n    elif atual:\n        total += ",
+   "int(atual)",
+   "\n        atual = \"\"\nprint(total)"
+  ]
+ },
+ {
+  "id": "int90",
+  "nivel": "Intermediário",
+  "tema": "Matrizes",
+  "titulo": "Maior da matriz e posição",
+  "enunciado": "Leia L e C e a matriz; mostre o maior valor e a linha e coluna dele (a primeira ocorrência).",
+  "entrada": "2 3\n1 9 3\n9 5 6",
+  "saida": "9 0 1",
+  "testes": 1,
+  "dica": "Dois laços guardando o maior e os índices.",
+  "solucao": "l, c = map(int, input().split())\nm = [list(map(int, input().split())) for _ in range(l)]\nmelhor = (m[0][0], 0, 0)\nfor i in range(l):\n    for j in range(c):\n        if m[i][j] > melhor[0]:\n            melhor = (m[i][j], i, j)\nprint(*melhor)",
+  "partes": [
+   "l, c = map(int, input().split())\nm = [list(map(int, input().split())) for _ in range(l)]\nmelhor = (m[0][0], 0, 0)\nfor i in range(l):\n    for j in range(c):\n        if m[i][j] > ",
+   "melhor[0]",
+   ":\n            melhor = (m[i][j], ",
+   "i, j",
+   ")\nprint(*melhor)"
+  ]
+ },
+ {
+  "id": "int91",
+  "nivel": "Intermediário",
+  "tema": "Matrizes",
+  "titulo": "Somar duas matrizes",
+  "enunciado": "Leia L e C e duas matrizes L × C; mostre a soma.",
+  "entrada": "2 2\n1 2\n3 4\n5 6\n7 8",
+  "saida": "6 8\n10 12",
+  "testes": 1,
+  "dica": "Some elemento a elemento com zip.",
+  "solucao": "l, c = map(int, input().split())\na = [list(map(int, input().split())) for _ in range(l)]\nb = [list(map(int, input().split())) for _ in range(l)]\nfor la, lb in zip(a, b):\n    print(\" \".join(str(x + y) for x, y in zip(la, lb)))",
+  "partes": [
+   "l, c = map(int, input().split())\na = [list(map(int, input().split())) for _ in range(l)]\nb = [list(map(int, input().split())) for _ in range(l)]\nfor la, lb in zip(a, b):\n    print(\" \".join(str(",
+   "x + y",
+   ") for x, y in ",
+   "zip(la, lb)",
+   "))"
+  ]
+ },
+ {
+  "id": "int92",
+  "nivel": "Intermediário",
+  "tema": "Matrizes",
+  "titulo": "Girar 90 graus",
+  "enunciado": "Leia N e uma matriz N × N e mostre-a girada 90° no sentido horário.",
+  "entrada": "3\n1 2 3\n4 5 6\n7 8 9",
+  "saida": "7 4 1\n8 5 2\n9 6 3",
+  "testes": 1,
+  "dica": "A linha j do resultado é a coluna j lida de baixo para cima.",
+  "solucao": "n = int(input())\nm = [input().split() for _ in range(n)]\nfor j in range(n):\n    print(\" \".join(m[i][j] for i in range(n - 1, -1, -1)))",
+  "partes": [
+   "n = int(input())\nm = [input().split() for _ in range(n)]\nfor j in range(n):\n    print(\" \".join(m[i][j] for i in range(",
+   "n - 1",
+   ", -1, ",
+   "-1",
+   ")))"
+  ]
+ },
+ {
+  "id": "int93",
+  "nivel": "Intermediário",
+  "tema": "Matrizes",
+  "titulo": "Triângulo de Pascal",
+  "enunciado": "Leia N e mostre as N primeiras linhas do triângulo de Pascal.",
+  "entrada": "5",
+  "saida": "1\n1 1\n1 2 1\n1 3 3 1\n1 4 6 4 1",
+  "testes": 1,
+  "dica": "Cada linha nova: 1, a soma dos vizinhos da anterior, 1.",
+  "solucao": "linha = [1]\nfor _ in range(int(input())):\n    print(\" \".join(map(str, linha)))\n    linha = [1] + [linha[i] + linha[i + 1] for i in range(len(linha) - 1)] + [1]",
+  "partes": [
+   "linha = [1]\nfor _ in range(int(input())):\n    print(\" \".join(map(str, linha)))\n    linha = [1] + [linha[i] + ",
+   "linha[i + 1]",
+   " for i in range(len(linha) - 1)] + ",
+   "[1]",
+   ""
+  ]
+ },
+ {
+  "id": "int94",
+  "nivel": "Intermediário",
+  "tema": "Matrizes",
+  "titulo": "Quadrado mágico",
+  "enunciado": "Leia N e uma matriz N × N e diga `sim` se todas as linhas, colunas e as duas diagonais tiverem a mesma soma.",
+  "entrada": "3\n2 7 6\n9 5 1\n4 3 8",
+  "saida": "sim",
+  "testes": 2,
+  "dica": "Junte todas as somas num conjunto: precisa ter tamanho 1.",
+  "solucao": "n = int(input())\nm = [list(map(int, input().split())) for _ in range(n)]\nsomas = {sum(linha) for linha in m}\nsomas |= {sum(m[i][j] for i in range(n)) for j in range(n)}\nsomas |= {sum(m[i][i] for i in range(n)), sum(m[i][n - 1 - i] for i in range(n))}\nprint(\"sim\" if len(somas) == 1 else \"nao\")",
+  "partes": [
+   "n = int(input())\nm = [list(map(int, input().split())) for _ in range(n)]\nsomas = {sum(linha) for linha in m}\nsomas |= {sum(m[i][j] for i in range(n)) for j in range(n)}\nsomas |= {sum(m[i][i] for i in range(n)), sum(m[i][",
+   "n - 1 - i",
+   "] for i in range(n))}\nprint(\"sim\" if len(somas) == ",
+   "1",
+   " else \"nao\")"
+  ]
+ },
+ {
   "id": "ava01",
   "nivel": "Avançado",
   "tema": "Recursão",
@@ -3053,6 +4357,1385 @@ window.EXERCICIOS = [
    ":\n        r[-1][1] = ",
    "max(r[-1][1], b)",
    "\n    else:\n        r.append([a, b])\nfor a, b in r:\n    print(a, b)"
+  ]
+ },
+ {
+  "id": "ava46",
+  "nivel": "Avançado",
+  "tema": "Recursão",
+  "titulo": "Maior elemento recursivo",
+  "enunciado": "Escreva `maior(v)` recursiva (sem max) e mostre o maior da lista.",
+  "entrada": "3 9 2 7",
+  "saida": "9",
+  "testes": 2,
+  "dica": "Base: um elemento. Passo: compare v[0] com maior(v[1:]).",
+  "solucao": "def maior(v):\n    if len(v) == 1:\n        return v[0]\n    resto = maior(v[1:])\n    return v[0] if v[0] > resto else resto\n\nprint(maior(list(map(int, input().split()))))",
+  "partes": [
+   "def maior(v):\n    if len(v) == 1:\n        return ",
+   "v[0]",
+   "\n    resto = ",
+   "maior(v[1:])",
+   "\n    return v[0] if v[0] > resto else resto\n\nprint(maior(list(map(int, input().split()))))"
+  ]
+ },
+ {
+  "id": "ava47",
+  "nivel": "Avançado",
+  "tema": "Recursão",
+  "titulo": "Inverter texto recursivo",
+  "enunciado": "Escreva `inverter(s)` recursiva e mostre o texto invertido.",
+  "entrada": "python",
+  "saida": "nohtyp",
+  "testes": 2,
+  "dica": "inverter(s[1:]) + s[0].",
+  "solucao": "def inverter(s):\n    if len(s) <= 1:\n        return s\n    return inverter(s[1:]) + s[0]\n\nprint(inverter(input()))",
+  "partes": [
+   "def inverter(s):\n    if len(s) <= 1:\n        return s\n    return ",
+   "inverter(s[1:])",
+   " + ",
+   "s[0]",
+   "\n\nprint(inverter(input()))"
+  ]
+ },
+ {
+  "id": "ava48",
+  "nivel": "Avançado",
+  "tema": "Recursão",
+  "titulo": "Busca binária recursiva",
+  "enunciado": "Faça a busca binária de forma recursiva e mostre a posição ou -1.",
+  "entrada": "2 4 6 8 10 12\n10",
+  "saida": "4",
+  "testes": 2,
+  "dica": "Passe lo e hi como parâmetros; o caso base é lo > hi.",
+  "solucao": "def busca(v, x, lo, hi):\n    if lo > hi:\n        return -1\n    m = (lo + hi) // 2\n    if v[m] == x:\n        return m\n    if v[m] < x:\n        return busca(v, x, m + 1, hi)\n    return busca(v, x, lo, m - 1)\n\nv = list(map(int, input().split()))\nprint(busca(v, int(input()), 0, len(v) - 1))",
+  "partes": [
+   "def busca(v, x, lo, hi):\n    if lo > hi:\n        return ",
+   "-1",
+   "\n    m = (lo + hi) // 2\n    if v[m] == x:\n        return m\n    if v[m] < x:\n        return busca(v, x, ",
+   "m + 1",
+   ", hi)\n    return busca(v, x, lo, ",
+   "m - 1",
+   ")\n\nv = list(map(int, input().split()))\nprint(busca(v, int(input()), 0, len(v) - 1))"
+  ]
+ },
+ {
+  "id": "ava49",
+  "nivel": "Avançado",
+  "tema": "Recursão",
+  "titulo": "Todos os subconjuntos",
+  "enunciado": "Leia letras distintas (ex.: `abc`) e mostre todos os subconjuntos em ordem alfabética, um por linha (o vazio aparece como `-`).",
+  "entrada": "ab",
+  "saida": "-\na\nab\nb",
+  "testes": 2,
+  "dica": "Cada letra entra ou não entra: subconj(resto) com e sem a primeira.",
+  "solucao": "def subconj(s):\n    if not s:\n        return [\"\"]\n    resto = subconj(s[1:])\n    return resto + [s[0] + r for r in resto]\n\nfor x in sorted(subconj(input())):\n    print(x or \"-\")",
+  "partes": [
+   "def subconj(s):\n    if not s:\n        return [\"\"]\n    resto = ",
+   "subconj(s[1:])",
+   "\n    return resto + [",
+   "s[0] + r",
+   " for r in resto]\n\nfor x in sorted(subconj(input())):\n    print(x or \"-\")"
+  ]
+ },
+ {
+  "id": "ava50",
+  "nivel": "Avançado",
+  "tema": "Recursão",
+  "titulo": "N-rainhas (contagem)",
+  "enunciado": "Leia N e mostre de quantas formas dá para colocar N rainhas num tabuleiro N × N sem ataques.",
+  "entrada": "4",
+  "saida": "2",
+  "testes": 3,
+  "dica": "Coloque uma rainha por linha; guarde colunas e diagonais ocupadas em conjuntos.",
+  "solucao": "def resolver(lin, n, cols, d1, d2):\n    if lin == n:\n        return 1\n    total = 0\n    for c in range(n):\n        if c in cols or (lin - c) in d1 or (lin + c) in d2:\n            continue\n        total += resolver(lin + 1, n, cols | {c}, d1 | {lin - c}, d2 | {lin + c})\n    return total\n\nprint(resolver(0, int(input()), set(), set(), set()))",
+  "partes": [
+   "def resolver(lin, n, cols, d1, d2):\n    if lin == n:\n        return 1\n    total = 0\n    for c in range(n):\n        if c in cols or (lin - c) in d1 or ",
+   "(lin + c) in d2",
+   ":\n            continue\n        total += resolver(lin + 1, n, cols | {c}, d1 | {lin - c}, ",
+   "d2 | {lin + c}",
+   ")\n    return total\n\nprint(resolver(0, int(input()), set(), set(), set()))"
+  ]
+ },
+ {
+  "id": "ava51",
+  "nivel": "Avançado",
+  "tema": "Recursão",
+  "titulo": "Caminhos na grade",
+  "enunciado": "Leia L e C e mostre quantos caminhos existem do canto superior esquerdo ao inferior direito andando só para a direita ou para baixo (com memória).",
+  "entrada": "2 2",
+  "saida": "2",
+  "testes": 3,
+  "dica": "caminhos(l, c) = caminhos(l - 1, c) + caminhos(l, c - 1); linha ou coluna 1 tem um caminho só.",
+  "solucao": "from functools import lru_cache\n\n@lru_cache(None)\ndef caminhos(l, c):\n    if l == 1 or c == 1:\n        return 1\n    return caminhos(l - 1, c) + caminhos(l, c - 1)\n\nl, c = map(int, input().split())\nprint(caminhos(l, c))",
+  "partes": [
+   "from functools import lru_cache\n\n@lru_cache(None)\ndef caminhos(l, c):\n    if l == 1 or c == 1:\n        return ",
+   "1",
+   "\n    return caminhos(l - 1, c) + ",
+   "caminhos(l, c - 1)",
+   "\n\nl, c = map(int, input().split())\nprint(caminhos(l, c))"
+  ]
+ },
+ {
+  "id": "ava52",
+  "nivel": "Avançado",
+  "tema": "Algoritmos",
+  "titulo": "Selection sort",
+  "enunciado": "Ordene com selection sort (ache o menor e troque com a posição atual).",
+  "entrada": "64 25 12 22 11",
+  "saida": "11 12 22 25 64",
+  "testes": 1,
+  "dica": "Para cada i, procure o índice do menor de v[i:].",
+  "solucao": "v = list(map(int, input().split()))\nfor i in range(len(v)):\n    m = i\n    for j in range(i + 1, len(v)):\n        if v[j] < v[m]:\n            m = j\n    v[i], v[m] = v[m], v[i]\nprint(\" \".join(map(str, v)))",
+  "partes": [
+   "v = list(map(int, input().split()))\nfor i in range(len(v)):\n    m = i\n    for j in range(i + 1, len(v)):\n        if v[j] < ",
+   "v[m]",
+   ":\n            m = j\n    v[i], v[m] = ",
+   "v[m], v[i]",
+   "\nprint(\" \".join(map(str, v)))"
+  ]
+ },
+ {
+  "id": "ava53",
+  "nivel": "Avançado",
+  "tema": "Algoritmos",
+  "titulo": "Quick sort",
+  "enunciado": "Ordene com quick sort (pivô = primeiro elemento, recursivo).",
+  "entrada": "3 6 1 8 2 9 2",
+  "saida": "1 2 2 3 6 8 9",
+  "testes": 1,
+  "dica": "menores + [pivô] + maiores, ordenando as duas partes recursivamente.",
+  "solucao": "def quick(v):\n    if len(v) <= 1:\n        return v\n    p = v[0]\n    menores = [x for x in v[1:] if x <= p]\n    maiores = [x for x in v[1:] if x > p]\n    return quick(menores) + [p] + quick(maiores)\n\nprint(\" \".join(map(str, quick(list(map(int, input().split()))))))",
+  "partes": [
+   "def quick(v):\n    if len(v) <= 1:\n        return v\n    p = v[0]\n    menores = [x for x in v[1:] if x ",
+   "<=",
+   " p]\n    maiores = [x for x in v[1:] if x > p]\n    return quick(menores) + [p] + ",
+   "quick(maiores)",
+   "\n\nprint(\" \".join(map(str, quick(list(map(int, input().split()))))))"
+  ]
+ },
+ {
+  "id": "ava54",
+  "nivel": "Avançado",
+  "tema": "Algoritmos",
+  "titulo": "Counting sort",
+  "enunciado": "Leia notas de 0 a 100 e ordene-as com counting sort (sem comparar elementos).",
+  "entrada": "50 10 100 10 0",
+  "saida": "0 10 10 50 100",
+  "testes": 1,
+  "dica": "Conte quantas vezes cada valor aparece e reescreva na ordem.",
+  "solucao": "cont = [0] * 101\nfor x in map(int, input().split()):\n    cont[x] += 1\nr = []\nfor valor in range(101):\n    r += [str(valor)] * cont[valor]\nprint(\" \".join(r))",
+  "partes": [
+   "cont = [0] * 101\nfor x in map(int, input().split()):\n    cont[x] += 1\nr = []\nfor valor in range(101):\n    r += [str(valor)] * ",
+   "cont[valor]",
+   "\nprint(\" \".join(r))"
+  ]
+ },
+ {
+  "id": "ava55",
+  "nivel": "Avançado",
+  "tema": "Algoritmos",
+  "titulo": "Troco mínimo (programação dinâmica)",
+  "enunciado": "Leia as moedas disponíveis e um valor; mostre o menor número de moedas para formar o valor, ou -1.",
+  "entrada": "1 5 10 25\n63",
+  "saida": "6",
+  "testes": 3,
+  "dica": "melhor[v] = 1 + min(melhor[v - moeda]) sobre as moedas que cabem.",
+  "solucao": "moedas = list(map(int, input().split()))\nalvo = int(input())\nINF = float(\"inf\")\nmelhor = [0] + [INF] * alvo\nfor v in range(1, alvo + 1):\n    for m in moedas:\n        if m <= v:\n            melhor[v] = min(melhor[v], melhor[v - m] + 1)\nprint(melhor[alvo] if melhor[alvo] != INF else -1)",
+  "partes": [
+   "moedas = list(map(int, input().split()))\nalvo = int(input())\nINF = float(\"inf\")\nmelhor = [0] + [INF] * alvo\nfor v in range(1, alvo + 1):\n    for m in moedas:\n        if m <= v:\n            melhor[v] = min(melhor[v], ",
+   "melhor[v - m] + 1",
+   ")\nprint(melhor[alvo] if melhor[alvo] ",
+   "!= INF",
+   " else -1)"
+  ]
+ },
+ {
+  "id": "ava56",
+  "nivel": "Avançado",
+  "tema": "Algoritmos",
+  "titulo": "Maior subsequência comum",
+  "enunciado": "Leia duas palavras e mostre o tamanho da maior subsequência comum (LCS).",
+  "entrada": "abcde\nace",
+  "saida": "3",
+  "testes": 2,
+  "dica": "Tabela t[i][j]: letras iguais → t[i-1][j-1] + 1; senão o maior entre cima e esquerda.",
+  "solucao": "a, b = input(), input()\nt = [[0] * (len(b) + 1) for _ in range(len(a) + 1)]\nfor i in range(1, len(a) + 1):\n    for j in range(1, len(b) + 1):\n        if a[i - 1] == b[j - 1]:\n            t[i][j] = t[i - 1][j - 1] + 1\n        else:\n            t[i][j] = max(t[i - 1][j], t[i][j - 1])\nprint(t[len(a)][len(b)])",
+  "partes": [
+   "a, b = input(), input()\nt = [[0] * (len(b) + 1) for _ in range(len(a) + 1)]\nfor i in range(1, len(a) + 1):\n    for j in range(1, len(b) + 1):\n        if a[i - 1] == b[j - 1]:\n            t[i][j] = ",
+   "t[i - 1][j - 1] + 1",
+   "\n        else:\n            t[i][j] = ",
+   "max(t[i - 1][j], t[i][j - 1])",
+   "\nprint(t[len(a)][len(b)])"
+  ]
+ },
+ {
+  "id": "ava57",
+  "nivel": "Avançado",
+  "tema": "Algoritmos",
+  "titulo": "Escada (1 ou 2 degraus)",
+  "enunciado": "Leia N e mostre de quantas formas dá para subir N degraus de 1 em 1 ou de 2 em 2.",
+  "entrada": "3",
+  "saida": "3",
+  "testes": 3,
+  "dica": "formas(n) = formas(n - 1) + formas(n - 2): é Fibonacci.",
+  "solucao": "n = int(input())\na, b = 1, 1\nfor _ in range(n - 1):\n    a, b = b, a + b\nprint(b)",
+  "partes": [
+   "n = int(input())\na, b = 1, 1\nfor _ in range(n - 1):\n    a, b = ",
+   "b, a + b",
+   "\nprint(",
+   "b",
+   ")"
+  ]
+ },
+ {
+  "id": "ava58",
+  "nivel": "Avançado",
+  "tema": "Simulações",
+  "titulo": "Fila circular de Josefo",
+  "enunciado": "N pessoas em roda; elimina-se toda K-ésima. Mostre quem sobra (numeradas de 1 a N).",
+  "entrada": "7\n3",
+  "saida": "4",
+  "testes": 3,
+  "dica": "Uma lista e um índice que avança (i + k - 1) % tamanho.",
+  "solucao": "n = int(input())\nk = int(input())\nroda = list(range(1, n + 1))\ni = 0\nwhile len(roda) > 1:\n    i = (i + k - 1) % len(roda)\n    roda.pop(i)\nprint(roda[0])",
+  "partes": [
+   "n = int(input())\nk = int(input())\nroda = list(range(1, n + 1))\ni = 0\nwhile len(roda) > 1:\n    i = (i + k - 1) % ",
+   "len(roda)",
+   "\n    roda.",
+   "pop(i)",
+   "\nprint(roda[0])"
+  ]
+ },
+ {
+  "id": "ava59",
+  "nivel": "Avançado",
+  "tema": "Simulações",
+  "titulo": "Estacionamento",
+  "enunciado": "Leia entradas e saídas `HH:MM HH:MM` (uma por veículo) até `fim`. Cobre R$ 8 pela primeira hora e R$ 3 por hora adicional (hora começada conta inteira). Mostre o total arrecadado com 2 casas.",
+  "entrada": "08:00 09:00\n08:00 09:01\n10:00 12:30\nfim",
+  "saida": "33.00",
+  "testes": 1,
+  "dica": "Minutos = saída - entrada; horas = teto(minutos / 60), com mínimo 1.",
+  "solucao": "import math\n\ndef minutos(h):\n    hh, mm = map(int, h.split(\":\"))\n    return hh * 60 + mm\n\ntotal = 0\nwhile (linha := input()) != \"fim\":\n    e, s = linha.split()\n    horas = max(1, math.ceil((minutos(s) - minutos(e)) / 60))\n    total += 8 + 3 * (horas - 1)\nprint(f\"{total:.2f}\")",
+  "partes": [
+   "import math\n\ndef minutos(h):\n    hh, mm = map(int, h.split(\":\"))\n    return hh * 60 + mm\n\ntotal = 0\nwhile (linha := input()) != \"fim\":\n    e, s = linha.split()\n    horas = max(1, ",
+   "math.ceil((minutos(s) - minutos(e)) / 60)",
+   ")\n    total += 8 + 3 * ",
+   "(horas - 1)",
+   "\nprint(f\"{total:.2f}\")"
+  ]
+ },
+ {
+  "id": "ava60",
+  "nivel": "Avançado",
+  "tema": "Simulações",
+  "titulo": "Batalha naval (tiros)",
+  "enunciado": "Leia o tabuleiro 4 × 4 (`N` navio, `.` água) e depois tiros `linha coluna` até `fim`. Mostre `acertou` ou `agua` a cada tiro e, no fim, quantos navios restam.",
+  "entrada": "N...\n.N..\n....\n...N\n0 0\n2 2\n3 3\nfim",
+  "saida": "acertou\nagua\nacertou\n1",
+  "testes": 1,
+  "dica": "Ao acertar, troque a casa para outro símbolo para não contar duas vezes.",
+  "solucao": "g = [list(input()) for _ in range(4)]\nwhile (t := input()) != \"fim\":\n    i, j = map(int, t.split())\n    if g[i][j] == \"N\":\n        print(\"acertou\")\n        g[i][j] = \"X\"\n    else:\n        print(\"agua\")\nprint(sum(linha.count(\"N\") for linha in g))",
+  "partes": [
+   "g = [list(input()) for _ in range(4)]\nwhile (t := input()) != \"fim\":\n    i, j = map(int, t.split())\n    if g[i][j] == ",
+   "\"N\"",
+   ":\n        print(\"acertou\")\n        g[i][j] = \"X\"\n    else:\n        print(\"agua\")\nprint(sum(linha.",
+   "count(\"N\")",
+   " for linha in g))"
+  ]
+ },
+ {
+  "id": "ava61",
+  "nivel": "Avançado",
+  "tema": "Simulações",
+  "titulo": "Saldo com extrato",
+  "enunciado": "Leia o saldo inicial e movimentos `data valor` (negativo é saída) até `fim`. Mostre o saldo após cada movimento e o menor saldo do período, com 2 casas.",
+  "entrada": "100\n01/03 -30\n02/03 50\n03/03 -150\nfim",
+  "saida": "01/03 70.00\n02/03 120.00\n03/03 -30.00\nmenor: -30.00",
+  "testes": 1,
+  "dica": "Guarde o saldo atual e o menor saldo visto.",
+  "solucao": "saldo = float(input())\nmenor = saldo\nwhile (linha := input()) != \"fim\":\n    data, valor = linha.split()\n    saldo += float(valor)\n    menor = min(menor, saldo)\n    print(f\"{data} {saldo:.2f}\")\nprint(f\"menor: {menor:.2f}\")",
+  "partes": [
+   "saldo = float(input())\nmenor = saldo\nwhile (linha := input()) != \"fim\":\n    data, valor = linha.split()\n    saldo ",
+   "+= float(valor)",
+   "\n    menor = ",
+   "min(menor, saldo)",
+   "\n    print(f\"{data} {saldo:.2f}\")\nprint(f\"menor: {menor:.2f}\")"
+  ]
+ },
+ {
+  "id": "ava62",
+  "nivel": "Avançado",
+  "tema": "Classes",
+  "titulo": "Ponto e distância",
+  "enunciado": "Crie a classe `Ponto(x, y)` com o método `distancia(outro)`. Leia dois pontos `x y` e mostre a distância com 2 casas.",
+  "entrada": "0 0\n3 4",
+  "saida": "5.00",
+  "testes": 2,
+  "dica": "Use math.hypot(dx, dy).",
+  "solucao": "import math\n\nclass Ponto:\n    def __init__(self, x, y):\n        self.x, self.y = x, y\n\n    def distancia(self, outro):\n        return math.hypot(self.x - outro.x, self.y - outro.y)\n\na = Ponto(*map(float, input().split()))\nb = Ponto(*map(float, input().split()))\nprint(f\"{a.distancia(b):.2f}\")",
+  "partes": [
+   "import math\n\nclass Ponto:\n    def __init__(self, x, y):\n        self.x, self.y = x, y\n\n    def distancia(self, outro):\n        return math.hypot(self.x - outro.x, ",
+   "self.y - outro.y",
+   ")\n\na = Ponto(*map(float, input().split()))\nb = Ponto(*map(float, input().split()))\nprint(f\"{",
+   "a.distancia(b)",
+   ":.2f}\")"
+  ]
+ },
+ {
+  "id": "ava63",
+  "nivel": "Avançado",
+  "tema": "Classes",
+  "titulo": "Fila com prioridade simples",
+  "enunciado": "Crie a classe `Atendimento` com `chegar(nome, prioridade)` e `proximo()` (prioridade maior primeiro; empate: quem chegou antes). Leia comandos `chega nome p`, `proximo` e `fim`.",
+  "entrada": "chega ana 1\nchega bia 3\nchega caio 3\nproximo\nproximo\nproximo\nproximo\nfim",
+  "saida": "bia\ncaio\nana\nninguem",
+  "testes": 1,
+  "dica": "Guarde (−prioridade, ordem de chegada, nome) e pegue o menor.",
+  "solucao": "class Atendimento:\n    def __init__(self):\n        self.fila = []\n        self.ordem = 0\n\n    def chegar(self, nome, p):\n        self.ordem += 1\n        self.fila.append((-p, self.ordem, nome))\n\n    def proximo(self):\n        if not self.fila:\n            return \"ninguem\"\n        item = min(self.fila)\n        self.fila.remove(item)\n        return item[2]\n\na = Atendimento()\nwhile (cmd := input()) != \"fim\":\n    if cmd.startswith(\"chega\"):\n        _, nome, p = cmd.split()\n        a.chegar(nome, int(p))\n    else:\n        print(a.proximo())",
+  "partes": [
+   "class Atendimento:\n    def __init__(self):\n        self.fila = []\n        self.ordem = 0\n\n    def chegar(self, nome, p):\n        self.ordem += 1\n        self.fila.append((",
+   "-p",
+   ", self.ordem, nome))\n\n    def proximo(self):\n        if not self.fila:\n            return \"ninguem\"\n        item = min(self.fila)\n        self.fila.",
+   "remove(item)",
+   "\n        return item[2]\n\na = Atendimento()\nwhile (cmd := input()) != \"fim\":\n    if cmd.startswith(\"chega\"):\n        _, nome, p = cmd.split()\n        a.chegar(nome, int(p))\n    else:\n        print(a.proximo())"
+  ]
+ },
+ {
+  "id": "ava64",
+  "nivel": "Avançado",
+  "tema": "Classes",
+  "titulo": "Contador de instâncias",
+  "enunciado": "Crie a classe `Produto` que conta quantos produtos foram criados num atributo de classe. Leia N nomes e mostre `total: N` e o último criado.",
+  "entrada": "3\narroz\nfeijao\nmilho",
+  "saida": "total: 3\nmilho",
+  "testes": 1,
+  "dica": "Atributo da classe (Produto.total), não de cada objeto.",
+  "solucao": "class Produto:\n    total = 0\n\n    def __init__(self, nome):\n        self.nome = nome\n        Produto.total += 1\n\nultimo = None\nfor _ in range(int(input())):\n    ultimo = Produto(input())\nprint(f\"total: {Produto.total}\")\nprint(ultimo.nome)",
+  "partes": [
+   "class Produto:\n    total = 0\n\n    def __init__(self, nome):\n        self.nome = nome\n        ",
+   "Produto.total += 1",
+   "\n\nultimo = None\nfor _ in range(int(input())):\n    ultimo = Produto(input())\nprint(f\"total: {",
+   "Produto.total",
+   "}\")\nprint(ultimo.nome)"
+  ]
+ },
+ {
+  "id": "ava65",
+  "nivel": "Avançado",
+  "tema": "Entrevista",
+  "titulo": "Duas strings rotacionadas",
+  "enunciado": "Diga `sim` se a segunda palavra for uma rotação da primeira (ex.: `waterbottle` e `erbottlewat`), senão `nao`.",
+  "entrada": "waterbottle\nerbottlewat",
+  "saida": "sim",
+  "testes": 2,
+  "dica": "b é rotação de a se tiver o mesmo tamanho e estiver dentro de a + a.",
+  "solucao": "a = input()\nb = input()\nprint(\"sim\" if len(a) == len(b) and b in a + a else \"nao\")",
+  "partes": [
+   "a = input()\nb = input()\nprint(\"sim\" if len(a) == len(b) and b in ",
+   "a + a",
+   " else \"nao\")"
+  ]
+ },
+ {
+  "id": "ava66",
+  "nivel": "Avançado",
+  "tema": "Entrevista",
+  "titulo": "Escadinha de produtos",
+  "enunciado": "Leia uma lista e mostre, para cada posição, o produto de todos os outros elementos (sem usar divisão).",
+  "entrada": "1 2 3 4",
+  "saida": "24 12 8 6",
+  "testes": 2,
+  "dica": "Produto à esquerda × produto à direita de cada posição.",
+  "solucao": "v = list(map(int, input().split()))\nn = len(v)\nesq = [1] * n\nfor i in range(1, n):\n    esq[i] = esq[i - 1] * v[i - 1]\ndir_ = 1\nr = [0] * n\nfor i in range(n - 1, -1, -1):\n    r[i] = esq[i] * dir_\n    dir_ *= v[i]\nprint(\" \".join(map(str, r)))",
+  "partes": [
+   "v = list(map(int, input().split()))\nn = len(v)\nesq = [1] * n\nfor i in range(1, n):\n    esq[i] = esq[i - 1] * ",
+   "v[i - 1]",
+   "\ndir_ = 1\nr = [0] * n\nfor i in range(n - 1, -1, -1):\n    r[i] = esq[i] * dir_\n    dir_ ",
+   "*= v[i]",
+   "\nprint(\" \".join(map(str, r)))"
+  ]
+ },
+ {
+  "id": "ava67",
+  "nivel": "Avançado",
+  "tema": "Entrevista",
+  "titulo": "Elemento majoritário",
+  "enunciado": "Leia uma lista em que um valor aparece mais da metade das vezes e mostre esse valor (algoritmo de votação de Boyer-Moore).",
+  "entrada": "3 3 4 2 3 3 3",
+  "saida": "3",
+  "testes": 2,
+  "dica": "Um candidato e um contador: igual soma, diferente subtrai; ao zerar, troque o candidato.",
+  "solucao": "cand, cont = None, 0\nfor x in input().split():\n    if cont == 0:\n        cand = x\n    cont += 1 if x == cand else -1\nprint(cand)",
+  "partes": [
+   "cand, cont = None, 0\nfor x in input().split():\n    if cont == 0:\n        cand = ",
+   "x",
+   "\n    cont += 1 if x == cand else ",
+   "-1",
+   "\nprint(cand)"
+  ]
+ },
+ {
+  "id": "ava68",
+  "nivel": "Avançado",
+  "tema": "Entrevista",
+  "titulo": "Chuva presa",
+  "enunciado": "Leia as alturas das barras e mostre quanta água fica presa entre elas.",
+  "entrada": "0 1 0 2 1 0 1 3 2 1 2 1",
+  "saida": "6",
+  "testes": 2,
+  "dica": "A água sobre cada barra = min(maior à esquerda, maior à direita) − altura.",
+  "solucao": "h = list(map(int, input().split()))\nn = len(h)\nesq = [0] * n\ndir_ = [0] * n\nfor i in range(n):\n    esq[i] = max(h[i], esq[i - 1] if i else 0)\nfor i in range(n - 1, -1, -1):\n    dir_[i] = max(h[i], dir_[i + 1] if i < n - 1 else 0)\nprint(sum(min(esq[i], dir_[i]) - h[i] for i in range(n)))",
+  "partes": [
+   "h = list(map(int, input().split()))\nn = len(h)\nesq = [0] * n\ndir_ = [0] * n\nfor i in range(n):\n    esq[i] = max(h[i], esq[i - 1] if i else 0)\nfor i in range(n - 1, -1, -1):\n    dir_[i] = max(h[i], dir_[i + 1] if i < n - 1 else 0)\nprint(sum(",
+   "min(esq[i], dir_[i]) - h[i]",
+   " for i in range(",
+   "n",
+   ")))"
+  ]
+ },
+ {
+  "id": "ava69",
+  "nivel": "Avançado",
+  "tema": "Entrevista",
+  "titulo": "Validar Sudoku (linha, coluna e bloco)",
+  "enunciado": "Leia um Sudoku 9 × 9 completo (dígitos sem espaço, uma linha por linha) e diga `valido` ou `invalido`.",
+  "entrada": "534678912\n672195348\n198342567\n859761423\n426853791\n713924856\n961537284\n287419635\n345286179",
+  "saida": "valido",
+  "testes": 2,
+  "dica": "Cada linha, coluna e bloco 3 × 3 precisa ter o conjunto {1..9}.",
+  "solucao": "g = [input() for _ in range(9)]\nalvo = set(\"123456789\")\nlinhas = all(set(l) == alvo for l in g)\ncolunas = all(set(g[i][j] for i in range(9)) == alvo for j in range(9))\nblocos = all(set(g[i][j] for i in range(bi, bi + 3) for j in range(bj, bj + 3)) == alvo\n             for bi in range(0, 9, 3) for bj in range(0, 9, 3))\nprint(\"valido\" if linhas and colunas and blocos else \"invalido\")",
+  "partes": [
+   "g = [input() for _ in range(9)]\nalvo = set(\"123456789\")\nlinhas = all(set(l) == alvo for l in g)\ncolunas = all(set(g[i][j] for i in range(9)) == alvo for j in range(9))\nblocos = all(set(g[i][j] for i in range(bi, bi + 3) for j in range(bj, bj + 3)) == alvo\n             for bi in range(0, 9, ",
+   "3",
+   ") for bj in range(0, 9, 3))\nprint(\"valido\" if linhas and colunas and ",
+   "blocos",
+   " else \"invalido\")"
+  ]
+ },
+ {
+  "id": "pro01",
+  "nivel": "Profissional",
+  "tema": "Técnicas",
+  "titulo": "Dois ponteiros: par com soma",
+  "enunciado": "Leia uma lista **ordenada** e um alvo; mostre os dois valores que somam o alvo (o primeiro par encontrado com dois ponteiros) ou `nenhum`. Faça em O(n).",
+  "entrada": "1 2 4 7 11 15\n15",
+  "saida": "4 11",
+  "testes": 2,
+  "dica": "Um ponteiro no começo, outro no fim: soma pequena avança o da esquerda; grande recua o da direita.",
+  "solucao": "v = list(map(int, input().split()))\nalvo = int(input())\ni, j = 0, len(v) - 1\nwhile i < j:\n    s = v[i] + v[j]\n    if s == alvo:\n        print(v[i], v[j])\n        break\n    if s < alvo:\n        i += 1\n    else:\n        j -= 1\nelse:\n    print(\"nenhum\")",
+  "partes": [
+   "v = list(map(int, input().split()))\nalvo = int(input())\ni, j = 0, len(v) - 1\nwhile i < j:\n    s = v[i] + v[j]\n    if s == alvo:\n        print(v[i], v[j])\n        break\n    if s < alvo:\n        ",
+   "i += 1",
+   "\n    else:\n        ",
+   "j -= 1",
+   "\nelse:\n    print(\"nenhum\")"
+  ]
+ },
+ {
+  "id": "pro02",
+  "nivel": "Profissional",
+  "tema": "Técnicas",
+  "titulo": "Dois ponteiros: remover duplicados no lugar",
+  "enunciado": "Leia uma lista ordenada e remova os duplicados **no lugar** (sem lista nova); mostre a quantidade de únicos e os valores.",
+  "entrada": "1 1 2 3 3 3 4",
+  "saida": "4\n1 2 3 4",
+  "testes": 2,
+  "dica": "Um ponteiro de escrita k; só escreva quando v[i] for diferente de v[k - 1].",
+  "solucao": "v = list(map(int, input().split()))\nk = 1\nfor i in range(1, len(v)):\n    if v[i] != v[k - 1]:\n        v[k] = v[i]\n        k += 1\nprint(k)\nprint(\" \".join(map(str, v[:k])))",
+  "partes": [
+   "v = list(map(int, input().split()))\nk = 1\nfor i in range(1, len(v)):\n    if v[i] != v[",
+   "k - 1",
+   "]:\n        v[k] = v[i]\n        ",
+   "k += 1",
+   "\nprint(k)\nprint(\" \".join(map(str, v[:k])))"
+  ]
+ },
+ {
+  "id": "pro03",
+  "nivel": "Profissional",
+  "tema": "Técnicas",
+  "titulo": "Janela deslizante: maior soma de K seguidos",
+  "enunciado": "Leia uma lista e K; mostre a maior soma de K elementos consecutivos em O(n).",
+  "entrada": "2 1 5 1 3 2\n3",
+  "saida": "9",
+  "testes": 2,
+  "dica": "Some a primeira janela; a cada passo, some o que entra e subtraia o que sai.",
+  "solucao": "v = list(map(int, input().split()))\nk = int(input())\njanela = sum(v[:k])\nmelhor = janela\nfor i in range(k, len(v)):\n    janela += v[i] - v[i - k]\n    melhor = max(melhor, janela)\nprint(melhor)",
+  "partes": [
+   "v = list(map(int, input().split()))\nk = int(input())\njanela = sum(v[:k])\nmelhor = janela\nfor i in range(k, len(v)):\n    janela += v[i] - ",
+   "v[i - k]",
+   "\n    melhor = ",
+   "max(melhor, janela)",
+   "\nprint(melhor)"
+  ]
+ },
+ {
+  "id": "pro04",
+  "nivel": "Profissional",
+  "tema": "Técnicas",
+  "titulo": "Janela deslizante: menor trecho com soma ≥ S",
+  "enunciado": "Leia uma lista de positivos e S; mostre o tamanho do menor trecho contínuo com soma ≥ S, ou 0.",
+  "entrada": "2 3 1 2 4 3\n7",
+  "saida": "2",
+  "testes": 2,
+  "dica": "Aumente a janela pela direita; enquanto a soma ≥ S, registre o tamanho e encolha pela esquerda.",
+  "solucao": "v = list(map(int, input().split()))\ns = int(input())\ninicio = soma = 0\nmelhor = float(\"inf\")\nfor fim, x in enumerate(v):\n    soma += x\n    while soma >= s:\n        melhor = min(melhor, fim - inicio + 1)\n        soma -= v[inicio]\n        inicio += 1\nprint(0 if melhor == float(\"inf\") else melhor)",
+  "partes": [
+   "v = list(map(int, input().split()))\ns = int(input())\ninicio = soma = 0\nmelhor = float(\"inf\")\nfor fim, x in enumerate(v):\n    soma += x\n    while soma >= s:\n        melhor = min(melhor, ",
+   "fim - inicio + 1",
+   ")\n        soma -= v[inicio]\n        ",
+   "inicio += 1",
+   "\nprint(0 if melhor == float(\"inf\") else melhor)"
+  ]
+ },
+ {
+  "id": "pro05",
+  "nivel": "Profissional",
+  "tema": "Técnicas",
+  "titulo": "Somas de prefixo: consultas de intervalo",
+  "enunciado": "Leia uma lista, depois Q e Q consultas `i j` (índices de 0, inclusive). Responda a soma de v[i..j] de cada consulta em O(1).",
+  "entrada": "3 1 4 1 5 9\n3\n0 2\n2 5\n4 4",
+  "saida": "8\n19\n5",
+  "testes": 1,
+  "dica": "pref[k] = soma dos k primeiros; a soma de i a j é pref[j + 1] − pref[i].",
+  "solucao": "v = list(map(int, input().split()))\npref = [0]\nfor x in v:\n    pref.append(pref[-1] + x)\nfor _ in range(int(input())):\n    i, j = map(int, input().split())\n    print(pref[j + 1] - pref[i])",
+  "partes": [
+   "v = list(map(int, input().split()))\npref = [0]\nfor x in v:\n    pref.append(",
+   "pref[-1] + x",
+   ")\nfor _ in range(int(input())):\n    i, j = map(int, input().split())\n    print(pref[",
+   "j + 1",
+   "] - pref[i])"
+  ]
+ },
+ {
+  "id": "pro06",
+  "nivel": "Profissional",
+  "tema": "Técnicas",
+  "titulo": "Subarrays com soma K",
+  "enunciado": "Leia uma lista de inteiros (pode ter negativos) e K; mostre quantos trechos contínuos somam K, em O(n).",
+  "entrada": "1 1 1\n2",
+  "saida": "2",
+  "testes": 3,
+  "dica": "Guarde num dicionário quantas vezes cada soma de prefixo apareceu; procure prefixo − K.",
+  "solucao": "v = list(map(int, input().split()))\nk = int(input())\nvistos = {0: 1}\nprefixo = total = 0\nfor x in v:\n    prefixo += x\n    total += vistos.get(prefixo - k, 0)\n    vistos[prefixo] = vistos.get(prefixo, 0) + 1\nprint(total)",
+  "partes": [
+   "v = list(map(int, input().split()))\nk = int(input())\nvistos = {0: 1}\nprefixo = total = 0\nfor x in v:\n    prefixo += x\n    total += vistos.get(",
+   "prefixo - k",
+   ", 0)\n    vistos[prefixo] = ",
+   "vistos.get(prefixo, 0) + 1",
+   "\nprint(total)"
+  ]
+ },
+ {
+  "id": "pro07",
+  "nivel": "Profissional",
+  "tema": "Técnicas",
+  "titulo": "Maior sequência de consecutivos",
+  "enunciado": "Leia uma lista desordenada e mostre o tamanho da maior sequência de inteiros consecutivos (ex.: 100 4 200 1 3 2 → 4), em O(n).",
+  "entrada": "100 4 200 1 3 2",
+  "saida": "4",
+  "testes": 3,
+  "dica": "Use um conjunto; só comece a contar a partir de x se x − 1 não estiver nele.",
+  "solucao": "s = set(map(int, input().split()))\nmelhor = 0\nfor x in s:\n    if x - 1 not in s:\n        y = x\n        while y + 1 in s:\n            y += 1\n        melhor = max(melhor, y - x + 1)\nprint(melhor)",
+  "partes": [
+   "s = set(map(int, input().split()))\nmelhor = 0\nfor x in s:\n    if ",
+   "x - 1",
+   " not in s:\n        y = x\n        while ",
+   "y + 1",
+   " in s:\n            y += 1\n        melhor = max(melhor, y - x + 1)\nprint(melhor)"
+  ]
+ },
+ {
+  "id": "pro08",
+  "nivel": "Profissional",
+  "tema": "Técnicas",
+  "titulo": "Contagem de pares com diferença K",
+  "enunciado": "Leia uma lista de inteiros distintos e K > 0; mostre quantos pares (a, b) têm b − a = K.",
+  "entrada": "1 5 3 4 2\n2",
+  "saida": "3",
+  "testes": 2,
+  "dica": "Com um conjunto, para cada a verifique se a + K existe.",
+  "solucao": "s = set(map(int, input().split()))\nk = int(input())\nprint(sum(1 for a in s if a + k in s))",
+  "partes": [
+   "s = set(map(int, input().split()))\nk = int(input())\nprint(sum(1 for a in s if ",
+   "a + k",
+   " in ",
+   "s",
+   "))"
+  ]
+ },
+ {
+  "id": "pro09",
+  "nivel": "Profissional",
+  "tema": "Técnicas",
+  "titulo": "Três números que somam zero",
+  "enunciado": "Leia uma lista e mostre quantas trincas **distintas** de valores somam 0 (ex.: -1 0 1 e -1 -1 2).",
+  "entrada": "-1 0 1 2 -1 -4",
+  "saida": "2",
+  "testes": 3,
+  "dica": "Ordene; fixe o primeiro e use dois ponteiros no resto, pulando repetidos.",
+  "solucao": "v = sorted(map(int, input().split()))\ntrincas = set()\nfor i in range(len(v) - 2):\n    lo, hi = i + 1, len(v) - 1\n    while lo < hi:\n        s = v[i] + v[lo] + v[hi]\n        if s == 0:\n            trincas.add((v[i], v[lo], v[hi]))\n            lo += 1; hi -= 1\n        elif s < 0:\n            lo += 1\n        else:\n            hi -= 1\nprint(len(trincas))",
+  "partes": [
+   "v = sorted(map(int, input().split()))\ntrincas = set()\nfor i in range(len(v) - 2):\n    lo, hi = i + 1, len(v) - 1\n    while lo < hi:\n        s = v[i] + v[lo] + v[hi]\n        if s == 0:\n            trincas.add((v[i], v[lo], v[hi]))\n            lo += 1; hi -= 1\n        elif s < 0:\n            ",
+   "lo += 1",
+   "\n        else:\n            ",
+   "hi -= 1",
+   "\nprint(len(trincas))"
+  ]
+ },
+ {
+  "id": "pro10",
+  "nivel": "Profissional",
+  "tema": "Técnicas",
+  "titulo": "Anagrama dentro do texto",
+  "enunciado": "Leia um texto e um padrão; mostre as posições iniciais onde aparece algum anagrama do padrão (janela deslizante com contagem).",
+  "entrada": "cbaebabacd\nabc",
+  "saida": "0 6",
+  "testes": 2,
+  "dica": "Compare a contagem de letras da janela com a do padrão, atualizando a janela a cada passo.",
+  "solucao": "from collections import Counter\ntexto, p = input(), input()\nalvo = Counter(p)\njanela = Counter(texto[:len(p)])\nr = []\nfor i in range(len(texto) - len(p) + 1):\n    if i > 0:\n        janela[texto[i - 1]] -= 1\n        janela[texto[i + len(p) - 1]] += 1\n    if +janela == alvo:\n        r.append(str(i))\nprint(\" \".join(r))",
+  "partes": [
+   "from collections import Counter\ntexto, p = input(), input()\nalvo = Counter(p)\njanela = Counter(texto[:len(p)])\nr = []\nfor i in range(len(texto) - len(p) + 1):\n    if i > 0:\n        janela[texto[i - 1]] -= 1\n        janela[",
+   "texto[i + len(p) - 1]",
+   "] += 1\n    if ",
+   "+janela == alvo",
+   ":\n        r.append(str(i))\nprint(\" \".join(r))"
+  ]
+ },
+ {
+  "id": "pro11",
+  "nivel": "Profissional",
+  "tema": "Estruturas de dados",
+  "titulo": "Próximo maior (pilha monotônica)",
+  "enunciado": "Leia uma lista e mostre, para cada elemento, o próximo elemento maior à direita (ou -1), em O(n).",
+  "entrada": "4 5 2 25",
+  "saida": "5 25 25 -1",
+  "testes": 2,
+  "dica": "Pilha com os índices que ainda esperam resposta; ao chegar um valor maior, ele responde quem está no topo.",
+  "solucao": "v = list(map(int, input().split()))\nr = [-1] * len(v)\npilha = []\nfor i, x in enumerate(v):\n    while pilha and v[pilha[-1]] < x:\n        r[pilha.pop()] = x\n    pilha.append(i)\nprint(\" \".join(map(str, r)))",
+  "partes": [
+   "v = list(map(int, input().split()))\nr = [-1] * len(v)\npilha = []\nfor i, x in enumerate(v):\n    while pilha and v[pilha[-1]] < x:\n        r[",
+   "pilha.pop()",
+   "] = x\n    pilha.",
+   "append(i)",
+   "\nprint(\" \".join(map(str, r)))"
+  ]
+ },
+ {
+  "id": "pro12",
+  "nivel": "Profissional",
+  "tema": "Estruturas de dados",
+  "titulo": "Temperaturas: dias até esquentar",
+  "enunciado": "Leia temperaturas diárias e mostre, para cada dia, quantos dias até uma temperatura maior (0 se não houver).",
+  "entrada": "73 74 75 71 69 72 76 73",
+  "saida": "1 1 4 2 1 1 0 0",
+  "testes": 1,
+  "dica": "A mesma pilha monotônica, guardando a distância i − topo.",
+  "solucao": "t = list(map(int, input().split()))\nr = [0] * len(t)\npilha = []\nfor i, x in enumerate(t):\n    while pilha and t[pilha[-1]] < x:\n        j = pilha.pop()\n        r[j] = i - j\n    pilha.append(i)\nprint(\" \".join(map(str, r)))",
+  "partes": [
+   "t = list(map(int, input().split()))\nr = [0] * len(t)\npilha = []\nfor i, x in enumerate(t):\n    while pilha and t[pilha[-1]] < x:\n        j = pilha.pop()\n        r[j] = ",
+   "i - j",
+   "\n    pilha.append(",
+   "i",
+   ")\nprint(\" \".join(map(str, r)))"
+  ]
+ },
+ {
+  "id": "pro13",
+  "nivel": "Profissional",
+  "tema": "Estruturas de dados",
+  "titulo": "K maiores com heap",
+  "enunciado": "Leia uma lista e K; mostre os K maiores valores em ordem decrescente usando heapq (O(n log K)).",
+  "entrada": "3 1 5 12 2 11\n3",
+  "saida": "12 11 5",
+  "testes": 2,
+  "dica": "Mantenha um heap mínimo de tamanho K; heapq.nlargest também resolve.",
+  "solucao": "import heapq\nv = list(map(int, input().split()))\nk = int(input())\nheap = []\nfor x in v:\n    heapq.heappush(heap, x)\n    if len(heap) > k:\n        heapq.heappop(heap)\nprint(\" \".join(map(str, sorted(heap, reverse=True))))",
+  "partes": [
+   "import heapq\nv = list(map(int, input().split()))\nk = int(input())\nheap = []\nfor x in v:\n    heapq.heappush(heap, x)\n    if len(heap) > k:\n        heapq.",
+   "heappop(heap)",
+   "\nprint(\" \".join(map(str, ",
+   "sorted(heap, reverse=True)",
+   ")))"
+  ]
+ },
+ {
+  "id": "pro14",
+  "nivel": "Profissional",
+  "tema": "Estruturas de dados",
+  "titulo": "Mediana em fluxo",
+  "enunciado": "Leia números um a um (numa linha) e mostre a mediana depois de cada um, com 1 casa (dois heaps).",
+  "entrada": "5 15 1 3",
+  "saida": "5.0 10.0 5.0 4.0",
+  "testes": 1,
+  "dica": "Heap máximo para a metade de baixo (valores negados) e heap mínimo para a de cima, balanceados.",
+  "solucao": "import heapq\nbaixo, cima = [], []\nr = []\nfor x in map(int, input().split()):\n    heapq.heappush(baixo, -x)\n    heapq.heappush(cima, -heapq.heappop(baixo))\n    if len(cima) > len(baixo):\n        heapq.heappush(baixo, -heapq.heappop(cima))\n    m = -baixo[0] if len(baixo) > len(cima) else (-baixo[0] + cima[0]) / 2\n    r.append(f\"{m:.1f}\")\nprint(\" \".join(r))",
+  "partes": [
+   "import heapq\nbaixo, cima = [], []\nr = []\nfor x in map(int, input().split()):\n    heapq.heappush(baixo, -x)\n    heapq.heappush(cima, ",
+   "-heapq.heappop(baixo)",
+   ")\n    if len(cima) > len(baixo):\n        heapq.heappush(baixo, -heapq.heappop(cima))\n    m = -baixo[0] if len(baixo) > len(cima) else ",
+   "(-baixo[0] + cima[0]) / 2",
+   "\n    r.append(f\"{m:.1f}\")\nprint(\" \".join(r))"
+  ]
+ },
+ {
+  "id": "pro15",
+  "nivel": "Profissional",
+  "tema": "Estruturas de dados",
+  "titulo": "Máximo de cada janela (deque)",
+  "enunciado": "Leia uma lista e K; mostre o máximo de cada janela de K elementos em O(n).",
+  "entrada": "1 3 -1 -3 5 3 6 7\n3",
+  "saida": "3 3 5 5 6 7",
+  "testes": 1,
+  "dica": "Deque de índices em ordem decrescente de valor; tire do fim os menores e do início os que saíram da janela.",
+  "solucao": "from collections import deque\nv = list(map(int, input().split()))\nk = int(input())\ndq, r = deque(), []\nfor i, x in enumerate(v):\n    while dq and v[dq[-1]] <= x:\n        dq.pop()\n    dq.append(i)\n    if dq[0] <= i - k:\n        dq.popleft()\n    if i >= k - 1:\n        r.append(v[dq[0]])\nprint(\" \".join(map(str, r)))",
+  "partes": [
+   "from collections import deque\nv = list(map(int, input().split()))\nk = int(input())\ndq, r = deque(), []\nfor i, x in enumerate(v):\n    while dq and v[dq[-1]] <= x:\n        dq.",
+   "pop()",
+   "\n    dq.append(i)\n    if dq[0] <= i - k:\n        dq.",
+   "popleft()",
+   "\n    if i >= k - 1:\n        r.append(v[dq[0]])\nprint(\" \".join(map(str, r)))"
+  ]
+ },
+ {
+  "id": "pro16",
+  "nivel": "Profissional",
+  "tema": "Estruturas de dados",
+  "titulo": "Cache LRU",
+  "enunciado": "Implemente um cache LRU de capacidade C com OrderedDict. Comandos: `put k v`, `get k` (mostra o valor ou -1) e `fim`.",
+  "entrada": "2\nput 1 1\nput 2 2\nget 1\nput 3 3\nget 2\nput 4 4\nget 1\nget 3\nget 4\nfim",
+  "saida": "1\n-1\n-1\n3\n4",
+  "testes": 1,
+  "dica": "move_to_end ao usar; popitem(last=False) remove o menos usado quando passar da capacidade.",
+  "solucao": "from collections import OrderedDict\ncap = int(input())\ncache = OrderedDict()\nwhile (cmd := input()) != \"fim\":\n    p = cmd.split()\n    if p[0] == \"get\":\n        if p[1] in cache:\n            cache.move_to_end(p[1])\n            print(cache[p[1]])\n        else:\n            print(-1)\n    else:\n        cache[p[1]] = p[2]\n        cache.move_to_end(p[1])\n        if len(cache) > cap:\n            cache.popitem(last=False)",
+  "partes": [
+   "from collections import OrderedDict\ncap = int(input())\ncache = OrderedDict()\nwhile (cmd := input()) != \"fim\":\n    p = cmd.split()\n    if p[0] == \"get\":\n        if p[1] in cache:\n            cache.",
+   "move_to_end(p[1])",
+   "\n            print(cache[p[1]])\n        else:\n            print(-1)\n    else:\n        cache[p[1]] = p[2]\n        cache.move_to_end(p[1])\n        if len(cache) > cap:\n            cache.",
+   "popitem(last=False)",
+   ""
+  ]
+ },
+ {
+  "id": "pro17",
+  "nivel": "Profissional",
+  "tema": "Estruturas de dados",
+  "titulo": "Union-Find: grupos de amigos",
+  "enunciado": "Leia N pessoas (0..N-1), M amizades `a b`; mostre quantos grupos existem.",
+  "entrada": "5\n3\n0 1\n1 2\n3 4",
+  "saida": "2",
+  "testes": 2,
+  "dica": "Cada pessoa aponta para um representante; unir é ligar os representantes. Use compressão de caminho.",
+  "solucao": "n = int(input())\npai = list(range(n))\n\ndef raiz(x):\n    while pai[x] != x:\n        pai[x] = pai[pai[x]]\n        x = pai[x]\n    return x\n\nfor _ in range(int(input())):\n    a, b = map(int, input().split())\n    pai[raiz(a)] = raiz(b)\nprint(len({raiz(x) for x in range(n)}))",
+  "partes": [
+   "n = int(input())\npai = list(range(n))\n\ndef raiz(x):\n    while pai[x] != x:\n        pai[x] = pai[pai[x]]\n        x = ",
+   "pai[x]",
+   "\n    return x\n\nfor _ in range(int(input())):\n    a, b = map(int, input().split())\n    pai[raiz(a)] = ",
+   "raiz(b)",
+   "\nprint(len({raiz(x) for x in range(n)}))"
+  ]
+ },
+ {
+  "id": "pro18",
+  "nivel": "Profissional",
+  "tema": "Estruturas de dados",
+  "titulo": "Pilha com mínimo em O(1)",
+  "enunciado": "Implemente uma pilha que responde o mínimo em O(1). Comandos: `push x`, `pop`, `min` (mostra) e `fim`.",
+  "entrada": "push 5\npush 3\nmin\npush 7\nmin\npop\npop\nmin\nfim",
+  "saida": "3\n3\n5",
+  "testes": 1,
+  "dica": "Uma segunda pilha guarda o mínimo até cada posição.",
+  "solucao": "pilha, minimos = [], []\nwhile (cmd := input()) != \"fim\":\n    if cmd.startswith(\"push\"):\n        x = int(cmd.split()[1])\n        pilha.append(x)\n        minimos.append(x if not minimos else min(x, minimos[-1]))\n    elif cmd == \"pop\":\n        pilha.pop()\n        minimos.pop()\n    else:\n        print(minimos[-1])",
+  "partes": [
+   "pilha, minimos = [], []\nwhile (cmd := input()) != \"fim\":\n    if cmd.startswith(\"push\"):\n        x = int(cmd.split()[1])\n        pilha.append(x)\n        minimos.append(x if not minimos else ",
+   "min(x, minimos[-1])",
+   ")\n    elif cmd == \"pop\":\n        pilha.pop()\n        ",
+   "minimos.pop()",
+   "\n    else:\n        print(minimos[-1])"
+  ]
+ },
+ {
+  "id": "pro19",
+  "nivel": "Profissional",
+  "tema": "Estruturas de dados",
+  "titulo": "Fila com duas pilhas",
+  "enunciado": "Implemente uma fila usando só duas pilhas (listas com append/pop). Comandos: `entra x`, `sai` (mostra) e `fim`.",
+  "entrada": "entra 1\nentra 2\nsai\nentra 3\nsai\nsai\nfim",
+  "saida": "1\n2\n3",
+  "testes": 1,
+  "dica": "Empilhe na entrada; quando a saída estiver vazia, despeje a entrada nela.",
+  "solucao": "entrada, saida = [], []\nwhile (cmd := input()) != \"fim\":\n    if cmd.startswith(\"entra\"):\n        entrada.append(cmd.split()[1])\n    else:\n        if not saida:\n            while entrada:\n                saida.append(entrada.pop())\n        print(saida.pop())",
+  "partes": [
+   "entrada, saida = [], []\nwhile (cmd := input()) != \"fim\":\n    if cmd.startswith(\"entra\"):\n        entrada.append(cmd.split()[1])\n    else:\n        if not saida:\n            while entrada:\n                saida.append(",
+   "entrada.pop()",
+   ")\n        print(",
+   "saida.pop()",
+   ")"
+  ]
+ },
+ {
+  "id": "pro20",
+  "nivel": "Profissional",
+  "tema": "Grafos",
+  "titulo": "Componentes conectados (DFS)",
+  "enunciado": "Leia N vértices, M arestas `a b` (não direcionadas) e mostre quantos componentes conectados existem.",
+  "entrada": "6\n4\n0 1\n1 2\n3 4\n4 5",
+  "saida": "2",
+  "testes": 2,
+  "dica": "Lista de adjacência e DFS com pilha a partir de cada vértice ainda não visitado.",
+  "solucao": "n = int(input())\nadj = [[] for _ in range(n)]\nfor _ in range(int(input())):\n    a, b = map(int, input().split())\n    adj[a].append(b); adj[b].append(a)\nvisto = [False] * n\ncomp = 0\nfor s in range(n):\n    if visto[s]:\n        continue\n    comp += 1\n    pilha = [s]\n    visto[s] = True\n    while pilha:\n        u = pilha.pop()\n        for w in adj[u]:\n            if not visto[w]:\n                visto[w] = True\n                pilha.append(w)\nprint(comp)",
+  "partes": [
+   "n = int(input())\nadj = [[] for _ in range(n)]\nfor _ in range(int(input())):\n    a, b = map(int, input().split())\n    adj[a].append(b); adj[b].append(a)\nvisto = [False] * n\ncomp = 0\nfor s in range(n):\n    if visto[s]:\n        continue\n    comp += 1\n    pilha = [s]\n    visto[s] = True\n    while pilha:\n        u = pilha.pop()\n        for w in adj[u]:\n            if not ",
+   "visto[w]",
+   ":\n                visto[w] = True\n                pilha.",
+   "append(w)",
+   "\nprint(comp)"
+  ]
+ },
+ {
+  "id": "pro21",
+  "nivel": "Profissional",
+  "tema": "Grafos",
+  "titulo": "Número de ilhas",
+  "enunciado": "Leia L e C e um mapa com `1` (terra) e `0` (água); mostre quantas ilhas existem (4 direções).",
+  "entrada": "4 5\n11000\n11000\n00100\n00011",
+  "saida": "3",
+  "testes": 2,
+  "dica": "A cada terra não visitada, conte uma ilha e afunde-a inteira com uma busca.",
+  "solucao": "l, c = map(int, input().split())\ng = [list(input()) for _ in range(l)]\nilhas = 0\nfor i in range(l):\n    for j in range(c):\n        if g[i][j] == \"1\":\n            ilhas += 1\n            pilha = [(i, j)]\n            g[i][j] = \"0\"\n            while pilha:\n                a, b = pilha.pop()\n                for x, y in ((a + 1, b), (a - 1, b), (a, b + 1), (a, b - 1)):\n                    if 0 <= x < l and 0 <= y < c and g[x][y] == \"1\":\n                        g[x][y] = \"0\"\n                        pilha.append((x, y))\nprint(ilhas)",
+  "partes": [
+   "l, c = map(int, input().split())\ng = [list(input()) for _ in range(l)]\nilhas = 0\nfor i in range(l):\n    for j in range(c):\n        if g[i][j] == \"1\":\n            ilhas += 1\n            pilha = [(i, j)]\n            g[i][j] = \"0\"\n            while pilha:\n                a, b = pilha.pop()\n                for x, y in ((a + 1, b), (a - 1, b), (a, b + 1), (a, b - 1)):\n                    if 0 <= x < l and 0 <= y < c and g[x][y] == ",
+   "\"1\"",
+   ":\n                        g[x][y] = \"0\"\n                        pilha.append(",
+   "(x, y)",
+   ")\nprint(ilhas)"
+  ]
+ },
+ {
+  "id": "pro22",
+  "nivel": "Profissional",
+  "tema": "Grafos",
+  "titulo": "Menor caminho em grafo (BFS)",
+  "enunciado": "Leia N, M arestas não direcionadas e dois vértices s e t; mostre o menor número de arestas de s a t, ou -1.",
+  "entrada": "5\n5\n0 1\n1 2\n2 3\n0 4\n4 3\n0 3",
+  "saida": "2",
+  "testes": 2,
+  "dica": "BFS a partir de s guardando a distância.",
+  "solucao": "from collections import deque\nn = int(input())\nadj = [[] for _ in range(n)]\nfor _ in range(int(input())):\n    a, b = map(int, input().split())\n    adj[a].append(b); adj[b].append(a)\ns, t = map(int, input().split())\ndist = [-1] * n\ndist[s] = 0\nfila = deque([s])\nwhile fila:\n    u = fila.popleft()\n    for w in adj[u]:\n        if dist[w] == -1:\n            dist[w] = dist[u] + 1\n            fila.append(w)\nprint(dist[t])",
+  "partes": [
+   "from collections import deque\nn = int(input())\nadj = [[] for _ in range(n)]\nfor _ in range(int(input())):\n    a, b = map(int, input().split())\n    adj[a].append(b); adj[b].append(a)\ns, t = map(int, input().split())\ndist = [-1] * n\ndist[s] = 0\nfila = deque([s])\nwhile fila:\n    u = fila.popleft()\n    for w in adj[u]:\n        if dist[w] == ",
+   "-1",
+   ":\n            dist[w] = ",
+   "dist[u] + 1",
+   "\n            fila.append(w)\nprint(dist[t])"
+  ]
+ },
+ {
+  "id": "pro23",
+  "nivel": "Profissional",
+  "tema": "Grafos",
+  "titulo": "Ordem das disciplinas (ordenação topológica)",
+  "enunciado": "Leia N disciplinas (0..N-1) e M pré-requisitos `a b` (a antes de b). Mostre uma ordem possível (Kahn, menor número primeiro) ou `impossivel` se houver ciclo.",
+  "entrada": "4\n3\n0 1\n1 2\n0 3",
+  "saida": "0 1 2 3",
+  "testes": 2,
+  "dica": "Conte quantos pré-requisitos cada uma tem; comece pelas de grau 0, usando um heap para pegar a menor.",
+  "solucao": "import heapq\nn = int(input())\nadj = [[] for _ in range(n)]\ngrau = [0] * n\nfor _ in range(int(input())):\n    a, b = map(int, input().split())\n    adj[a].append(b)\n    grau[b] += 1\nheap = [i for i in range(n) if grau[i] == 0]\nheapq.heapify(heap)\nordem = []\nwhile heap:\n    u = heapq.heappop(heap)\n    ordem.append(u)\n    for w in adj[u]:\n        grau[w] -= 1\n        if grau[w] == 0:\n            heapq.heappush(heap, w)\nprint(\" \".join(map(str, ordem)) if len(ordem) == n else \"impossivel\")",
+  "partes": [
+   "import heapq\nn = int(input())\nadj = [[] for _ in range(n)]\ngrau = [0] * n\nfor _ in range(int(input())):\n    a, b = map(int, input().split())\n    adj[a].append(b)\n    grau[b] += 1\nheap = [i for i in range(n) if grau[i] == 0]\nheapq.heapify(heap)\nordem = []\nwhile heap:\n    u = heapq.heappop(heap)\n    ordem.append(u)\n    for w in adj[u]:\n        grau[w] ",
+   "-= 1",
+   "\n        if grau[w] == 0:\n            heapq.heappush(heap, w)\nprint(\" \".join(map(str, ordem)) if len(ordem) == ",
+   "n",
+   " else \"impossivel\")"
+  ]
+ },
+ {
+  "id": "pro24",
+  "nivel": "Profissional",
+  "tema": "Grafos",
+  "titulo": "Dijkstra: menor custo de entrega",
+  "enunciado": "Leia N, M arestas direcionadas `a b custo` e a origem; mostre o menor custo até cada vértice (`inf` se inalcançável), separados por espaço.",
+  "entrada": "4\n5\n0 1 4\n0 2 1\n2 1 2\n1 3 1\n2 3 5\n0",
+  "saida": "0 3 1 4",
+  "testes": 2,
+  "dica": "Heap de (custo, vértice); ao tirar um vértice, relaxe as arestas que saem dele.",
+  "solucao": "import heapq\nn = int(input())\nadj = [[] for _ in range(n)]\nfor _ in range(int(input())):\n    a, b, c = map(int, input().split())\n    adj[a].append((b, c))\norigem = int(input())\ndist = [float(\"inf\")] * n\ndist[origem] = 0\nheap = [(0, origem)]\nwhile heap:\n    d, u = heapq.heappop(heap)\n    if d > dist[u]:\n        continue\n    for v, c in adj[u]:\n        if d + c < dist[v]:\n            dist[v] = d + c\n            heapq.heappush(heap, (dist[v], v))\nprint(\" \".join(\"inf\" if x == float(\"inf\") else str(x) for x in dist))",
+  "partes": [
+   "import heapq\nn = int(input())\nadj = [[] for _ in range(n)]\nfor _ in range(int(input())):\n    a, b, c = map(int, input().split())\n    adj[a].append((b, c))\norigem = int(input())\ndist = [float(\"inf\")] * n\ndist[origem] = 0\nheap = [(0, origem)]\nwhile heap:\n    d, u = heapq.heappop(heap)\n    if d > dist[u]:\n        continue\n    for v, c in adj[u]:\n        if ",
+   "d + c < dist[v]",
+   ":\n            dist[v] = d + c\n            heapq.heappush(heap, ",
+   "(dist[v], v)",
+   ")\nprint(\" \".join(\"inf\" if x == float(\"inf\") else str(x) for x in dist))"
+  ]
+ },
+ {
+  "id": "pro25",
+  "nivel": "Profissional",
+  "tema": "Grafos",
+  "titulo": "Detectar ciclo em grafo direcionado",
+  "enunciado": "Leia N, M arestas direcionadas e diga `sim` se houver ciclo, senão `nao`.",
+  "entrada": "3\n3\n0 1\n1 2\n2 0",
+  "saida": "sim",
+  "testes": 2,
+  "dica": "DFS com três cores: branco (não visto), cinza (na pilha atual) e preto (terminado). Achar um cinza é ciclo.",
+  "solucao": "import sys\nsys.setrecursionlimit(10000)\nn = int(input())\nadj = [[] for _ in range(n)]\nfor _ in range(int(input())):\n    a, b = map(int, input().split())\n    adj[a].append(b)\ncor = [0] * n\n\ndef tem_ciclo(u):\n    cor[u] = 1\n    for w in adj[u]:\n        if cor[w] == 1 or (cor[w] == 0 and tem_ciclo(w)):\n            return True\n    cor[u] = 2\n    return False\n\nprint(\"sim\" if any(cor[u] == 0 and tem_ciclo(u) for u in range(n)) else \"nao\")",
+  "partes": [
+   "import sys\nsys.setrecursionlimit(10000)\nn = int(input())\nadj = [[] for _ in range(n)]\nfor _ in range(int(input())):\n    a, b = map(int, input().split())\n    adj[a].append(b)\ncor = [0] * n\n\ndef tem_ciclo(u):\n    cor[u] = 1\n    for w in adj[u]:\n        if cor[w] == ",
+   "1",
+   " or (cor[w] == 0 and tem_ciclo(w)):\n            return True\n    cor[u] = ",
+   "2",
+   "\n    return False\n\nprint(\"sim\" if any(cor[u] == 0 and tem_ciclo(u) for u in range(n)) else \"nao\")"
+  ]
+ },
+ {
+  "id": "pro26",
+  "nivel": "Profissional",
+  "tema": "Grafos",
+  "titulo": "Grafo bipartido",
+  "enunciado": "Leia N, M arestas não direcionadas e diga `sim` se dá para pintar os vértices com 2 cores sem vizinhos iguais.",
+  "entrada": "4\n4\n0 1\n1 2\n2 3\n3 0",
+  "saida": "sim",
+  "testes": 2,
+  "dica": "BFS pintando cada vizinho com a cor oposta; conflito = não bipartido.",
+  "solucao": "from collections import deque\nn = int(input())\nadj = [[] for _ in range(n)]\nfor _ in range(int(input())):\n    a, b = map(int, input().split())\n    adj[a].append(b); adj[b].append(a)\ncor = [-1] * n\nok = True\nfor s in range(n):\n    if cor[s] != -1:\n        continue\n    cor[s] = 0\n    fila = deque([s])\n    while fila and ok:\n        u = fila.popleft()\n        for w in adj[u]:\n            if cor[w] == -1:\n                cor[w] = 1 - cor[u]\n                fila.append(w)\n            elif cor[w] == cor[u]:\n                ok = False\nprint(\"sim\" if ok else \"nao\")",
+  "partes": [
+   "from collections import deque\nn = int(input())\nadj = [[] for _ in range(n)]\nfor _ in range(int(input())):\n    a, b = map(int, input().split())\n    adj[a].append(b); adj[b].append(a)\ncor = [-1] * n\nok = True\nfor s in range(n):\n    if cor[s] != -1:\n        continue\n    cor[s] = 0\n    fila = deque([s])\n    while fila and ok:\n        u = fila.popleft()\n        for w in adj[u]:\n            if cor[w] == -1:\n                cor[w] = ",
+   "1 - cor[u]",
+   "\n                fila.append(w)\n            elif cor[w] == ",
+   "cor[u]",
+   ":\n                ok = False\nprint(\"sim\" if ok else \"nao\")"
+  ]
+ },
+ {
+  "id": "pro27",
+  "nivel": "Profissional",
+  "tema": "Grafos",
+  "titulo": "Árvore geradora mínima (Kruskal)",
+  "enunciado": "Leia N, M arestas `a b custo` e mostre o custo mínimo para conectar todas as cidades.",
+  "entrada": "4\n5\n0 1 1\n1 2 2\n0 2 3\n2 3 4\n1 3 5",
+  "saida": "7",
+  "testes": 1,
+  "dica": "Ordene as arestas pelo custo e use union-find para só aceitar as que ligam grupos diferentes.",
+  "solucao": "n = int(input())\narestas = sorted((c, a, b) for a, b, c in (map(int, input().split()) for _ in range(int(input()))))\npai = list(range(n))\n\ndef raiz(x):\n    while pai[x] != x:\n        pai[x] = pai[pai[x]]\n        x = pai[x]\n    return x\n\ntotal = 0\nfor c, a, b in arestas:\n    ra, rb = raiz(a), raiz(b)\n    if ra != rb:\n        pai[ra] = rb\n        total += c\nprint(total)",
+  "partes": [
+   "n = int(input())\narestas = sorted((c, a, b) for a, b, c in (map(int, input().split()) for _ in range(int(input()))))\npai = list(range(n))\n\ndef raiz(x):\n    while pai[x] != x:\n        pai[x] = pai[pai[x]]\n        x = pai[x]\n    return x\n\ntotal = 0\nfor c, a, b in arestas:\n    ra, rb = raiz(a), raiz(b)\n    if ra != ",
+   "rb",
+   ":\n        pai[ra] = rb\n        total ",
+   "+= c",
+   "\nprint(total)"
+  ]
+ },
+ {
+  "id": "pro28",
+  "nivel": "Profissional",
+  "tema": "Programação dinâmica",
+  "titulo": "Maior subsequência crescente",
+  "enunciado": "Leia uma lista e mostre o tamanho da maior subsequência estritamente crescente (não precisa ser contínua).",
+  "entrada": "10 9 2 5 3 7 101 18",
+  "saida": "4",
+  "testes": 3,
+  "dica": "dp[i] = 1 + max(dp[j]) para j < i com v[j] < v[i]. (Versão O(n log n) com bisect é o desafio extra.)",
+  "solucao": "v = list(map(int, input().split()))\ndp = [1] * len(v)\nfor i in range(len(v)):\n    for j in range(i):\n        if v[j] < v[i]:\n            dp[i] = max(dp[i], dp[j] + 1)\nprint(max(dp))",
+  "partes": [
+   "v = list(map(int, input().split()))\ndp = [1] * len(v)\nfor i in range(len(v)):\n    for j in range(i):\n        if v[j] < v[i]:\n            dp[i] = max(dp[i], ",
+   "dp[j] + 1",
+   ")\nprint(",
+   "max(dp)",
+   ")"
+  ]
+ },
+ {
+  "id": "pro29",
+  "nivel": "Profissional",
+  "tema": "Programação dinâmica",
+  "titulo": "Ladrão de casas",
+  "enunciado": "Leia os valores das casas numa rua; mostre o maior valor roubando sem pegar duas casas vizinhas.",
+  "entrada": "2 7 9 3 1",
+  "saida": "12",
+  "testes": 3,
+  "dica": "melhor até i = max(melhor até i − 1, melhor até i − 2 + valor[i]).",
+  "solucao": "antes, atual = 0, 0\nfor x in map(int, input().split()):\n    antes, atual = atual, max(atual, antes + x)\nprint(atual)",
+  "partes": [
+   "antes, atual = 0, 0\nfor x in map(int, input().split()):\n    antes, atual = atual, max(atual, ",
+   "antes + x",
+   ")\nprint(",
+   "atual",
+   ")"
+  ]
+ },
+ {
+  "id": "pro30",
+  "nivel": "Profissional",
+  "tema": "Programação dinâmica",
+  "titulo": "Partição em duas metades iguais",
+  "enunciado": "Diga `sim` se a lista de positivos pode ser dividida em dois grupos de mesma soma, senão `nao`.",
+  "entrada": "1 5 11 5",
+  "saida": "sim",
+  "testes": 2,
+  "dica": "Soma ímpar é impossível; senão, verifique se dá para formar total/2 (conjunto de somas alcançáveis).",
+  "solucao": "v = list(map(int, input().split()))\ntotal = sum(v)\nif total % 2:\n    print(\"nao\")\nelse:\n    alcancaveis = {0}\n    for x in v:\n        alcancaveis |= {s + x for s in alcancaveis}\n    print(\"sim\" if total // 2 in alcancaveis else \"nao\")",
+  "partes": [
+   "v = list(map(int, input().split()))\ntotal = sum(v)\nif total % 2:\n    print(\"nao\")\nelse:\n    alcancaveis = {0}\n    for x in v:\n        alcancaveis |= {s + x for s in alcancaveis}\n    print(\"sim\" if ",
+   "total // 2",
+   " in alcancaveis else \"nao\")"
+  ]
+ },
+ {
+  "id": "pro31",
+  "nivel": "Profissional",
+  "tema": "Programação dinâmica",
+  "titulo": "Formas de dar troco",
+  "enunciado": "Leia as moedas e um valor; mostre de quantas formas dá para formar o valor (a ordem não importa).",
+  "entrada": "1 2 5\n5",
+  "saida": "4",
+  "testes": 3,
+  "dica": "formas[v] += formas[v − moeda], percorrendo moeda por moeda (por fora) para não contar ordens diferentes.",
+  "solucao": "moedas = list(map(int, input().split()))\nalvo = int(input())\nformas = [1] + [0] * alvo\nfor m in moedas:\n    for v in range(m, alvo + 1):\n        formas[v] += formas[v - m]\nprint(formas[alvo])",
+  "partes": [
+   "moedas = list(map(int, input().split()))\nalvo = int(input())\nformas = [1] + [0] * alvo\nfor m in moedas:\n    for v in range(m, alvo + 1):\n        formas[v] += ",
+   "formas[v - m]",
+   "\nprint(formas[",
+   "alvo",
+   "])"
+  ]
+ },
+ {
+  "id": "pro32",
+  "nivel": "Profissional",
+  "tema": "Programação dinâmica",
+  "titulo": "Decodificar mensagem",
+  "enunciado": "Com A=1, B=2, ..., Z=26, mostre de quantas formas a sequência de dígitos pode ser decodificada.",
+  "entrada": "12",
+  "saida": "2",
+  "testes": 4,
+  "dica": "formas[i] considera o último dígito sozinho (se não for 0) e os dois últimos juntos (se entre 10 e 26).",
+  "solucao": "s = input()\nformas = [1] + [0] * len(s)\nfor i in range(1, len(s) + 1):\n    if s[i - 1] != \"0\":\n        formas[i] += formas[i - 1]\n    if i >= 2 and 10 <= int(s[i - 2:i]) <= 26:\n        formas[i] += formas[i - 2]\nprint(formas[len(s)])",
+  "partes": [
+   "s = input()\nformas = [1] + [0] * len(s)\nfor i in range(1, len(s) + 1):\n    if s[i - 1] != \"0\":\n        formas[i] += formas[i - 1]\n    if i >= 2 and ",
+   "10 <= int(s[i - 2:i]) <= 26",
+   ":\n        formas[i] += ",
+   "formas[i - 2]",
+   "\nprint(formas[len(s)])"
+  ]
+ },
+ {
+  "id": "pro33",
+  "nivel": "Profissional",
+  "tema": "Programação dinâmica",
+  "titulo": "Maior quadrado de 1s",
+  "enunciado": "Leia L e C e uma matriz de 0 e 1; mostre a área do maior quadrado só de 1s.",
+  "entrada": "4 5\n10100\n10111\n11111\n10010",
+  "saida": "4",
+  "testes": 2,
+  "dica": "lado[i][j] = 1 + min(cima, esquerda, diagonal) quando a casa é 1.",
+  "solucao": "l, c = map(int, input().split())\ng = [input() for _ in range(l)]\nlado = [[0] * (c + 1) for _ in range(l + 1)]\nmelhor = 0\nfor i in range(1, l + 1):\n    for j in range(1, c + 1):\n        if g[i - 1][j - 1] == \"1\":\n            lado[i][j] = 1 + min(lado[i - 1][j], lado[i][j - 1], lado[i - 1][j - 1])\n            melhor = max(melhor, lado[i][j])\nprint(melhor * melhor)",
+  "partes": [
+   "l, c = map(int, input().split())\ng = [input() for _ in range(l)]\nlado = [[0] * (c + 1) for _ in range(l + 1)]\nmelhor = 0\nfor i in range(1, l + 1):\n    for j in range(1, c + 1):\n        if g[i - 1][j - 1] == \"1\":\n            lado[i][j] = 1 + min(lado[i - 1][j], lado[i][j - 1], ",
+   "lado[i - 1][j - 1]",
+   ")\n            melhor = max(melhor, lado[i][j])\nprint(",
+   "melhor * melhor",
+   ")"
+  ]
+ },
+ {
+  "id": "pro34",
+  "nivel": "Profissional",
+  "tema": "Programação dinâmica",
+  "titulo": "Corte de barra",
+  "enunciado": "Leia os preços de pedaços de tamanho 1..N (numa linha); mostre o maior valor vendendo uma barra de tamanho N cortada como quiser.",
+  "entrada": "1 5 8 9 10 17 17 20",
+  "saida": "22",
+  "testes": 2,
+  "dica": "melhor[n] = max(preço[k] + melhor[n − k]) para cada primeiro corte k.",
+  "solucao": "preco = [0] + list(map(int, input().split()))\nn = len(preco) - 1\nmelhor = [0] * (n + 1)\nfor t in range(1, n + 1):\n    melhor[t] = max(preco[k] + melhor[t - k] for k in range(1, t + 1))\nprint(melhor[n])",
+  "partes": [
+   "preco = [0] + list(map(int, input().split()))\nn = len(preco) - 1\nmelhor = [0] * (n + 1)\nfor t in range(1, n + 1):\n    melhor[t] = max(preco[k] + ",
+   "melhor[t - k]",
+   " for k in range(1, ",
+   "t + 1",
+   "))\nprint(melhor[n])"
+  ]
+ },
+ {
+  "id": "pro35",
+  "nivel": "Profissional",
+  "tema": "Programação dinâmica",
+  "titulo": "Menor custo na grade",
+  "enunciado": "Leia L e C e uma grade de custos; mostre o menor custo do canto superior esquerdo ao inferior direito, andando para a direita ou para baixo.",
+  "entrada": "3 3\n1 3 1\n1 5 1\n4 2 1",
+  "saida": "7",
+  "testes": 1,
+  "dica": "custo[i][j] += min(de cima, da esquerda), tratando a primeira linha e a primeira coluna.",
+  "solucao": "l, c = map(int, input().split())\ng = [list(map(int, input().split())) for _ in range(l)]\nfor i in range(l):\n    for j in range(c):\n        if i == 0 and j == 0:\n            continue\n        cima = g[i - 1][j] if i > 0 else float(\"inf\")\n        esq = g[i][j - 1] if j > 0 else float(\"inf\")\n        g[i][j] += min(cima, esq)\nprint(g[l - 1][c - 1])",
+  "partes": [
+   "l, c = map(int, input().split())\ng = [list(map(int, input().split())) for _ in range(l)]\nfor i in range(l):\n    for j in range(c):\n        if i == 0 and j == 0:\n            continue\n        cima = g[i - 1][j] if i > 0 else float(\"inf\")\n        esq = g[i][j - 1] if j > 0 else float(\"inf\")\n        g[i][j] += ",
+   "min(cima, esq)",
+   "\nprint(g[",
+   "l - 1",
+   "][c - 1])"
+  ]
+ },
+ {
+  "id": "pro36",
+  "nivel": "Profissional",
+  "tema": "Backtracking",
+  "titulo": "Combinações que somam o alvo",
+  "enunciado": "Leia candidatos distintos e um alvo; mostre todas as combinações (pode repetir número) que somam o alvo, cada uma em ordem crescente, em ordem lexicográfica.",
+  "entrada": "2 3 6 7\n7",
+  "saida": "2 2 3\n7",
+  "testes": 2,
+  "dica": "Escolha a partir do índice atual (para não repetir combinações) e desfaça a escolha ao voltar.",
+  "solucao": "cand = sorted(map(int, input().split()))\nalvo = int(input())\nr = []\n\ndef busca(inicio, resto, atual):\n    if resto == 0:\n        r.append(\" \".join(map(str, atual)))\n        return\n    for i in range(inicio, len(cand)):\n        if cand[i] > resto:\n            break\n        atual.append(cand[i])\n        busca(i, resto - cand[i], atual)\n        atual.pop()\n\nbusca(0, alvo, [])\nprint(\"\\n\".join(r))",
+  "partes": [
+   "cand = sorted(map(int, input().split()))\nalvo = int(input())\nr = []\n\ndef busca(inicio, resto, atual):\n    if resto == 0:\n        r.append(\" \".join(map(str, atual)))\n        return\n    for i in range(inicio, len(cand)):\n        if cand[i] > resto:\n            break\n        atual.append(cand[i])\n        busca(",
+   "i",
+   ", resto - cand[i], atual)\n        atual.",
+   "pop()",
+   "\n\nbusca(0, alvo, [])\nprint(\"\\n\".join(r))"
+  ]
+ },
+ {
+  "id": "pro37",
+  "nivel": "Profissional",
+  "tema": "Backtracking",
+  "titulo": "Palavra no caça-palavras",
+  "enunciado": "Leia L e C, a grade de letras e uma palavra; diga `sim` se ela puder ser formada por casas vizinhas (4 direções) sem repetir casa.",
+  "entrada": "3 4\nABCE\nSFCS\nADEE\nABCCED",
+  "saida": "sim",
+  "testes": 2,
+  "dica": "DFS a partir de cada casa; marque a casa como usada e desmarque ao voltar.",
+  "solucao": "l, c = map(int, input().split())\ng = [list(input()) for _ in range(l)]\np = input()\n\ndef busca(i, j, k):\n    if k == len(p):\n        return True\n    if not (0 <= i < l and 0 <= j < c) or g[i][j] != p[k]:\n        return False\n    g[i][j] = \"#\"\n    achou = any(busca(i + di, j + dj, k + 1) for di, dj in ((1, 0), (-1, 0), (0, 1), (0, -1)))\n    g[i][j] = p[k]\n    return achou\n\nprint(\"sim\" if any(busca(i, j, 0) for i in range(l) for j in range(c)) else \"nao\")",
+  "partes": [
+   "l, c = map(int, input().split())\ng = [list(input()) for _ in range(l)]\np = input()\n\ndef busca(i, j, k):\n    if k == len(p):\n        return True\n    if not (0 <= i < l and 0 <= j < c) or g[i][j] != p[k]:\n        return False\n    g[i][j] = \"#\"\n    achou = any(busca(i + di, j + dj, ",
+   "k + 1",
+   ") for di, dj in ((1, 0), (-1, 0), (0, 1), (0, -1)))\n    g[i][j] = ",
+   "p[k]",
+   "\n    return achou\n\nprint(\"sim\" if any(busca(i, j, 0) for i in range(l) for j in range(c)) else \"nao\")"
+  ]
+ },
+ {
+  "id": "pro38",
+  "nivel": "Profissional",
+  "tema": "Backtracking",
+  "titulo": "Resolver Sudoku 4 × 4",
+  "enunciado": "Leia um Sudoku 4 × 4 (dígitos 1-4, `0` é vazio, uma linha por linha) e mostre a solução.",
+  "entrada": "1000\n0003\n0400\n2000",
+  "saida": "1342\n4213\n3421\n2134",
+  "testes": 1,
+  "dica": "Ache uma casa vazia, tente cada dígito válido (linha, coluna e bloco 2 × 2) e volte se travar.",
+  "solucao": "g = [list(map(int, input())) for _ in range(4)]\n\ndef valido(i, j, d):\n    if d in g[i] or d in (g[k][j] for k in range(4)):\n        return False\n    bi, bj = 2 * (i // 2), 2 * (j // 2)\n    return all(g[a][b] != d for a in range(bi, bi + 2) for b in range(bj, bj + 2))\n\ndef resolver():\n    for i in range(4):\n        for j in range(4):\n            if g[i][j] == 0:\n                for d in range(1, 5):\n                    if valido(i, j, d):\n                        g[i][j] = d\n                        if resolver():\n                            return True\n                        g[i][j] = 0\n                return False\n    return True\n\nresolver()\nfor linha in g:\n    print(\"\".join(map(str, linha)))",
+  "partes": [
+   "g = [list(map(int, input())) for _ in range(4)]\n\ndef valido(i, j, d):\n    if d in g[i] or d in (g[k][j] for k in range(4)):\n        return False\n    bi, bj = 2 * (i // 2), 2 * (j // 2)\n    return all(g[a][b] != d for a in range(bi, bi + 2) for b in range(bj, bj + 2))\n\ndef resolver():\n    for i in range(4):\n        for j in range(4):\n            if g[i][j] == 0:\n                for d in range(1, 5):\n                    if valido(i, j, d):\n                        g[i][j] = d\n                        if ",
+   "resolver()",
+   ":\n                            return True\n                        g[i][j] = ",
+   "0",
+   "\n                return False\n    return True\n\nresolver()\nfor linha in g:\n    print(\"\".join(map(str, linha)))"
+  ]
+ },
+ {
+  "id": "pro39",
+  "nivel": "Profissional",
+  "tema": "Bits e matemática",
+  "titulo": "Contar bits 1",
+  "enunciado": "Leia N e mostre quantos bits 1 há na sua representação binária, usando operações de bit.",
+  "entrada": "11",
+  "saida": "3",
+  "testes": 3,
+  "dica": "n & (n − 1) apaga o bit 1 mais baixo; conte quantas vezes dá para fazer isso.",
+  "solucao": "n = int(input())\nconta = 0\nwhile n:\n    n &= n - 1\n    conta += 1\nprint(conta)",
+  "partes": [
+   "n = int(input())\nconta = 0\nwhile n:\n    n ",
+   "&= n - 1",
+   "\n    conta += 1\nprint(",
+   "conta",
+   ")"
+  ]
+ },
+ {
+  "id": "pro40",
+  "nivel": "Profissional",
+  "tema": "Bits e matemática",
+  "titulo": "Potência de 2",
+  "enunciado": "Diga `sim` se N for potência de 2, senão `nao`, em O(1).",
+  "entrada": "64",
+  "saida": "sim",
+  "testes": 4,
+  "dica": "Uma potência de 2 tem um único bit 1: n > 0 and n & (n − 1) == 0.",
+  "solucao": "n = int(input())\nprint(\"sim\" if n > 0 and n & (n - 1) == 0 else \"nao\")",
+  "partes": [
+   "n = int(input())\nprint(\"sim\" if n > 0 and ",
+   "n & (n - 1) == 0",
+   " else \"nao\")"
+  ]
+ },
+ {
+  "id": "pro41",
+  "nivel": "Profissional",
+  "tema": "Bits e matemática",
+  "titulo": "O único sem par (XOR)",
+  "enunciado": "Na lista, todo número aparece duas vezes, exceto um. Mostre-o em O(n) e memória O(1).",
+  "entrada": "4 1 2 1 2",
+  "saida": "4",
+  "testes": 2,
+  "dica": "x ^ x = 0 e x ^ 0 = x: o XOR de todos sobra só o solitário.",
+  "solucao": "r = 0\nfor x in map(int, input().split()):\n    r ^= x\nprint(r)",
+  "partes": [
+   "r = 0\nfor x in map(int, input().split()):\n    r ",
+   "^=",
+   " x\nprint(r)"
+  ]
+ },
+ {
+  "id": "pro42",
+  "nivel": "Profissional",
+  "tema": "Bits e matemática",
+  "titulo": "Potência modular",
+  "enunciado": "Leia b, e e m e mostre b^e mod m com exponenciação rápida (e pode ter muitos dígitos).",
+  "entrada": "2\n10\n1000",
+  "saida": "24",
+  "testes": 3,
+  "dica": "Enquanto e > 0: se e for ímpar, multiplique o resultado por b; eleve b ao quadrado e divida e por 2, sempre com mod m.",
+  "solucao": "b = int(input())\ne = int(input())\nm = int(input())\nr = 1 % m\nb %= m\nwhile e > 0:\n    if e & 1:\n        r = r * b % m\n    b = b * b % m\n    e >>= 1\nprint(r)",
+  "partes": [
+   "b = int(input())\ne = int(input())\nm = int(input())\nr = 1 % m\nb %= m\nwhile e > 0:\n    if e & 1:\n        r = ",
+   "r * b % m",
+   "\n    b = b * b % m\n    e ",
+   ">>= 1",
+   "\nprint(r)"
+  ]
+ },
+ {
+  "id": "pro43",
+  "nivel": "Profissional",
+  "tema": "Bits e matemática",
+  "titulo": "Fatoração em primos",
+  "enunciado": "Leia N e mostre a fatoração no formato `2^3 * 3 * 5^2`.",
+  "entrada": "600",
+  "saida": "2^3 * 3 * 5^2",
+  "testes": 3,
+  "dica": "Divida por d enquanto der, contando o expoente; d sobe até d² > n; o que sobrar > 1 é primo.",
+  "solucao": "n = int(input())\nfatores = []\nd = 2\nwhile d * d <= n:\n    e = 0\n    while n % d == 0:\n        n //= d\n        e += 1\n    if e:\n        fatores.append(f\"{d}^{e}\" if e > 1 else str(d))\n    d += 1\nif n > 1:\n    fatores.append(str(n))\nprint(\" * \".join(fatores))",
+  "partes": [
+   "n = int(input())\nfatores = []\nd = 2\nwhile d * d <= n:\n    e = 0\n    while n % d == 0:\n        n //= d\n        e ",
+   "+= 1",
+   "\n    if e:\n        fatores.append(f\"{d}^{e}\" if e > 1 else str(d))\n    d += 1\nif ",
+   "n > 1",
+   ":\n    fatores.append(str(n))\nprint(\" * \".join(fatores))"
+  ]
+ },
+ {
+  "id": "pro44",
+  "nivel": "Profissional",
+  "tema": "Bits e matemática",
+  "titulo": "Todos os subconjuntos por bits",
+  "enunciado": "Leia uma lista e mostre a soma de cada subconjunto, gerado com uma máscara de bits de 0 a 2^n − 1, em ordem da máscara.",
+  "entrada": "1 2 4",
+  "saida": "0 1 2 3 4 5 6 7",
+  "testes": 2,
+  "dica": "O bit i da máscara diz se o elemento i entra: mascara >> i & 1.",
+  "solucao": "v = list(map(int, input().split()))\nn = len(v)\nprint(\" \".join(str(sum(v[i] for i in range(n) if mascara >> i & 1)) for mascara in range(1 << n)))",
+  "partes": [
+   "v = list(map(int, input().split()))\nn = len(v)\nprint(\" \".join(str(sum(v[i] for i in range(n) if ",
+   "mascara >> i & 1",
+   ")) for mascara in range(",
+   "1 << n",
+   ")))"
+  ]
+ },
+ {
+  "id": "pro45",
+  "nivel": "Profissional",
+  "tema": "Parsing e projeto",
+  "titulo": "Calculadora com precedência",
+  "enunciado": "Avalie uma expressão com inteiros, + - * / (divisão inteira) e parênteses, **sem eval**. Mostre o resultado.",
+  "entrada": "2 + 3 * 4",
+  "saida": "14",
+  "testes": 4,
+  "dica": "Analisador recursivo: expressao = termo (+|- termo)*; termo = fator (*|/ fator)*; fator = número ou (expressao).",
+  "solucao": "import re\ntokens = re.findall(r\"\\d+|[-+*/()]\", input())\npos = 0\n\ndef olhar():\n    return tokens[pos] if pos < len(tokens) else None\n\ndef pegar():\n    global pos\n    pos += 1\n    return tokens[pos - 1]\n\ndef fator():\n    t = pegar()\n    if t == \"(\":\n        v = expressao()\n        pegar()\n        return v\n    return int(t)\n\ndef termo():\n    v = fator()\n    while olhar() in (\"*\", \"/\"):\n        v = v * fator() if pegar() == \"*\" else v // fator()\n    return v\n\ndef expressao():\n    v = termo()\n    while olhar() in (\"+\", \"-\"):\n        v = v + termo() if pegar() == \"+\" else v - termo()\n    return v\n\nprint(expressao())",
+  "partes": [
+   "import re\ntokens = re.findall(r\"\\d+|[-+*/()]\", input())\npos = 0\n\ndef olhar():\n    return tokens[pos] if pos < len(tokens) else None\n\ndef pegar():\n    global pos\n    pos += 1\n    return tokens[pos - 1]\n\ndef fator():\n    t = pegar()\n    if t == \"(\":\n        v = expressao()\n        pegar()\n        return v\n    return int(t)\n\ndef termo():\n    v = fator()\n    while olhar() in (\"*\", \"/\"):\n        v = v * fator() if pegar() == \"*\" else ",
+   "v // fator()",
+   "\n    return v\n\ndef expressao():\n    v = ",
+   "termo()",
+   "\n    while olhar() in (\"+\", \"-\"):\n        v = v + termo() if pegar() == \"+\" else v - termo()\n    return v\n\nprint(expressao())"
+  ]
+ },
+ {
+  "id": "pro46",
+  "nivel": "Profissional",
+  "tema": "Parsing e projeto",
+  "titulo": "Relatório de vendas em CSV",
+  "enunciado": "Leia linhas CSV `data,vendedor,valor` (com cabeçalho) até `fim`. Mostre o total por vendedor (do maior para o menor, 2 casas) e o dia de maior venda.",
+  "entrada": "data,vendedor,valor\n01/03,ana,100.5\n01/03,rui,50\n02/03,ana,30\n02/03,rui,200\nfim",
+  "saida": "rui 250.00\nana 130.50\ndia: 02/03",
+  "testes": 1,
+  "dica": "Dois dicionários: um por vendedor e outro por dia; ordene o primeiro pelo total decrescente.",
+  "solucao": "input()\npor_vendedor, por_dia = {}, {}\nwhile (linha := input()) != \"fim\":\n    data, vendedor, valor = linha.split(\",\")\n    valor = float(valor)\n    por_vendedor[vendedor] = por_vendedor.get(vendedor, 0) + valor\n    por_dia[data] = por_dia.get(data, 0) + valor\nfor v in sorted(por_vendedor, key=por_vendedor.get, reverse=True):\n    print(f\"{v} {por_vendedor[v]:.2f}\")\nprint(\"dia:\", max(por_dia, key=por_dia.get))",
+  "partes": [
+   "input()\npor_vendedor, por_dia = {}, {}\nwhile (linha := input()) != \"fim\":\n    data, vendedor, valor = linha.split(\",\")\n    valor = float(valor)\n    por_vendedor[vendedor] = por_vendedor.get(vendedor, 0) + valor\n    por_dia[data] = ",
+   "por_dia.get(data, 0) + valor",
+   "\nfor v in sorted(por_vendedor, key=por_vendedor.get, reverse=",
+   "True",
+   "):\n    print(f\"{v} {por_vendedor[v]:.2f}\")\nprint(\"dia:\", max(por_dia, key=por_dia.get))"
+  ]
+ },
+ {
+  "id": "pro47",
+  "nivel": "Profissional",
+  "tema": "Parsing e projeto",
+  "titulo": "Validar JSON de colchetes e aspas",
+  "enunciado": "Diga `sim` se o texto tem chaves, colchetes e aspas duplas bem fechados (ignorando o que está dentro das aspas), senão `nao`.",
+  "entrada": "{\"a\": [1, 2, {\"b\": \"x]\"}]}",
+  "saida": "sim",
+  "testes": 3,
+  "dica": "Pilha para { e [; uma variável diz se você está dentro de uma string (e o que está dentro dela não conta).",
+  "solucao": "s = input()\npilha = []\ndentro = False\nok = True\nfor c in s:\n    if c == '\"':\n        dentro = not dentro\n    elif dentro:\n        continue\n    elif c in \"{[\":\n        pilha.append(c)\n    elif c in \"}]\":\n        if not pilha or pilha.pop() != {\"}\": \"{\", \"]\": \"[\"}[c]:\n            ok = False\n            break\nprint(\"sim\" if ok and not pilha and not dentro else \"nao\")",
+  "partes": [
+   "s = input()\npilha = []\ndentro = False\nok = True\nfor c in s:\n    if c == '\"':\n        dentro = ",
+   "not dentro",
+   "\n    elif dentro:\n        continue\n    elif c in \"{[\":\n        pilha.append(c)\n    elif c in \"}]\":\n        if not pilha or pilha.pop() != {\"}\": \"{\", \"]\": \"[\"}[c]:\n            ok = False\n            break\nprint(\"sim\" if ok and not pilha and not ",
+   "dentro",
+   " else \"nao\")"
+  ]
+ },
+ {
+  "id": "pro48",
+  "nivel": "Profissional",
+  "tema": "Parsing e projeto",
+  "titulo": "Agenda sem conflito",
+  "enunciado": "Leia N compromissos `HH:MM HH:MM` e diga `ok` se nenhum se sobrepõe, ou mostre o primeiro par em conflito (na ordem de início).",
+  "entrada": "3\n09:00 10:00\n10:00 11:00\n13:00 14:00",
+  "saida": "ok",
+  "testes": 2,
+  "dica": "Converta para minutos, ordene pelo início e compare cada um com o anterior.",
+  "solucao": "def m(h):\n    a, b = map(int, h.split(\":\"))\n    return a * 60 + b\n\nitens = sorted((input().split() for _ in range(int(input()))), key=lambda t: m(t[0]))\nfor (a1, b1), (a2, b2) in zip(itens, itens[1:]):\n    if m(a2) < m(b1):\n        print(f\"conflito: {a1}-{b1} e {a2}-{b2}\")\n        break\nelse:\n    print(\"ok\")",
+  "partes": [
+   "def m(h):\n    a, b = map(int, h.split(\":\"))\n    return a * 60 + b\n\nitens = sorted((input().split() for _ in range(int(input()))), key=lambda t: ",
+   "m(t[0])",
+   ")\nfor (a1, b1), (a2, b2) in zip(itens, itens[1:]):\n    if m(a2) < ",
+   "m(b1)",
+   ":\n        print(f\"conflito: {a1}-{b1} e {a2}-{b2}\")\n        break\nelse:\n    print(\"ok\")"
+  ]
+ },
+ {
+  "id": "pro49",
+  "nivel": "Profissional",
+  "tema": "Parsing e projeto",
+  "titulo": "Encurtador de URL",
+  "enunciado": "Mapeie URLs para códigos curtos em base 62 a partir do contador 1000 (`0-9a-zA-Z`). Comandos: `curto URL` (mostra o código; a mesma URL devolve o mesmo código), `longo CODIGO` (mostra a URL ou `nao existe`) e `fim`.",
+  "entrada": "curto https://a.com\ncurto https://b.com\ncurto https://a.com\nlongo g9\nlongo zz\nfim",
+  "saida": "g8\ng9\ng8\nhttps://b.com\nnao existe",
+  "testes": 1,
+  "dica": "Dois dicionários (URL → código e código → URL) e a conversão do contador para base 62.",
+  "solucao": "ALFA = \"0123456789abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ\"\n\ndef base62(n):\n    r = \"\"\n    while n:\n        r = ALFA[n % 62] + r\n        n //= 62\n    return r\n\npara_codigo, para_url = {}, {}\ncontador = 1000\nwhile (cmd := input()) != \"fim\":\n    acao, valor = cmd.split()\n    if acao == \"curto\":\n        if valor not in para_codigo:\n            cod = base62(contador)\n            contador += 1\n            para_codigo[valor], para_url[cod] = cod, valor\n        print(para_codigo[valor])\n    else:\n        print(para_url.get(valor, \"nao existe\"))",
+  "partes": [
+   "ALFA = \"0123456789abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ\"\n\ndef base62(n):\n    r = \"\"\n    while n:\n        r = ALFA[",
+   "n % 62",
+   "] + r\n        n //= 62\n    return r\n\npara_codigo, para_url = {}, {}\ncontador = 1000\nwhile (cmd := input()) != \"fim\":\n    acao, valor = cmd.split()\n    if acao == \"curto\":\n        if valor not in para_codigo:\n            cod = base62(contador)\n            contador += 1\n            para_codigo[valor], para_url[cod] = cod, valor\n        print(",
+   "para_codigo[valor]",
+   ")\n    else:\n        print(para_url.get(valor, \"nao existe\"))"
   ]
  }
 ];
