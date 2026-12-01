@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Desafios de Lógica em Python</title>
+<style>
+  :root {
+    --fundo: #0f1218; --cartao: #1a1f29; --borda: #2a3140; --texto: #e6e9ef; --suave: #9aa4b5;
+    --destaque: #5b8def; --ok: #3fb67b; --erro: #e5534b; --aviso: #d9a43a; --codigo: #0b0e13;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--fundo); color: var(--texto); font: 15px/1.5 "Segoe UI", system-ui, sans-serif; }
+  .topo { max-width: 920px; margin: 0 auto; padding: 28px 16px 8px; }
+  h1 { margin: 0 0 4px; font-size: 26px; }
+  .sub { color: var(--suave); margin: 0 0 14px; }
+  .barra { height: 8px; background: var(--borda); border-radius: 99px; overflow: hidden; }
+  .barra > div { height: 100%; width: 0; background: var(--ok); transition: width .3s; }
+  .contagem { color: var(--suave); font-size: 13px; margin: 6px 0 14px; }
+  .controles { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+  .controles select, .controles input[type=search] {
+    background: var(--cartao); color: var(--texto); border: 1px solid var(--borda); border-radius: 8px; padding: 7px 10px; font: inherit;
+  }
+  .controles input[type=search] { flex: 1; min-width: 180px; }
+  .modo { display: inline-flex; border: 1px solid var(--borda); border-radius: 8px; overflow: hidden; }
+  .modo button { background: var(--cartao); color: var(--suave); border: 0; padding: 7px 12px; font: inherit; cursor: pointer; }
+  .modo button.ativo { background: var(--destaque); color: #fff; }
+  main { max-width: 920px; margin: 0 auto; padding: 8px 16px 60px; }
+  .cartao { background: var(--cartao); border: 1px solid var(--borda); border-radius: 12px; padding: 16px 18px; margin: 14px 0; }
+  .cartao.feito { border-color: #2c6b4b; }
+  .cab { display: flex; gap: 10px; align-items: center; justify-content: space-between; }
+  .cab h2 { margin: 0; font-size: 17px; }
+  .num { color: var(--suave); font-weight: 400; margin-right: 6px; }
+  .etiquetas { display: flex; gap: 6px; flex-wrap: wrap; }
+  .etq { font-size: 12px; padding: 2px 8px; border-radius: 99px; border: 1px solid var(--borda); color: var(--suave); }
+  .etq.Iniciante { color: #7fd1a3; border-color: #2c6b4b; }
+  .etq.Intermediário { color: #e3c06a; border-color: #6b5a2c; }
+  .etq.Avançado { color: #f08c86; border-color: #6b2f2c; }
+  .enunciado { margin: 8px 0 10px; }
+  code { background: var(--codigo); padding: 1px 5px; border-radius: 4px; font-family: Consolas, "Cascadia Code", monospace; font-size: 13.5px; }
+  .rotulo { font-size: 11px; letter-spacing: .06em; text-transform: uppercase; color: var(--suave); margin: 10px 0 4px; }
+  pre { background: var(--codigo); border: 1px solid var(--borda); border-radius: 8px; padding: 10px 12px; margin: 0; overflow-x: auto;
+        font-family: Consolas, "Cascadia Code", monospace; font-size: 13.5px; line-height: 1.55; white-space: pre; }
+  .botoes { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; margin-top: 12px; }
+  .bt { background: #232a37; color: var(--texto); border: 1px solid var(--borda); border-radius: 8px; padding: 6px 12px; font: inherit; font-size: 13.5px; cursor: pointer; }
+  .bt:hover { border-color: var(--destaque); }
+  .bt.primario { background: var(--destaque); border-color: var(--destaque); color: #fff; }
+  .concluido { margin-left: auto; display: flex; gap: 6px; align-items: center; color: var(--suave); font-size: 13.5px; cursor: pointer; }
+  .dica { margin-top: 10px; padding: 8px 12px; border-left: 3px solid var(--aviso); background: #231f14; border-radius: 6px; }
+  .escondido { display: none; }
+  .lacuna { background: #10233f; color: #cfe0ff; border: 1px solid #2d4f86; border-radius: 4px; font: inherit; padding: 0 4px; margin: 0 1px; min-width: 3ch; }
+  .lacuna.certa { background: #10301f; border-color: var(--ok); color: #bff0d2; }
+  .lacuna.errada { background: #3a1513; border-color: var(--erro); color: #ffd2cf; }
+  .resultado { font-size: 13.5px; }
+  .resultado.ok { color: var(--ok); }
+  .resultado.erro { color: var(--erro); }
+  .vazio { color: var(--suave); text-align: center; padding: 40px 0; }
+  .rodape { color: var(--suave); font-size: 13px; text-align: center; margin-top: 30px; }
+</style>
+</head>
+<body>
+<header class="topo">
+  <h1>Desafios de Lógica em Python</h1>
+  <p class="sub">Tente resolver sozinho primeiro. Use a dica se travar e só veja a solução no final.</p>
+  <div class="barra"><div id="barra"></div></div>
+  <div class="contagem" id="contagem"></div>
+  <div class="controles">
+    <div class="modo" role="tablist">
+      <button id="modoResolver" class="ativo">Resolver</button>
+      <button id="modoLacunas">Complete o código</button>
+    </div>
+    <select id="filtroNivel"><option value="">Todos os níveis</option></select>
+    <select id="filtroTema"><option value="">Todos os temas</option></select>
+    <select id="filtroEstado"><option value="">Todos</option><option value="pendentes">Só pendentes</option><option value="feitos">Só concluídos</option></select>
+    <input type="search" id="busca" placeholder="Buscar exercício...">
+  </div>
+</header>
+<main id="lista"></main>
+<p class="rodape">Para resolver no VS Code, use a pasta <code>praticar/</code> e confira com <code>python verificar.py ini01</code>.</p>
+
+<script src="dados.js"></script>
+<script>
+(function () {
+  const EX = window.EXERCICIOS || [];
+  const CHAVE = "logica-python-progresso";
+  let feitos = {};
+  try { feitos = JSON.parse(localStorage.getItem(CHAVE) || "{}"); } catch (e) { feitos = {}; }
+  const salvar = () => { try { localStorage.setItem(CHAVE, JSON.stringify(feitos)); } catch (e) {} };
+  let modo = "resolver";
+
+  const esc = s => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+  const md = s => esc(s).replace(/`([^`]+)`/g, "<code>$1</code>");
+
+  const niveis = [...new Set(EX.map(e => e.nivel))];
+  const temas = [...new Set(EX.map(e => e.tema))];
+  const fNivel = document.getElementById("filtroNivel");
+  const fTema = document.getElementById("filtroTema");
+  niveis.forEach(n => fNivel.add(new Option(n, n)));
+  temas.forEach(t => fTema.add(new Option(t, t)));
+
+  function progresso() {
+    const n = EX.filter(e => feitos[e.id]).length;
+    document.getElementById("barra").style.width = (100 * n / EX.length) + "%";
+    document.getElementById("contagem").textContent = `${n} de ${EX.length} concluídos`;
+  }
+
+  function codigoLacunas(e) {
+    return e.partes.map((p, i) => i % 2
+      ? `<input class="lacuna" data-resp="${esc(p)}" size="${Math.max(3, p.length)}" spellcheck="false" autocomplete="off">`
+      : esc(p)).join("");
+  }
+
+  function cartao(e, pos) {
+    const d = document.createElement("article");
+    d.className = "cartao" + (feitos[e.id] ? " feito" : "");
+    const exemplo = `<div class="rotulo">Exemplo</div><pre>Entrada:\n${esc(e.entrada || "(nenhuma)")}\n\nSaída:\n${esc(e.saida || "(vazia)")}</pre>`;
+    const cab = `<div class="cab"><h2><span class="num">${pos}.</span>${esc(e.titulo)}</h2>
+      <div class="etiquetas"><span class="etq ${e.nivel}">${e.nivel}</span><span class="etq">${esc(e.tema)}</span><span class="etq">${e.id}</span></div></div>
+      <div class="enunciado">${md(e.enunciado)}</div>${exemplo}`;
+    const marcar = `<label class="concluido"><input type="checkbox" ${feitos[e.id] ? "checked" : ""}> Concluído</label>`;
+    if (modo === "resolver") {
+      d.innerHTML = cab + `<div class="botoes"><button class="bt b-dica">Dica</button><button class="bt b-sol">Ver solução</button>${marcar}</div>
+        <div class="dica escondido">${md(e.dica)}</div>
+        <div class="sol escondido"><div class="rotulo">Solução</div><pre>${esc(e.solucao)}</pre></div>`;
+      d.querySelector(".b-dica").onclick = () => d.querySelector(".dica").classList.toggle("escondido");
+      d.querySelector(".b-sol").onclick = () => d.querySelector(".sol").classList.toggle("escondido");
+    } else {
+      d.innerHTML = cab + `<div class="rotulo">Complete o código</div><pre>${codigoLacunas(e)}</pre>
+        <div class="botoes"><button class="bt primario b-ver">Verificar</button><button class="bt b-resp">Mostrar respostas</button>
+        <button class="bt b-limpar">Limpar</button><button class="bt b-dica">Dica</button><span class="resultado"></span>${marcar}</div>
+        <div class="dica escondido">${md(e.dica)}</div>`;
+      const campos = [...d.querySelectorAll(".lacuna")];
+      const res = d.querySelector(".resultado");
+      const norm = s => s.replace(/\s+/g, " ").replace(/\s*([()\[\],:+\-*\/%=<>])\s*/g, "$1").replace(/'/g, '"').trim();
+      d.querySelector(".b-ver").onclick = () => {
+        let certas = 0;
+        campos.forEach(c => {
+          const ok = norm(c.value) === norm(c.dataset.resp);
+          c.classList.toggle("certa", ok); c.classList.toggle("errada", !ok);
+          if (ok) certas++;
+        });
+        const tudo = certas === campos.length;
+        res.textContent = tudo ? "Tudo certo!" : `${certas} de ${campos.length} lacunas certas`;
+        res.className = "resultado " + (tudo ? "ok" : "erro");
+        if (tudo && !feitos[e.id]) { feitos[e.id] = true; salvar(); d.classList.add("feito"); d.querySelector(".concluido input").checked = true; progresso(); }
+      };
+      d.querySelector(".b-resp").onclick = () => campos.forEach(c => { c.value = c.dataset.resp; c.classList.remove("errada"); });
+      d.querySelector(".b-limpar").onclick = () => { campos.forEach(c => { c.value = ""; c.className = "lacuna"; }); res.textContent = ""; };
+      d.querySelector(".b-dica").onclick = () => d.querySelector(".dica").classList.toggle("escondido");
+      campos.forEach(c => c.addEventListener("input", () => { c.size = Math.max(3, c.value.length + 1, c.dataset.resp.length); }));
+    }
+    d.querySelector(".concluido input").onchange = ev => {
+      if (ev.target.checked) feitos[e.id] = true; else delete feitos[e.id];
+      salvar(); d.classList.toggle("feito", ev.target.checked); progresso();
+    };
+    return d;
+  }
+
+  function desenhar() {
+    const nivel = fNivel.value, tema = fTema.value, estado = document.getElementById("filtroEstado").value;
+    const termo = document.getElementById("busca").value.toLowerCase();
+    const lista = document.getElementById("lista");
+    lista.innerHTML = "";
+    let pos = 0;
+    EX.forEach(e => {
+      if (nivel && e.nivel !== nivel) return;
+      if (tema && e.tema !== tema) return;
+      if (estado === "pendentes" && feitos[e.id]) return;
+      if (estado === "feitos" && !feitos[e.id]) return;
+      if (termo && !(e.titulo + " " + e.enunciado + " " + e.tema).toLowerCase().includes(termo)) return;
+      lista.appendChild(cartao(e, ++pos));
+    });
+    if (!pos) lista.innerHTML = '<p class="vazio">Nenhum exercício com esses filtros.</p>';
+    progresso();
+  }
+
+  document.getElementById("modoResolver").onclick = ev => { modo = "resolver"; ev.target.classList.add("ativo"); document.getElementById("modoLacunas").classList.remove("ativo"); desenhar(); };
+  document.getElementById("modoLacunas").onclick = ev => { modo = "lacunas"; ev.target.classList.add("ativo"); document.getElementById("modoResolver").classList.remove("ativo"); desenhar(); };
+  [fNivel, fTema, document.getElementById("filtroEstado")].forEach(s => s.onchange = desenhar);
+  document.getElementById("busca").oninput = desenhar;
+  desenhar();
+})();
+</script>
+</body>
+</html>
