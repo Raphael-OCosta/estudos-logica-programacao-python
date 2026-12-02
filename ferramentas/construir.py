@@ -91,6 +91,9 @@ for chave, rotulo in NIVEIS:
     for k, (tema, titulo, enunciado, ts, dica, sol) in enumerate(carregar(chave), 1):
         testes[f"{chave[:3]}{k:02d}"] = {"titulo": titulo, "testes": ts}
 (RAIZ / "ferramentas" / "testes.json").write_text(json.dumps(testes, ensure_ascii=False, indent=1), encoding="utf-8")
+# o editor do site roda o código do aluno no navegador com os mesmos testes
+(RAIZ / "site" / "testes.js").write_text(
+    "window.TESTES = " + json.dumps({k: v["testes"] for k, v in testes.items()}, ensure_ascii=False) + ";\n", encoding="utf-8")
 
 
 def slug(t):

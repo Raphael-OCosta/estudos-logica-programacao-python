@@ -34,15 +34,15 @@ Aqui são {len(dados)} desafios em quatro níveis, do iniciante ao profissional,
 
 <h2>Como estudar</h2>
 <ol>
-<li>Abra <code>site/index.html</code> no navegador (dois cliques) e deixe ao lado do VS Code, com a tela dividida, como no vídeo.</li>
-<li>Leia o desafio e o exemplo. Tente resolver <b>sozinho</b> no arquivo correspondente da pasta <code>praticar/</code>.</li>
-<li>Confira no terminal do VS Code: <code>python verificar.py ini01</code>. O corretor roda o seu código com todos os testes
-e mostra a diferença quando algo não bate.</li>
+<li>Abra o link do site. Leia o desafio e o exemplo.</li>
+<li>Escreva a sua solução no campo <b>Seu código</b> do próprio cartão e clique em <b>Rodar testes</b> (ou Ctrl+Enter).
+O Python roda no navegador e mostra, para cada teste, a saída esperada, a do seu código e o erro com a linha. Se tudo passar,
+o desafio é marcado como concluído.</li>
+<li>Prefere o VS Code? Resolva no arquivo de <code>praticar/</code> e confira com <code>python verificar.py ini01</code>.</li>
 <li>Travou? Clique em <b>Dica</b>. Só depois de tentar de verdade, use <b>Ver solução</b> e compare com a sua.</li>
 <li>Para fixar, troque para <b>Complete o código</b>: as partes-chave da solução viram lacunas.
 <b>Verificar</b> pinta de verde o que está certo e de vermelho o que está errado.</li>
-<li>Marque <b>Concluído</b>. A barra de progresso fica salva no navegador. <code>python verificar.py</code> sem número
-mostra quantos você já resolveu nos arquivos.</li>
+<li>A barra de progresso e o código que você digitou ficam salvos no navegador.</li>
 </ol>
 <div class="box"><b>Rotina sugerida:</b> 5 desafios por dia no nível atual. Suba de nível quando resolver 80% sem olhar a solução.
 Uma vez por semana, refaça no modo de lacunas os desafios em que precisou da dica.</div>

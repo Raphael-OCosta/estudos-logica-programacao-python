@@ -24,18 +24,20 @@ Suba de nível quando resolver cerca de 80% dos desafios do nível atual **sem o
 
 ## Como usar
 
-1. Abra `site/index.html` no navegador e deixe ao lado do VS Code (tela dividida).
-2. Resolva cada desafio no arquivo correspondente de `praticar/` (ex.: `praticar/1_iniciante/ini01_ola_nome.py`).
-3. Confira no terminal:
+**No navegador (mais simples):** abra o link acima. Cada desafio tem o campo **Seu código**: escreva a solução em Python e clique em **Rodar testes** (ou Ctrl+Enter). O Python roda no próprio navegador (Pyodide) e mostra, teste a teste, a entrada, a saída esperada, a saída do seu código e o erro com a linha, se houver. Quando todos passam, o desafio é marcado como concluído. O código que você digitou fica salvo no navegador.
+
+**No VS Code (opcional):**
+
+1. Resolva cada desafio no arquivo correspondente de `praticar/` (ex.: `praticar/1_iniciante/ini01_ola_nome.py`).
+2. Confira no terminal:
 
 ```powershell
 python verificar.py ini01
 ```
 
-O corretor roda o seu código com todos os testes do desafio e mostra a diferença entre o esperado e o obtido. Sem argumento, `python verificar.py` mostra o seu progresso geral.
+O corretor roda o seu código com os mesmos testes do site. Sem argumento, `python verificar.py` mostra o seu progresso geral.
 
-4. Use **Dica** quando travar, **Ver solução** só no final, e o modo **Complete o código** para revisar.
-5. Marque **Concluído**: a barra de progresso fica salva no navegador.
+Use **Dica** quando travar, **Ver solução** só no final e o modo **Complete o código** para revisar.
 
 O [Guia de Estudos (PDF)](Guia_de_Estudos.pdf) traz a rotina sugerida.
 
@@ -47,7 +49,7 @@ Os desafios ficam em `exercicios/*.py`, com o formato `(tema, título, enunciado
 python ferramentas/construir.py
 ```
 
-O script roda cada solução com os testes e só gera o site (`site/dados.js`) e os arquivos de `praticar/` se tudo passar. Os arquivos de `praticar/` que você já começou nunca são sobrescritos. O `PROMPTS.md` traz os pedidos prontos para a IA gerar mais desafios nesse formato.
+O script roda cada solução com os testes e só gera o site (`site/dados.js` e `site/testes.js`) e os arquivos de `praticar/` se tudo passar. Os arquivos de `praticar/` que você já começou nunca são sobrescritos. O `PROMPTS.md` traz os pedidos prontos para a IA gerar mais desafios nesse formato.
 
 ## Licença
 

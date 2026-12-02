@@ -56,6 +56,18 @@
   .resultado.ok { color: var(--ok); }
   .resultado.erro { color: var(--erro); }
   .vazio { color: var(--suave); text-align: center; padding: 40px 0; }
+  .editor { width: 100%; min-height: 140px; resize: vertical; background: var(--codigo); color: var(--texto); border: 1px solid var(--borda);
+            border-radius: 8px; padding: 10px 12px; font-family: Consolas, "Cascadia Code", monospace; font-size: 13.5px; line-height: 1.55;
+            tab-size: 4; white-space: pre; overflow-x: auto; }
+  .editor:focus { outline: none; border-color: var(--destaque); }
+  .bt:disabled { opacity: .6; cursor: wait; }
+  .testes { margin-top: 10px; display: grid; gap: 8px; }
+  .teste { border: 1px solid var(--borda); border-radius: 8px; padding: 8px 12px; font-size: 13.5px; }
+  .teste.ok { border-color: #2c6b4b; } .teste.falhou { border-color: #6b2f2c; }
+  .teste b.ok { color: var(--ok); } .teste b.falhou { color: var(--erro); }
+  .teste .erro { color: #ffb3ad; margin-top: 8px; font-family: Consolas, monospace; font-size: 13px; white-space: pre-wrap; }
+  .comousar { background: var(--cartao); border: 1px solid var(--borda); border-radius: 10px; padding: 10px 14px; margin: 0 0 14px; font-size: 14px; color: var(--suave); }
+  .comousar b { color: var(--texto); }
   .rodape { color: var(--suave); font-size: 13px; text-align: center; margin-top: 30px; }
 </style>
 </head>
@@ -63,6 +75,9 @@
 <header class="topo">
   <h1>Desafios de Lógica em Python</h1>
   <p class="sub">Tente resolver sozinho primeiro. Use a dica se travar e só veja a solução no final.</p>
+  <div class="comousar"><b>Como resolver:</b> escreva o seu código no campo <b>Seu código</b> de cada desafio e clique em
+  <b>Rodar testes</b> (ou Ctrl+Enter). O Python roda aqui mesmo no navegador e mostra se o código passou em cada teste.
+  Use <code>input()</code> para ler a entrada e <code>print()</code> para mostrar a saída, como no exemplo.</div>
   <div class="barra"><div id="barra"></div></div>
   <div class="contagem" id="contagem"></div>
   <div class="controles">
@@ -77,9 +92,10 @@
   </div>
 </header>
 <main id="lista"></main>
-<p class="rodape">Para resolver no VS Code, use a pasta <code>praticar/</code> e confira com <code>python verificar.py ini01</code>.</p>
+<p class="rodape">Prefere o VS Code? Use a pasta <code>praticar/</code> e confira com <code>python verificar.py ini01</code>.</p>
 
 <script src="dados.js"></script>
+<script src="testes.js"></script>
 <script>
 (function () {
   const EX = window.EXERCICIOS || [];
@@ -88,6 +104,127 @@
   try { feitos = JSON.parse(localStorage.getItem(CHAVE) || "{}"); } catch (e) { feitos = {}; }
   const salvar = () => { try { localStorage.setItem(CHAVE, JSON.stringify(feitos)); } catch (e) {} };
   let modo = "resolver";
+  const CHAVE_COD = "logica-python-codigo";
+  let rascunhos = {};
+  try { rascunhos = JSON.parse(localStorage.getItem(CHAVE_COD) || "{}"); } catch (e) { rascunhos = {}; }
+  const salvarCodigo = () => { try { localStorage.setItem(CHAVE_COD, JSON.stringify(rascunhos)); } catch (e) {} };
+  const TESTES = window.TESTES || {};
+
+  // Python no navegador (Pyodide) dentro de um Worker: um laço infinito não trava a página.
+  const CODIGO_WORKER = `
+importScripts("https://cdn.jsdelivr.net/pyodide/v0.26.4/full/pyodide.js");
+const RODAR = \`
+import io, sys, traceback
+def _rodar(codigo, entrada):
+    sys.stdin = io.StringIO(entrada + chr(10))
+    saida = io.StringIO()
+    antigo = sys.stdout
+    sys.stdout = saida
+    erro = ""
+    try:
+        exec(compile(codigo, "seu_codigo.py", "exec"), {"__name__": "__main__"})
+    except SystemExit:
+        pass
+    except BaseException as e:
+        linhas = [q.lineno for q in traceback.extract_tb(e.__traceback__) if q.filename == "seu_codigo.py"]
+        onde = f"linha {linhas[-1]}: " if linhas else ""
+        erro = onde + "".join(traceback.format_exception_only(type(e), e)).strip()
+    finally:
+        sys.stdout = antigo
+    return saida.getvalue(), erro
+\`;
+const pronto = (async () => { const py = await loadPyodide(); py.runPython(RODAR); self.postMessage({ tipo: "pronto" }); return py; })();
+pronto.catch(e => self.postMessage({ tipo: "falha", erro: String(e) }));
+self.onmessage = async ev => {
+  const py = await pronto;
+  const r = py.globals.get("_rodar")(ev.data.codigo, ev.data.entrada);
+  const [saida, erro] = r.toJs(); r.destroy();
+  self.postMessage({ tipo: "resultado", saida, erro });
+};`;
+  let worker = null, pronto = null;
+  function novoWorker() {
+    const url = URL.createObjectURL(new Blob([CODIGO_WORKER], { type: "text/javascript" }));
+    worker = new Worker(url);
+    pronto = new Promise((ok, falha) => {
+      worker.onmessage = m => { if (m.data.tipo === "pronto") ok(); else if (m.data.tipo === "falha") falha(new Error(m.data.erro)); };
+      worker.onerror = e => falha(new Error(e.message || "erro ao carregar o Python"));
+    });
+  }
+  let fila = Promise.resolve();
+  function executar(codigo, entrada) {
+    const vez = fila.then(() => executarAgora(codigo, entrada));
+    fila = vez.catch(() => {});
+    return vez;
+  }
+  async function executarAgora(codigo, entrada) {
+    if (!worker) novoWorker();
+    try { await pronto; } catch (e) { worker = null; throw e; }
+    return new Promise(ok => {
+      const limite = setTimeout(() => {
+        worker.terminate(); worker = null;
+        ok({ saida: "", erro: "tempo esgotado (5 segundos): o código tem um laço infinito ou espera um input() a mais?" });
+      }, 5000);
+      worker.onmessage = m => { if (m.data.tipo === "resultado") { clearTimeout(limite); ok(m.data); } };
+      worker.postMessage({ codigo, entrada });
+    });
+  }
+  window.executarPython = executar;
+  const normalizar = s => s.split("\n").map(l => l.replace(/\s+$/, "")).join("\n").replace(/^\n+|\n+$/g, "");
+
+  function prepararEditor(ta, aoRodar) {
+    ta.addEventListener("keydown", ev => {
+      const v = ta.value, i = ta.selectionStart, f = ta.selectionEnd;
+      if (ev.key === "Enter" && (ev.ctrlKey || ev.metaKey)) { ev.preventDefault(); aoRodar(); return; }
+      if (ev.key === "Tab" && !ev.shiftKey) { ev.preventDefault(); ta.setRangeText("    ", i, f, "end"); ta.dispatchEvent(new Event("input")); return; }
+      if (ev.key === "Enter" && i === f) {
+        const linha = v.slice(v.lastIndexOf("\n", i - 1) + 1, i);
+        let recuo = linha.match(/^ */)[0];
+        if (/:\s*$/.test(linha)) recuo += "    ";
+        ev.preventDefault(); ta.setRangeText("\n" + recuo, i, f, "end"); ta.dispatchEvent(new Event("input"));
+      }
+    });
+  }
+
+  async function rodarTestes(e, d) {
+    const ta = d.querySelector(".editor"), res = d.querySelector(".resultado"), caixa = d.querySelector(".testes");
+    const codigo = ta.value;
+    if (!codigo.trim()) { res.textContent = "Escreva o seu código no campo acima primeiro."; res.className = "resultado erro"; return; }
+    const casos = TESTES[e.id] || [[e.entrada, e.saida]];
+    const bt = d.querySelector(".b-rodar");
+    bt.disabled = true;
+    res.className = "resultado";
+    res.textContent = worker ? "Rodando..." : "Carregando o Python no navegador (só na primeira vez, alguns segundos)...";
+    caixa.innerHTML = "";
+    let passou = 0;
+    try {
+      for (let k = 0; k < casos.length; k++) {
+        const [entrada, esperado] = casos[k];
+        const r = await executar(codigo, entrada);
+        res.textContent = "Rodando...";
+        const ok = !r.erro && normalizar(r.saida) === normalizar(esperado);
+        if (ok) passou++;
+        const div = document.createElement("div");
+        div.className = "teste " + (ok ? "ok" : "falhou");
+        div.innerHTML = ok ? `<b class="ok">Teste ${k + 1}: passou</b>`
+          : `<b class="falhou">Teste ${k + 1}: não passou</b>
+             <div class="rotulo">Entrada</div><pre>${esc(entrada || "(nenhuma)")}</pre>
+             <div class="rotulo">Saída esperada</div><pre>${esc(esperado || "(vazia)")}</pre>
+             <div class="rotulo">Saída do seu código</div><pre>${esc(normalizar(r.saida) || "(vazia)")}</pre>
+             ${r.erro ? `<div class="erro">Erro: ${esc(r.erro)}</div>` : ""}`;
+        caixa.appendChild(div);
+      }
+    } catch (err) {
+      res.textContent = "Não foi possível carregar o Python (precisa de internet). Detalhe: " + err.message;
+      res.className = "resultado erro";
+      bt.disabled = false;
+      return;
+    }
+    bt.disabled = false;
+    const tudo = passou === casos.length;
+    res.textContent = tudo ? `Passou em todos os ${casos.length} testes!` : `Passou em ${passou} de ${casos.length} testes`;
+    res.className = "resultado " + (tudo ? "ok" : "erro");
+    if (tudo && !feitos[e.id]) { feitos[e.id] = true; salvar(); d.classList.add("feito"); d.querySelector(".concluido input").checked = true; progresso(); }
+  }
 
   const esc = s => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
   const md = s => esc(s).replace(/`([^`]+)`/g, "<code>$1</code>");
@@ -120,9 +257,20 @@
       <div class="enunciado">${md(e.enunciado)}</div>${exemplo}`;
     const marcar = `<label class="concluido"><input type="checkbox" ${feitos[e.id] ? "checked" : ""}> Concluído</label>`;
     if (modo === "resolver") {
-      d.innerHTML = cab + `<div class="botoes"><button class="bt b-dica">Dica</button><button class="bt b-sol">Ver solução</button>${marcar}</div>
+      d.innerHTML = cab + `<div class="rotulo">Seu código</div>
+        <textarea class="editor" spellcheck="false" autocomplete="off" placeholder="Escreva aqui o seu código em Python. Depois clique em Rodar testes (ou Ctrl+Enter)."></textarea>
+        <div class="botoes"><button class="bt primario b-rodar">Rodar testes</button><button class="bt b-dica">Dica</button><button class="bt b-sol">Ver solução</button>
+        <span class="resultado"></span>${marcar}</div>
         <div class="dica escondido">${md(e.dica)}</div>
+        <div class="testes"></div>
         <div class="sol escondido"><div class="rotulo">Solução</div><pre>${esc(e.solucao)}</pre></div>`;
+      const ta = d.querySelector(".editor");
+      ta.value = rascunhos[e.id] || "";
+      ta.rows = Math.max(6, ta.value.split("\n").length + 1);
+      ta.addEventListener("input", () => { if (ta.value) rascunhos[e.id] = ta.value; else delete rascunhos[e.id]; salvarCodigo(); });
+      const rodar = () => rodarTestes(e, d);
+      prepararEditor(ta, rodar);
+      d.querySelector(".b-rodar").onclick = rodar;
       d.querySelector(".b-dica").onclick = () => d.querySelector(".dica").classList.toggle("escondido");
       d.querySelector(".b-sol").onclick = () => d.querySelector(".sol").classList.toggle("escondido");
     } else {
